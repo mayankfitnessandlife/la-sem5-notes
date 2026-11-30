@@ -1,487 +1,874 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LA · Module 5 · Information Technology Act, 2000 (Full Unabridged Notes)</title><style>
-  :root {
-    --bg: #f6f8fc; --surface: #ffffff; --surface-alt: #f1f5f9;
-    --border: #e2e8f0; --border-strong: #cbd5e1;
-    --ink: #0f172a; --ink-muted: #334155; --ink-soft: #64748b;
-    --accent: #1d4ed8; --accent-soft: #eff6ff; --accent-border: #bfdbfe;
-    --teal: #0f766e; --teal-soft: #f0fdfa; --teal-border: #99f6e4;
-    --amber: #b45309; --amber-soft: #fffbeb; --amber-border: #fde68a;
-    --radius: 14px; --radius-sm: 9px;
-    --shadow: 0 1px 3px rgba(15,23,42,0.05), 0 6px 20px rgba(15,23,42,0.03);
-    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.66; -webkit-font-smoothing: antialiased; }
-  .topbar { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 10px 20px; }
-  .topbar-inner { max-width: 1060px; margin: 0 auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: space-between; }
-  .brand { font-weight: 700; font-size: 13.5px; color: var(--accent); white-space: nowrap; }
-  .nav-links { display: flex; gap: 3px; flex-wrap: wrap; align-items: center; }
-  .nav-links a { text-decoration: none; color: var(--ink-muted); font-size: 11.8px; font-weight: 500; padding: 4px 7px; border-radius: 6px; }
-  .nav-links a:hover { background: var(--accent-soft); color: var(--accent); }
-  .btn { appearance: none; border: 1px solid var(--accent); background: var(--accent); color: #fff; font-family: var(--sans); font-size: 12.5px; font-weight: 600; padding: 6px 12px; border-radius: 8px; cursor: pointer; text-decoration: none; }
-  .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--border-strong); }
-  .wrap { max-width: 1060px; margin: 0 auto; padding: 28px 20px 72px; }
-  .hero { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 30px; box-shadow: var(--shadow); margin-bottom: 22px; }
-  .eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 8px; }
-  h1 { margin: 0 0 10px; font-size: 27px; line-height: 1.25; letter-spacing: -0.025em; }
-  .hero p { margin: 0 0 18px; color: var(--ink-muted); max-width: 80ch; }
-  .stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-  .stat-card { background: var(--surface-alt); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 14px; }
-  .stat-label { font-size: 11.5px; font-weight: 600; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.04em; }
-  .stat-val { font-size: 18px; font-weight: 700; color: var(--ink); margin-top: 2px; }
-  .section { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px 28px; box-shadow: var(--shadow); margin-bottom: 20px; }
-  .sec-head { display: flex; align-items: baseline; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 16px; }
-  .sec-num { font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border); padding: 3px 9px; border-radius: 999px; }
-  h2 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
-  h3 { margin: 18px 0 8px; font-size: 15.8px; color: var(--accent); }
-  p { margin: 0 0 10px; color: var(--ink-muted); }
-  ul { margin: 0 0 12px; padding-left: 22px; color: var(--ink-muted); }
-  li { margin-bottom: 6px; }
-  .callout { border-radius: var(--radius-sm); padding: 12px 15px; margin: 12px 0; font-size: 13.8px; border: 1px solid var(--teal-border); background: var(--teal-soft); color: #134e4a; }
-  .callout.amber { border-color: var(--amber-border); background: var(--amber-soft); color: #78350f; }
-  .callout.blue { border-color: var(--accent-border); background: var(--accent-soft); color: #1e3a8a; }
-  .footer-note { text-align: center; font-size: 12.5px; color: var(--ink-soft); margin-top: 24px; }
-  @media (max-width: 760px) { .stats-grid { grid-template-columns: 1fr 1fr; } .section { padding: 18px 16px; } }
-  @media print { .topbar { display: none; } body { background: #fff; } .section, .hero { box-shadow: none; } }
-</style></head><body>
-<div class="topbar"><div class="topbar-inner">
-  <div class="brand">LA · Module 5 · IT Act, 2000</div>
-  <div class="nav-links"><a href="#p1">Part 1</a><a href="#p2">Part 2</a><a href="#p3">Part 3</a><a href="#p4">Part 4</a><a href="#p5">Part 5</a><a href="#p6">Part 6</a><a href="#p7">Part 7</a><a href="#p8">Part 8</a><a href="#p9">Part 9</a><a href="#p10">Part 10</a><a href="#p11">Part 11</a><a href="#p12">Part 12</a></div>
-  <div style="display:flex;gap:8px;">
-    <a class="btn btn-ghost" href="./index.html">Study Hub</a>
-    <button class="btn" onclick="window.print()">Print / PDF</button>
-  </div>
-</div></div>
-<div class="wrap">
-  <div class="hero">
-    <div class="eyebrow">BBA Sem V · Legal Aspects of Business · Module 5 (Unabridged College Notes)</div>
-    <h1>Information Technology Act, 2000 — Complete Unabridged Notes</h1>
-    <p>Full, unabridged notes from all 34 pages (Parts 1–12) of <em>Module 5.pdf</em> — every explanation, statutory provision, Jan Vishwas 2023 &amp; DPDP Act 2023/2025 update, Exam Tip, Remember box, Case Illustration, Exam Question, and Model Answer preserved in full.</p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LA · Module 5 · Information Technology Act, 2000</title>
+  <style>
+    :root {
+      --bg: #f6f8fc; --surface: #ffffff; --surface-soft: #f1f5f9;
+      --border: #e2e8f0; --border-strong: #cbd5e1;
+      --text: #0f172a; --text-2: #334155; --text-3: #64748b;
+      --accent: #1d4ed8; --accent-soft: #eff6ff; --accent-border: #bfdbfe;
+      --teal: #0f766e; --teal-soft: #f0fdfa; --teal-border: #99f6e4;
+      --amber: #92400e; --amber-soft: #fffbeb; --amber-border: #fde68a;
+      --shadow-sm: 0 1px 2px rgba(15,23,42,0.04);
+      --shadow-md: 0 4px 16px rgba(15,23,42,0.06);
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; padding: 28px 18px 64px; background: var(--bg); color: var(--text);
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 1000px; margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 10px; z-index: 20;
+      background: rgba(255,255,255,0.94); backdrop-filter: blur(10px);
+      border: 1px solid var(--border); border-radius: 12px;
+      padding: 10px 14px; margin-bottom: 18px; box-shadow: var(--shadow-sm);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 5px; }
+    .nav-links a {
+      text-decoration: none; font-size: 12px; font-weight: 600; color: var(--text-2);
+      background: var(--surface-soft); border: 1px solid var(--border);
+      padding: 4px 8px; border-radius: 6px;
+    }
+    .nav-links a:hover { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+    .btn {
+      appearance: none; border: 1px solid var(--border-strong); background: var(--surface);
+      color: var(--text-2); font-size: 12.5px; font-weight: 600; text-decoration: none;
+      padding: 5px 11px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center;
+    }
+    .btn:hover { background: var(--surface-soft); color: var(--text); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn-primary:hover { background: #1e40af; color: #fff; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--accent);
+      border-radius: var(--radius); padding: 26px 30px; box-shadow: var(--shadow-md); margin-bottom: 18px;
+    }
+    .eyebrow {
+      display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.04em; color: var(--accent); background: var(--accent-soft);
+      border: 1px solid var(--accent-border); padding: 3px 10px; border-radius: 999px; margin-bottom: 8px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 27px; font-weight: 750; letter-spacing: -0.02em; }
+    .subtitle { margin: 0; color: var(--text-2); }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 13px 16px; box-shadow: var(--shadow-sm);
+    }
+    .stat-num { font-size: 21px; font-weight: 750; color: var(--accent); line-height: 1.2; }
+    .stat-label { font-size: 12.5px; color: var(--text-3); margin-top: 2px; }
+    .section {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 24px 28px; margin-bottom: 20px; box-shadow: var(--shadow-sm);
+    }
+    .section-header {
+      display: flex; align-items: baseline; gap: 12px;
+      border-bottom: 1px solid var(--border); padding-bottom: 11px; margin-bottom: 16px;
+    }
+    .sec-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 700;
+      color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border);
+      padding: 3px 8px; border-radius: 6px; flex-shrink: 0;
+    }
+    h2 { margin: 0; font-size: 19.5px; font-weight: 700; }
+    h3 { margin: 18px 0 8px; font-size: 15.8px; font-weight: 700; color: var(--accent); }
+    h4 { margin: 14px 0 6px; font-size: 14.5px; font-weight: 700; color: var(--text); }
+    p { margin: 0 0 10px; color: var(--text-2); }
+    ul, ol { margin: 6px 0 12px; padding-left: 22px; color: var(--text-2); }
+    li { margin-bottom: 6px; }
+    li strong, p strong { color: var(--text); }
+    .callout {
+      border-radius: 10px; padding: 13px 16px; margin: 12px 0; font-size: 14.5px;
+      background: var(--accent-soft); border: 1px solid var(--accent-border); border-left: 4px solid var(--accent);
+      color: var(--text-2);
+    }
+    .callout-mem { background: var(--amber-soft); border-color: var(--amber-border); border-left-color: #d97706; }
+    .callout-tip { background: var(--teal-soft); border-color: var(--teal-border); border-left-color: var(--teal); }
+    .callout-title { font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 4px; color: var(--text); }
+    .table-wrap { overflow-x: auto; margin: 10px 0 14px; border: 1px solid var(--border); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
+    th { background: var(--surface-soft); color: var(--text); font-weight: 700; padding: 10px 14px; border-bottom: 1px solid var(--border-strong); }
+    td { padding: 10px 14px; border-bottom: 1px solid var(--border); color: var(--text-2); vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    .card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 12px 0; }
+    .mini-card {
+      background: var(--surface-soft); border: 1px solid var(--border);
+      border-radius: 10px; padding: 14px 16px;
+    }
+    .mini-card h4 { margin: 0 0 6px; color: var(--accent); font-size: 15px; }
+    .qa-box {
+      background: var(--surface-soft); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+      border-radius: 10px; padding: 13px 16px; margin-bottom: 12px;
+    }
+    .qa-q { font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .qa-a { color: var(--text-2); font-size: 14.5px; }
+    .footer { text-align: center; color: var(--text-3); font-size: 12.5px; margin-top: 26px; }
+    @media (max-width: 760px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .card-grid { grid-template-columns: 1fr; }
+      .section { padding: 18px 16px; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .topbar { display: none; }
+      .hero, .section, .stat-card { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="nav-links">
+        <a href="#p1">01 Nature</a>
+        <a href="#p2">02 Features</a>
+        <a href="#p3">03 Amendments</a>
+        <a href="#p4">04 Scope</a>
+        <a href="#p5">05 Institutions</a>
+        <a href="#p6">06 E-Gov &amp; Sign</a>
+        <a href="#p7">07 Cybercrime</a>
+        <a href="#p8">08 Prevention</a>
+        <a href="#p9">09 Penalties</a>
+        <a href="#p10">10 Tribunal</a>
+        <a href="#p11">11 Revision</a>
+        <a href="#p12">12 Cases &amp; Qs</a>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <a class="btn" href="./index.html">All Modules</a>
+        <button class="btn btn-primary" onclick="window.print()">Print / PDF</button>
+      </div>
+    </div>
+
+    <header class="hero">
+      <span class="eyebrow">BBA Sem V · Legal Aspects of Business · Module 5</span>
+      <h1>Information Technology Act, 2000 — Complete Study Notes</h1>
+      <p class="subtitle">Full, unabridged coverage of all 34 pages: Objectives, Definitions, Salient Features, Amendments (2008, Shreya Singhal, Jan Vishwas 2023, DPDP 2023), Cyber Law &amp; Cybercrime, Digital &amp; Electronic Signatures, Offences &amp; Penalties, Adjudication &amp; Appeals, Master Revision Tables, and 9 Case Illustrations &amp; Model Answers.</p>
+    </header>
+
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-label">Source Pages</div><div class="stat-val">34 / 34</div></div>
-      <div class="stat-card"><div class="stat-label">Parts</div><div class="stat-val">12 / 12</div></div>
-      <div class="stat-card"><div class="stat-label">Detail Level</div><div class="stat-val">100% Full Text</div></div>
-      <div class="stat-card"><div class="stat-label">Act Size</div><div class="stat-val">94 Sec · 13 Ch</div></div>
+      <div class="stat-card"><div class="stat-num">94 Sec</div><div class="stat-label">13 Chapters &amp; 2 Schedules</div></div>
+      <div class="stat-card"><div class="stat-num">17 Oct 2000</div><div class="stat-label">In Force (Dated 9 Jun 2000)</div></div>
+      <div class="stat-card"><div class="stat-num">12 Parts</div><div class="stat-label">100% Unabridged Coverage</div></div>
+      <div class="stat-card"><div class="stat-num">9 Cases + 9 Qs</div><div class="stat-label">Illustrations &amp; Model Answers</div></div>
+    </div>
+
+    <!-- PART 1 -->
+    <section class="section" id="p1">
+      <div class="section-header"><span class="sec-num">01</span><h2>Background, Nature and Structure of the IT Act</h2></div>
+
+      <h3>1.1 Why the Act Was Needed</h3>
+      <ul>
+        <li><strong>Technology and commerce:</strong> Computers, networks and electronic communication changed how people create, store, exchange and authenticate information. Contracts, orders, payments, applications and records moved from paper to electronic form. A legal framework was needed so electronic records and transactions could be recognised and used with confidence.</li>
+        <li><strong>Risks created by digital activity:</strong> Digital systems opened the door to unauthorised access, data alteration, impersonation, fraud, malware and misuse of information. Important systems, including those relevant to public administration and national security, could be attacked. Paper-based legal processes did not answer every question about electronic records and computer misconduct.</li>
+        <li><strong>Legislative response:</strong> The Information Technology Act, 2000 was enacted to give legal recognition to electronic records and electronic authentication, to facilitate e-commerce and e-governance, and to create legal consequences for specified computer-related acts.</li>
+      </ul>
+
+      <h3>1.2 What the Act Is</h3>
+      <ul>
+        <li>The <strong>Information Technology Act, 2000 (Act No. 21 of 2000)</strong> is India's primary legislation dealing with cybercrime and electronic commerce, commonly called the <strong>IT Act, 2000</strong>.</li>
+        <li>Framed on the basis of the <strong>UNCITRAL Model Law on Electronic Commerce, 1996</strong> (adopted by UN General Assembly resolution <strong>A/RES/51/162</strong> dated 30 January 1997 to achieve uniformity on alternatives to paper-based communication and storage).</li>
+        <li>First cyber law approved by the Indian Parliament; central statutory foundation for e-governance, e-banking, e-commerce, electronic authentication and specified cyber offences.</li>
+        <li><strong>Size:</strong> 94 sections, 13 chapters, and 2 schedules.</li>
+        <li><strong>Dates:</strong> Dated <strong>9 June 2000</strong> and came into force on <strong>17 October 2000</strong>. Operates on individuals regardless of nationality and location under Sections 1(2) and 75.</li>
+      </ul>
+
+      <h3>1.3 The Long Title and Preamble in Simple Words</h3>
+      <p>The Act is stated to be one:</p>
+      <ol>
+        <li>To give legal recognition to transactions carried out by electronic data interchange and other means of electronic communication (<strong>"electronic commerce"</strong>), using alternatives to paper-based communication and storage;</li>
+        <li>To facilitate electronic filing of documents with Government agencies; and</li>
+        <li>To amend the <strong>Indian Penal Code</strong>, the <strong>Indian Evidence Act, 1872</strong>, the <strong>Bankers' Books Evidence Act, 1891</strong>, and the <strong>Reserve Bank of India Act, 1934</strong>, and for connected matters.</li>
+      </ol>
+      <p>The preamble also records that the UN resolution recommends uniformity of law and that the Act aims to promote efficient delivery of Government services by means of reliable electronic records.</p>
+
+      <div class="callout callout-tip">
+        <div class="callout-title">Exam Tip — Dual Purpose</div>
+        The Act is both an <strong>enabling law</strong> (makes electronic records, signatures and transactions legally workable) and a <strong>regulatory and penal law</strong> (deals with specified cyber misconduct). Never describe it only as a law that punishes hackers — its e-commerce and e-governance functions are equally important.
+      </div>
+
+      <h3>1.4 Meaning and Scope</h3>
+      <ul>
+        <li>Deals with legal recognition of electronic records and electronic signatures, and with specified offences and regulatory matters involving computer resources.</li>
+        <li>Has <strong>extra-territorial reach</strong>: conduct outside India involving a computer, computer system or network located in India falls within the Act (Sections 1(2) and 75).</li>
+      </ul>
+
+      <div class="callout callout-mem">
+        <div class="callout-title">Note — Do Not Over-Apply the Act</div>
+        Not every online dispute is an offence under the IT Act. Conduct must satisfy the ingredients of a particular provision, and a single incident may involve other laws. Always separate: <strong>(a)</strong> a civil contravention, <strong>(b)</strong> a criminal offence, <strong>(c)</strong> a contractual dispute, and <strong>(d)</strong> a technical security incident.
+      </div>
+
+      <h3>1.5 Chapter Map (Orientation)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Chapter</th><th>Sections</th><th>Subject</th></tr></thead>
+          <tbody>
+            <tr><td><strong>II</strong></td><td>3, 3A</td><td>Digital signature and electronic signature</td></tr>
+            <tr><td><strong>III</strong></td><td>4 – 10A</td><td>Electronic governance (legal recognition of electronic records and signatures; use in Government; retention)</td></tr>
+            <tr><td><strong>VI</strong></td><td>17 – 34</td><td>Regulation of Certifying Authorities (including the Controller, s.17)</td></tr>
+            <tr><td><strong>IX</strong></td><td>43 – 47</td><td>Penalties, Compensation and Adjudication (civil contraventions; Adjudicating Officer)</td></tr>
+            <tr><td><strong>X</strong></td><td>48 – 64</td><td>Appellate Tribunal (originally the Cyber Appellate Tribunal)</td></tr>
+            <tr><td><strong>XI</strong></td><td>65 – 78</td><td>Offences (criminal provisions: ss.65 to 74 are covered in these notes)</td></tr>
+            <tr><td><strong>XII</strong></td><td>79</td><td>Intermediaries not to be liable in certain cases</td></tr>
+            <tr><td><strong>XIII</strong></td><td>80 – 94</td><td>Miscellaneous (including powers of police officers to enter, search and arrest, s.80)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PART 2 -->
+    <section class="section" id="p2">
+      <div class="section-header"><span class="sec-num">02</span><h2>Objectives, Significance and Salient Features</h2></div>
+
+      <h3>2.1 Objectives of the Act</h3>
+      <h4>Broad Objectives</h4>
+      <ol>
+        <li>Promote efficient delivery of government services electronically and facilitate digital transactions between firms and individuals.</li>
+        <li>Impose penalties on cybercrimes such as data theft, identity theft and cyberstalking in order to create a secure cyber landscape.</li>
+        <li>Formulate rules and regulations that monitor cyber activity and electronic mediums of communication and commerce.</li>
+        <li>Promote the expansion of, and foster innovation and entrepreneurship in, the Indian IT/ITES sector.</li>
+      </ol>
+
+      <h4>Specific Objectives</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Objective</th><th>Explanation</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Legal recognition of electronic records</strong></td><td>Where law requires information in writing, an electronic record can serve, subject to the Act's conditions and exclusions.</td></tr>
+            <tr><td><strong>Electronic filing with Government</strong></td><td>Facilitates electronic filing, issue, grant, receipt and retention of documents by Government agencies where relevant law and procedure permit. Supports e-governance and reduces paperwork.</td></tr>
+            <tr><td><strong>Recognition of electronic authentication</strong></td><td>Gives legal recognition to digital signatures and electronic signatures that meet statutory requirements. Authentication shows who signed and whether the record was altered.</td></tr>
+            <tr><td><strong>Electronic storage</strong></td><td>Electronic storage can replace paper storage when legal requirements are satisfied.</td></tr>
+            <tr><td><strong>Reducing cybercrime</strong></td><td>Defines specified computer-related offences and prescribes penalties or compensation, discouraging unlawful interference with computer resources.</td></tr>
+            <tr><td><strong>Consequential amendments</strong></td><td>Amends the IPC, Indian Evidence Act 1872, Bankers' Books Evidence Act 1891, and RBI Act 1934 to accommodate electronic records. <em>(The IPC has since been replaced by the Bharatiya Nyaya Sanhita, 2023, in force 1 July 2024.)</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2.2 Significance of the Act</h3>
+      <ul>
+        <li><strong>(a) E-commerce and e-governance:</strong> Legal certainty (electronic records are not denied legal effect merely because they are electronic); electronic signatures recognised as legal equivalent of handwritten signatures; business efficiency (less paperwork, searchable databases, cross-border service); online government filings; and trust in source and integrity.</li>
+        <li><strong>(b) Institutions created:</strong> Controller of Certifying Authorities (CCA) licenses/regulates CAs and sets standards; Adjudicating Officers deal with contraventions; Appellate Tribunal (now TDSAT) hears appeals.</li>
+        <li><strong>(c) Data, compensation and liability:</strong> Individuals can seek compensation for damage/unauthorised misuse (s.43; s.43A for body corporates failing to protect sensitive personal data). Criminalises identity theft, personation, privacy violations, cyber terrorism, and unlawful publication. Protects Critical Information Infrastructure (e.g., communication networks, power grids).</li>
+      </ul>
+
+      <div class="callout callout-tip">
+        <div class="callout-title">Exam Tip — Keep Three Ideas Separate</div>
+        Write separately about: <strong>(a)</strong> legal recognition of electronic transactions, <strong>(b)</strong> civil compensation for specified contraventions, and <strong>(c)</strong> criminal punishment for offences. They are related but not interchangeable.
+      </div>
+
+      <h3>2.3 Salient Features of the Act</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Feature</th><th>Explanation and Accuracy Notes</th></tr></thead>
+          <tbody>
+            <tr><td><strong>a</strong></td><td>Electronic contracts made through secure electronic channels are legally valid.</td><td>Flows from legal recognition of electronic records (s.4). Some documents are excluded (see Part 4).</td></tr>
+            <tr><td><strong>b</strong></td><td>Legal recognition for digital signatures.</td><td>Digital signature: s.3. Wider electronic signature concept: s.3A (see Part 6).</td></tr>
+            <tr><td><strong>c</strong></td><td>Security measures for electronic records and digital signatures.</td><td>The Act provides for secure electronic records and secure signatures and for security procedures.</td></tr>
+            <tr><td><strong>d</strong></td><td>Procedure for appointing Adjudicating Officers to hold inquiries.</td><td>Section 46. Officer not below the rank of Director to the Government of India (or equivalent in a State).</td></tr>
+            <tr><td><strong>e</strong></td><td>Provision for a Cyber Regulatory Appellate Tribunal to hear appeals against orders of the Controller or Adjudicating Officer.</td><td>Chapter X. Now the Appellate Tribunal is TDSAT (from 26 May 2017). See Part 10.</td></tr>
+            <tr><td><strong>f</strong></td><td>Appeal against the Tribunal's order lies only to the High Court.</td><td>Section 62: within 60 days, extendable by a further 60 for sufficient cause.</td></tr>
+            <tr><td><strong>g</strong></td><td>Digital signatures use an asymmetric cryptosystem and a hash function.</td><td>Section 3. See Part 6.</td></tr>
+            <tr><td><strong>h</strong></td><td>Controller of Certifying Authorities licenses and regulates CAs and acts as repository of digital signatures.</td><td>Section 17 provides for the Controller. Repository role described as a feature of the original Act; check current text before relying on it.</td></tr>
+            <tr><td><strong>i</strong></td><td>The Act applies to offences or contraventions committed outside India.</td><td>Sections 1(2) and 75: where the conduct involves a computer, system or network located in India.</td></tr>
+            <tr><td><strong>j</strong></td><td>Senior police and other officers can enter any public place and search and arrest without warrant.</td><td>Section 80. The 2008 amendment raised the minimum rank to Inspector (earlier DSP). Applies on reasonable suspicion of offences under the Act.</td></tr>
+            <tr><td><strong>k</strong></td><td>Cyber Regulations Advisory Committee to advise the Central Government and the Controller.</td><td>An advisory body listed as a salient feature.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PART 3 -->
+    <section class="section" id="p3">
+      <div class="section-header"><span class="sec-num">03</span><h2>Amendments and Later Developments</h2></div>
+
+      <h3>3.1 Timeline</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Development</th><th>Why It Matters</th></tr></thead>
+          <tbody>
+            <tr><td><strong>9 Jun 2000 / 17 Oct 2000</strong></td><td>IT Act, 2000 enacted; brought into force on 17 Oct 2000.</td><td>Starting point of Indian cyber law.</td></tr>
+            <tr><td><strong>2008 (in force 27 Oct 2009)</strong></td><td>Information Technology (Amendment) Act, 2008.</td><td>The big revision: electronic signatures (s.3A), new offences (66A–66F, 67B), s.43A, intermediaries, CERT-In.</td></tr>
+            <tr><td><strong>2011</strong></td><td>SPDI Rules (Reasonable Security Practices &amp; Sensitive Personal Data or Information).</td><td>Made under s.43A and s.87(2)(ob); core of data protection under the IT Act until the DPDP Act takes over.</td></tr>
+            <tr><td><strong>24 Mar 2015</strong></td><td><em>Shreya Singhal v. Union of India</em> (Supreme Court).</td><td>Section 66A struck down in its entirety as unconstitutional.</td></tr>
+            <tr><td><strong>26 May 2017</strong></td><td>Finance Act, 2017.</td><td>Functions of the Cyber Appellate Tribunal moved to TDSAT.</td></tr>
+            <tr><td><strong>28 Apr 2022</strong></td><td>CERT-In Directions under s.70B.</td><td>Specified entities must report listed incidents within <strong>6 hours</strong>.</td></tr>
+            <tr><td><strong>11 Aug 2023 (in force 30 Nov 2023)</strong></td><td>Jan Vishwas (Amendment of Provisions) Act, 2023.</td><td>Revised penalties in ss.33, 44, 45, 67C, 68, 69B, 70B, 72, 72A; omitted s.66A.</td></tr>
+            <tr><td><strong>1 Jul 2024</strong></td><td>Bharatiya Nyaya Sanhita, 2023 replaces the IPC.</td><td>IPC references are now historical.</td></tr>
+            <tr><td><strong>13 Nov 2025 (to 13 May 2027)</strong></td><td>DPDP Act, 2023 commencement notification &amp; Rules (s.44(2) takes effect 18 months later).</td><td>Omits s.43A of the IT Act on commencement of s.44(2), <strong>13 May 2027</strong>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3.2 The 2008 Amendment at a Glance</h3>
+      <ul>
+        <li>Laid emphasis on data privacy and information security (e.g., s.43A on body corporates and s.72A on disclosure in breach of a lawful contract).</li>
+        <li>Defined <strong>cyber cafe</strong>.</li>
+        <li>Made digital signature recognition technology-neutral by bringing in the broader <strong>electronic signature (s.3A)</strong>.</li>
+        <li>Defined the security process to be followed by a corporate (reasonable security practices).</li>
+        <li>Redefined the role of intermediaries (conditional protection, s.79).</li>
+        <li>Recognised the Indian Computer Emergency Response Team (<strong>CERT-In, s.70B</strong>).</li>
+        <li>Made way for new crimes: child pornography (s.67B), cyber terrorism (s.66F), identity theft, cheating by personation, and privacy violation (ss.66C–66E).</li>
+        <li>Vested an <strong>Inspector</strong> with the right to investigate cyber crimes (earlier done by a DSP).</li>
+      </ul>
+
+      <h3>3.3 Section 66A: What It Was and Why It Is Gone</h3>
+      <p>Section 66A punished sending offensive messages through communication services: (1) grossly offensive or menacing information, (2) false information sent to cause annoyance, inconvenience, danger, obstruction, insult, injury, criminal intimidation, enmity, hatred or ill will, or (3) email/messages to cause annoyance/inconvenience or deceive/mislead.</p>
+      <p>Because terms like "offensive", "annoyance", and "inconvenience" were vague, harmless speech was penalised. The Supreme Court struck it down in <strong><em>Shreya Singhal v. Union of India</em> (24 March 2015)</strong> for violating Article 19 freedom of speech and expression. The Ministry of Home Affairs reminded police not to register cases under it, and the <strong>Jan Vishwas Act, 2023</strong> formally omitted it.</p>
+      <div class="callout">
+        <div class="callout-title">Note — Related Points from Shreya Singhal</div>
+        The same judgment upheld <strong>Section 69A</strong> (blocking of public access to information) with its safeguards and read down <strong>Section 79</strong> (intermediary protection) so that an intermediary must act on a court order or government notification.
+      </div>
+
+      <h3>3.4 Jan Vishwas (Amendment of Provisions) Act, 2023</h3>
+      <p>Assent on <strong>11 August 2023</strong>; IT Act amendments in force from <strong>30 November 2023</strong> (MeitY notification dated 31 October 2023). Converted several imprisonment-based provisions into monetary penalties and revised other figures:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Section</th><th>Before</th><th>After (From 30 Nov 2023)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>33(2)</strong> Failure to surrender licence</td><td>Imprisonment up to 6 months or fine up to ₹10,000 or both.</td><td>Penalty up to <strong>₹5 lakh</strong>.</td></tr>
+            <tr><td><strong>44(a)</strong> Failure to furnish document, return or report to CCA/CA</td><td>Up to ₹1.5 lakh for each failure.</td><td>Up to <strong>₹15 lakh</strong> for each failure.</td></tr>
+            <tr><td><strong>44(b)</strong> Failure to file return or furnish info within time</td><td>Up to ₹5,000 per day.</td><td>Up to <strong>₹50,000 per day</strong>.</td></tr>
+            <tr><td><strong>44(c)</strong> Failure to maintain books of account or records</td><td>Up to ₹10,000 per day.</td><td>Up to <strong>₹1 lakh per day</strong>.</td></tr>
+            <tr><td><strong>45</strong> Residuary penalty</td><td>Compensation up to ₹25,000 or penalty up to ₹25,000.</td><td>Penalty up to <strong>₹1 lakh</strong>, plus compensation up to <strong>₹10 lakh</strong> (intermediary/company/body corporate) or <strong>₹1 lakh</strong> (any other person). Also covers contraventions of directions and orders.</td></tr>
+            <tr><td><strong>46</strong> Adjudication</td><td>Claims "for injury or damage" up to ₹5 crore.</td><td>Words "injury or" omitted; "damage" up to ₹5 crore; larger claims vest in the competent court.</td></tr>
+            <tr><td><strong>66A</strong> Offensive messages</td><td>Struck down in 2015 but still printed.</td><td><strong>Omitted.</strong></td></tr>
+            <tr><td><strong>67C(2)</strong> Intermediary fails to preserve/retain info</td><td>Imprisonment up to 3 years and fine.</td><td>Penalty up to <strong>₹25 lakh</strong>.</td></tr>
+            <tr><td><strong>68(2)</strong> Non-compliance with Controller's order</td><td>Imprisonment up to 2 years or fine up to ₹1 lakh or both.</td><td>Penalty up to <strong>₹25 lakh</strong>.</td></tr>
+            <tr><td><strong>69B(4)</strong> Intermediary fails to assist in traffic-data monitoring</td><td>Imprisonment up to 3 years and fine.</td><td>Imprisonment up to 1 year, or fine up to <strong>₹1 crore</strong>, or both.</td></tr>
+            <tr><td><strong>70B(7)</strong> Failure to comply with CERT-In direction</td><td>Imprisonment up to 1 year or fine up to ₹1 lakh or both.</td><td>Imprisonment up to 1 year, or fine up to <strong>₹1 crore</strong>, or both.</td></tr>
+            <tr><td><strong>72</strong> Breach of confidentiality and privacy</td><td>Imprisonment up to 2 years or fine up to ₹1 lakh or both.</td><td>Penalty up to <strong>₹5 lakh</strong>.</td></tr>
+            <tr><td><strong>72A</strong> Disclosure in breach of lawful contract</td><td>Imprisonment up to 3 years or fine up to ₹5 lakh or both.</td><td>Penalty up to <strong>₹25 lakh</strong>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3.5 Data Protection: Section 43A, SPDI Rules and DPDP Act, 2023</h3>
+      <ul>
+        <li><strong>Section 43A</strong> makes a body corporate negligent in implementing reasonable security practices for sensitive personal data or information liable to pay compensation. The <strong>SPDI Rules, 2011</strong> were made under s.43A and s.87(2)(ob).</li>
+        <li>The <strong>Digital Personal Data Protection (DPDP) Act, 2023</strong> (assent 11 Aug 2023) provides in s.44(2) that s.43A and s.87(2)(ob) of the IT Act are to be omitted.</li>
+        <li>The DPDP Rules, 2025 were notified on <strong>13 November 2025</strong>; s.44(2) takes effect 18 months later on <strong>13 May 2027</strong>.</li>
+      </ul>
+    </section>
+
+    <!-- PART 4 -->
+    <section class="section" id="p4">
+      <div class="section-header"><span class="sec-num">04</span><h2>Applicability, Non-Applicability and Key Terms</h2></div>
+
+      <h3>4.1 Applicability</h3>
+      <ul>
+        <li><strong>Territorial extent — s.1(2):</strong> Extends to the whole of India; does not depend on citizenship and has extra-territorial jurisdiction.</li>
+        <li><strong>Offences outside India — s.1(2) with s.75:</strong> If conduct constituting an offence or contravention involves a computer, computer system or computer network located in India, the person is punishable under the Act irrespective of nationality, even if the act was done outside India.</li>
+        <li><strong>Practical limit:</strong> Lack of international cooperation is the only limitation — the law may apply, but enforcement against a person abroad depends on cooperation from other countries.</li>
+      </ul>
+      <div class="callout callout-tip">
+        <div class="callout-title">Exam Tip — Section 75 in One Line</div>
+        Applies to any offence or contravention committed outside India by any person, of any nationality, if the act involves a computer, computer system or computer network located in India.
+      </div>
+
+      <h3>4.2 Non-Applicability — Section 1(4) and the First Schedule</h3>
+      <p>The IT Act, 2000 <strong>does not apply</strong> to the following documents or transactions:</p>
+      <ol>
+        <li>Execution of a <strong>negotiable instrument</strong> under the Negotiable Instruments Act, 1881, <strong>except cheques</strong>.</li>
+        <li>Execution of a <strong>power of attorney</strong> under the Powers of Attorney Act, 1882.</li>
+        <li>Creation of a <strong>trust</strong> under the Indian Trusts Act, 1882.</li>
+        <li>Execution of a <strong>will</strong> under the Indian Succession Act, 1925, including any other testamentary disposition by whatever name called.</li>
+        <li>A <strong>contract for the sale or conveyance of immovable property</strong> or any interest in such property.</li>
+        <li>Any other class of documents or transactions that the Central Government notifies in the Gazette.</li>
+      </ol>
+      <div class="callout callout-mem">
+        <div class="callout-title">Remember — Memory Aid: N-P-T-W-I</div>
+        <strong>N</strong>egotiable instruments (not cheques), <strong>P</strong>ower of attorney, <strong>T</strong>rust, <strong>W</strong>ill, <strong>I</strong>mmovable property contracts — plus "notified classes".
+      </div>
+
+      <h3>4.3 Key Terms for Quick Recall</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Term</th><th>Meaning for Exam Purposes</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Electronic record</strong></td><td>Information generated, sent, received or stored electronically.</td></tr>
+            <tr><td><strong>Computer resource</strong></td><td>Statutory term covering computers, systems, networks, data, databases and software.</td></tr>
+            <tr><td><strong>Intermediary</strong></td><td>Person who receives, stores or transmits an electronic record on behalf of another, or provides a service in relation to it. Conditionally protected from liability (s.79) if statutory requirements and due diligence are met.</td></tr>
+            <tr><td><strong>Digital signature</strong></td><td>Section 3: authentication of an electronic record using an asymmetric cryptosystem and a hash function.</td></tr>
+            <tr><td><strong>Electronic signature</strong></td><td>Wider Section 3A category: authentication by a reliable electronic technique specified in the Second Schedule; technology neutral.</td></tr>
+            <tr><td><strong>Certifying Authority (CA)</strong></td><td>A licensed entity that issues Digital Signature Certificates.</td></tr>
+            <tr><td><strong>Controller of Certifying Authorities (CCA)</strong></td><td>Supervises and regulates CAs (s.17).</td></tr>
+            <tr><td><strong>Subscriber</strong></td><td>The person in whose name a Digital Signature Certificate is issued; responsible for safeguarding the private key.</td></tr>
+            <tr><td><strong>Adjudicating Officer</strong></td><td>Officer who decides specified contraventions and claims for penalty or compensation (s.46).</td></tr>
+            <tr><td><strong>Critical Information Infrastructure</strong></td><td>Computer resources whose disruption or destruction would seriously affect national security, the economy, public health or safety; may be declared a protected system (s.70).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PART 5 -->
+    <section class="section" id="p5">
+      <div class="section-header"><span class="sec-num">05</span><h2>Institutional Framework</h2></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Institution</th><th>Section</th><th>Role</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Controller of Certifying Authorities (CCA)</strong></td><td>s.17</td><td>Supervises, licenses and regulates CAs; lays down standards/procedures for DSCs; appoints Certifying Agencies; can direct a CA to take measures or cease activities (s.68).</td></tr>
+            <tr><td><strong>Certifying Authority (CA)</strong></td><td>Ch. VI</td><td>Licensed to issue Digital Signature Certificates after verifying applicants' identity under prescribed procedures.</td></tr>
+            <tr><td><strong>CERT-In (Indian Computer Emergency Response Team)</strong></td><td>s.70B</td><td>National nodal agency for cyber-incident response: collects, analyses and disseminates incident information, issues alerts, advisories and directions, and coordinates response.</td></tr>
+            <tr><td><strong>Adjudicating Officer</strong></td><td>s.46</td><td>Holds inquiries into specified contraventions (Ch. IX) and awards penalty or compensation; has civil-court powers. Jurisdiction up to <strong>₹5 crore</strong>.</td></tr>
+            <tr><td><strong>Appellate Tribunal (originally Cyber Appellate Tribunal)</strong></td><td>Ch. X (ss.48–64)</td><td>Hears appeals against orders of the Controller or Adjudicating Officer. Functions moved to <strong>TDSAT</strong> from 26 May 2017 (Finance Act, 2017).</td></tr>
+            <tr><td><strong>High Court</strong></td><td>s.62</td><td>Hears appeals from the Tribunal's order, on any question of fact or law, within <strong>60 days</strong> (extendable by 60).</td></tr>
+            <tr><td><strong>Cyber Regulations Advisory Committee</strong></td><td>Advisory</td><td>Advises the Central Government and the Controller.</td></tr>
+            <tr><td><strong>Police officers (Inspector and above)</strong></td><td>ss.78, 80</td><td>Investigation of offences by an officer not below rank of Inspector; power to enter public places and search and arrest without warrant on reasonable suspicion.</td></tr>
+            <tr><td><strong>Central / State Governments</strong></td><td>ss.69, 70</td><td>May direct interception, monitoring or decryption (s.69) and declare protected systems (s.70).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-tip">
+        <div class="callout-title">Exam Tip — Exam-Ready Distinction</div>
+        The <strong>CA</strong> issues the certificate; the <strong>CCA</strong> regulates the CA framework; the <strong>subscriber</strong> holds and uses the key pair; the <strong>recipient</strong> verifies using the public key. <strong>CERT-In</strong> responds to cyber incidents. The <strong>Adjudicating Officer</strong> decides civil contraventions; <strong>criminal courts</strong> try offences.
+      </div>
+    </section>
+
+    <!-- PART 6 -->
+    <section class="section" id="p6">
+      <div class="section-header"><span class="sec-num">06</span><h2>Electronic Governance, Digital Signatures &amp; Electronic Signatures</h2></div>
+
+      <h3>6.1 Electronic Governance (Sections 4 to 7)</h3>
+      <p>Electronic governance means applying legal rules and regulations to manage, control and administer government processes conducted through electronic means.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Section</th><th>What It Provides</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td><strong>4</strong></td><td>Legal recognition of electronic records.</td><td>Where law requires information in writing, an electronic record satisfies this if rendered/made available in electronic form and accessible for later reference, subject to exclusions. Equivalent of paper documents.</td></tr>
+            <tr><td><strong>5</strong></td><td>Legal recognition of electronic signatures.</td><td>Where law requires a signature, met by an electronic signature affixed in the prescribed manner (digital signatures are one form).</td></tr>
+            <tr><td><strong>6</strong></td><td>Use of electronic records and signatures in Government and its agencies.</td><td>Removes red tape: online filing of documents, electronic issue of licences/approvals, and digital receipt/payment of money.</td></tr>
+            <tr><td><strong>7</strong></td><td>Retention of electronic records.</td><td>Authorises keeping electronic records to meet legal requirements to retain records.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-tip">
+        <div class="callout-title">Exam Tip — Do Not Overstate Sections 4 and 5</div>
+        They do not make every digital file admissible or every pasted signature image legally sufficient; always write <em>"subject to the Act and applicable requirements"</em>. Memory aid: <strong>Section 4 = electronic records; Section 5 = electronic signatures</strong>.
+      </div>
+
+      <h3>6.2 Digital Signature: Meaning and Purpose (Section 3)</h3>
+      <ul>
+        <li>Authenticates an electronic record using the prescribed <strong>asymmetric cryptosystem</strong> and <strong>hash function</strong> (cryptographic method, not a pasted image of a handwritten signature).</li>
+        <li><strong>Purpose:</strong> Recipient verifies <strong>authentication</strong> (linked to holder of private key) and <strong>integrity</strong> (signed content has not changed after signing).</li>
+        <li><strong>Asymmetric cryptography:</strong> Mathematically related key pair — <strong>private key</strong> stays confidential with subscriber; <strong>public key</strong> is shared for verification.</li>
+        <li><strong>Hash function:</strong> Produces a fixed-length hash value (message digest); any small change produces a different hash.</li>
+        <li><strong>Limit:</strong> A verified signature does not prove every statement in the document is true or that the signer had legal authority for every transaction.</li>
+      </ul>
+
+      <h3>6.3 How a Digital Signature Works (5 Steps)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Step</th><th>What Happens</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. Prepare the record</strong></td><td>Sender creates the electronic document; signature software processes the exact content.</td></tr>
+            <tr><td><strong>2. Generate a hash</strong></td><td>A hash function produces a message digest (compact representation of the content).</td></tr>
+            <tr><td><strong>3. Sign with private key</strong></td><td>Sender's private key is applied to the hash under the cryptographic algorithm to create the digital signature.</td></tr>
+            <tr><td><strong>4. Send</strong></td><td>Sender transmits the record, the signature, and the relevant certificate information.</td></tr>
+            <tr><td><strong>5. Verify with public key</strong></td><td>Recipient's software uses signer's public key to verify the signature and recomputes the hash. If it matches, the record is unaltered and corresponds to the key pair.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card-grid">
+        <div class="mini-card">
+          <h4>Remember — Key Security</h4>
+          <p>The private key must stay under the subscriber's control. If compromised, another person can create signatures appearing to come from the subscriber. Protect tokens/credentials and report compromise promptly (compare s.66C).</p>
+        </div>
+        <div class="mini-card">
+          <h4>Exam Tip — Altered After Signing</h4>
+          <p>If a digital document is changed after signing, the recomputed hash by the recipient will <strong>not match</strong> the signed hash, so verification fails — that is how tampering is detected.</p>
+        </div>
+      </div>
+
+      <h3>6.4 Digital Signature Certificates (DSC) &amp; Certifying Authorities (CA)</h3>
+      <ul>
+        <li><strong>CA:</strong> Licensed entity issuing DSCs after prescribed identity verification.</li>
+        <li><strong>DSC:</strong> Links subscriber's identity with their public key; recipients check validity, identity details, issuing authority, expiry, and revocation status.</li>
+        <li><strong>Practical details (MCA21 &amp; Issuance):</strong> Mandatory for all company/LLP filings under <strong>MCA21</strong> (Class-II or above signing certificate; existing valid DSC can be reused). It is illegal to use another person's digital signature. Validity is typically <strong>1 or 2 years</strong> (renewable). Cost has 3 elements: USB token (one-time), issuance cost, renewal cost. Obtained via CA with self-attested documents, <strong>Aadhaar e-KYC</strong>, or a Bank Manager-certified letter/certificate.</li>
+      </ul>
+
+      <h3>6.5 Electronic Signature (Section 3A) &amp; 6.6 Comparison</h3>
+      <p><strong>Section 3A</strong> recognises electronic signatures using reliable electronic techniques specified in the <strong>Second Schedule</strong> — it is technology-neutral (e.g., <strong>Aadhaar e-KYC based e-Sign</strong>, notified 2015). A scanned/pasted image of a handwritten signature is <strong>not</strong> automatically valid under s.3A.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Basis</th><th>Digital Signature</th><th>Electronic Signature</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Section</strong></td><td>Section 3</td><td>Section 3A and the Second Schedule</td></tr>
+            <tr><td><strong>Nature</strong></td><td>Defined public-key cryptographic method (asymmetric cryptosystem + hash function).</td><td>Technology-neutral umbrella category; includes digital signatures and other reliable techniques.</td></tr>
+            <tr><td><strong>Verification</strong></td><td>Using subscriber's public key and cryptographic verification process.</td><td>By the procedure prescribed for that method.</td></tr>
+            <tr><td><strong>Example</strong></td><td>Signature backed by a DSC from a CA.</td><td>Aadhaar e-KYC based e-Sign.</td></tr>
+            <tr><td><strong>Relationship</strong></td><td>A specific form within the electronic-signature framework.</td><td>The wider category.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-tip">
+        <div class="callout-title">Exam Tip — Common Mistake</div>
+        Do not write that digital signature and electronic signature are unrelated: a digital signature is a <strong>specific form</strong> within the broader electronic-signature framework.
+      </div>
+    </section>
+
+    <!-- PART 7 -->
+    <section class="section" id="p7">
+      <div class="section-header"><span class="sec-num">07</span><h2>Cyber Law, Cybercrime and Its Classification</h2></div>
+
+      <h3>7.1 Cyber Law in India &amp; 7.2 Scope</h3>
+      <p><strong>Cyber law</strong> means the legal rules governing computers, digital networks, electronic communications, electronic records, online transactions, data, and conduct in cyberspace (both enabling rules and prohibitions/penalties). Related instruments include the IT Act, IPC (now <strong>Bharatiya Nyaya Sanhita, 2023</strong> in force 1 Jul 2024), IT Rules, Companies Act 2013, and the National Cyber Security Framework (NCFS). <strong>Six areas of scope:</strong> (1) E-commerce, (2) Online contracts, (3) Business software patenting, (4) E-taxation, (5) E-governance (ss.4–7), (6) Cyber crimes.</p>
+
+      <h3>7.3 Meaning and Nature of Cybercrime</h3>
+      <p>A <strong>cybercrime</strong> is an unlawful act in which a computer, computer system, computer network, or computer resource is the <strong>target, tool, or medium</strong> of the offence:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Role of Computer</th><th>Explanation</th><th>Examples</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Target</strong></td><td>Offender attacks the computer system or data in it.</td><td>Unauthorised access, damaging data, introducing malware, tampering with source documents.</td></tr>
+            <tr><td><strong>Tool</strong></td><td>Offender uses a computer/network to commit another wrongdoing.</td><td>Identity theft, online impersonation, cheating by personation.</td></tr>
+            <tr><td><strong>Medium</strong></td><td>Computer/network used to create, store, publish or transmit unlawful content.</td><td>Obscene or sexually explicit material; child sexual-abuse material.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>7.4 Classification of Cybercrimes by Victim</h3>
+      <ul>
+        <li><strong>1. Crimes against individuals (or their property):</strong> Email harassment, cyber-stalking, spreading obscene material, indecent exposure, unauthorised access/control, email spoofing, fraud/cheating; against property: computer vandalism, transmitting a virus, online trespassing, IP crimes, internet time theft.</li>
+        <li><strong>2. Crimes against organisations:</strong> Possessing unauthorised information, cyber terrorism against a government organisation, distributing pirated software.</li>
+        <li><strong>3. Crimes against society:</strong> Polluting youth through indecent exposure, trafficking, financial crimes, selling illegal articles, online gambling, forgery. <em>(Also: hacking, DoS attacks, email bombing.)</em></li>
+      </ul>
+
+      <h3>7.5 Types of Cybercrime and the Sections</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Offence</th><th>Section</th><th>Key Idea &amp; Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Identity theft</strong></td><td>66C</td><td>Fraudulent/dishonest use of another's electronic signature, password or unique ID (e.g., using stolen login credentials).</td></tr>
+            <tr><td><strong>Cheating by personation</strong></td><td>66D</td><td>Cheating by personation using a communication device/computer resource (e.g., fake bank employee getting OTP).</td></tr>
+            <tr><td><strong>Violation of privacy</strong></td><td>66E</td><td>Intentionally/knowingly capturing, publishing or transmitting image of a private area without consent.</td></tr>
+            <tr><td><strong>Obscene / sexually explicit material</strong></td><td>67, 67A</td><td>Publishing/transmitting obscene material (67) or sexually explicit acts (67A) electronically.</td></tr>
+            <tr><td><strong>Child sexually explicit material</strong></td><td>67B</td><td>Specified conduct involving material depicting children in sexually explicit acts.</td></tr>
+            <tr><td><strong>Tampering with source documents</strong></td><td>65</td><td>Knowingly/intentionally concealing, destroying or altering computer source code required by law to be kept.</td></tr>
+            <tr><td><strong>Computer-related offences</strong></td><td>66</td><td>Dishonest or fraudulent act referred to in s.43 (mental element turns civil contravention into crime).</td></tr>
+            <tr><td><strong>Receiving stolen computer resource</strong></td><td>66B</td><td>Dishonestly receiving/retaining stolen computer resource/device knowing/believing it is stolen.</td></tr>
+            <tr><td><strong>Cyber terrorism</strong></td><td>66F</td><td>Acts with intent to threaten India's unity, integrity, security, sovereignty or strike terror, incl. attacks on protected/critical systems.</td></tr>
+            <tr><td><strong>Preservation by intermediaries</strong></td><td>67C</td><td>Intermediaries must preserve/retain information as prescribed by CG.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>7.6 Common Cybercrimes in Detail</h3>
+      <ul>
+        <li><strong>(a) Hacking &amp; Unauthorised Access:</strong> Entering without permission and copying data (s.43 civil; s.66 criminal if dishonest/fraudulent). Security testing with written permission is different from unauthorised access.</li>
+        <li><strong>(b) Phishing:</strong> Deceptive message/email/website/call tricking a user into revealing credentials/OTPs (linked to s.66C and s.66D).</li>
+        <li><strong>(c) Identity Theft (s.66C):</strong> Dishonest/fraudulent use of another's electronic signature, password or unique ID.</li>
+        <li><strong>(d) Virus, Malware &amp; Ransomware:</strong> Code disrupting/spying/locking files for ransom (s.43 &amp; s.66).</li>
+        <li><strong>(e) Privacy Violations (s.66E):</strong> Private-area image without consent under circumstances violating privacy.</li>
+        <li><strong>(f) Cyber Terrorism (s.66F):</strong> Threatening national security/sovereignty or attacking critical infrastructure (e.g., power grid). Penalty: up to <strong>imprisonment for life</strong>.</li>
+      </ul>
+
+      <h3>7.7 Computer-Related Crimes Under IPC &amp; Special Laws</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Crime</th><th>Provision</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td>Sending threatening messages by email</td><td>Sec 503 IPC</td><td>Criminal intimidation</td></tr>
+            <tr><td>Sending defamatory messages by email</td><td>Sec 499, 500 IPC</td><td>Defamation and punishment</td></tr>
+            <tr><td>Forgery of electronic records</td><td>Sec 463, 470, 471 IPC</td><td>Forgery; forged document; using as genuine</td></tr>
+            <tr><td>Bogus websites, cyber frauds</td><td>Sec 420 IPC</td><td>Cheating</td></tr>
+            <tr><td>Email spoofing</td><td>Sec 416, 417, 463 IPC</td><td>Cheating by personation; forgery</td></tr>
+            <tr><td>Online sale of drugs</td><td>NDPS Act</td><td>Narcotic Drugs and Psychotropic Substances Act</td></tr>
+            <tr><td>Web-jacking</td><td>Sec 383 IPC</td><td>Extortion</td></tr>
+            <tr><td>Online sale of arms</td><td>Arms Act</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>7.8 Civil Contravention vs. Criminal Offence</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Basis</th><th>Civil Contravention (Ch. IX)</th><th>Criminal Offence (Ch. XI)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Sections</strong></td><td>43, 44, 45 (adjudication under 46)</td><td>65 to 74 and related provisions</td></tr>
+            <tr><td><strong>Remedy</strong></td><td>Penalty and/or compensation to affected person</td><td>Imprisonment and/or fine (or monetary penalty since 2023 in some sections)</td></tr>
+            <tr><td><strong>Decided by</strong></td><td>Adjudicating Officer (up to ₹5 Cr); larger claims by civil court</td><td>Criminal courts</td></tr>
+            <tr><td><strong>Mental element</strong></td><td>Not required for s.43 in general</td><td>Dishonest, fraudulent or other specified intent usually essential (e.g., s.66)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PART 8 -->
+    <section class="section" id="p8">
+      <div class="section-header"><span class="sec-num">08</span><h2>Prevention of Computer Crime and Reporting</h2></div>
+
+      <div class="callout callout-mem">
+        <div class="callout-title">Remember — Prevention in One Line: S-M-U-T-S-B</div>
+        <strong>S</strong>trong passwords, <strong>M</strong>FA, <strong>U</strong>pdates, <strong>T</strong>hink before you click, <strong>S</strong>ecure networks, <strong>B</strong>ackups.
+      </div>
+
+      <div class="card-grid">
+        <div class="mini-card">
+          <h4>8.1 Individual Users</h4>
+          <ul>
+            <li><strong>Strong credentials:</strong> Unique, long password/passphrase per account; password manager.</li>
+            <li><strong>Multi-factor authentication (MFA):</strong> Enable on email, banking, cloud, social media.</li>
+            <li><strong>Updates &amp; security software:</strong> Keep OS, browser, apps, firmware and antivirus updated.</li>
+            <li><strong>Think before clicking:</strong> Check sender, domain, spelling, urgency; never share OTP/PIN/password.</li>
+            <li><strong>Secure networks &amp; privacy:</strong> Avoid sensitive transactions on public Wi-Fi; lock devices; review privacy settings.</li>
+            <li><strong>Backups:</strong> Regular backups with at least one offline/separate copy against ransomware.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h4>8.2 Organisations and Institutions</h4>
+          <ul>
+            <li><strong>Technical controls:</strong> Firewalls, endpoint protection, encryption, access controls (least privilege), network segmentation.</li>
+            <li><strong>People &amp; awareness:</strong> Staff training on phishing/social engineering, realistic exercises, blame-free reporting.</li>
+            <li><strong>Incident response:</strong> Named decision-makers, responders, legal contacts, evidence-preservation and recovery plan.</li>
+            <li><strong>Backups &amp; continuity:</strong> Tested backups (restorable) and documented recovery procedures.</li>
+            <li><strong>Privacy &amp; governance:</strong> Lawful data collection, retention limits, breach-response processes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>8.3 CERT-In and Reporting</h3>
+      <ul>
+        <li><strong>CERT-In (s.70B):</strong> Under the <strong>CERT-In Directions dated 28 April 2022</strong>, specified entities must report listed cyber incidents within <strong>6 hours</strong> of noticing or being notified (organisational duty, not a universal 6-hour deadline for individual victims).</li>
+        <li><strong>Citizens:</strong> Report via the National Cyber Crime Reporting Portal (<strong>cybercrime.gov.in</strong>) and financial-fraud helpline <strong>1930</strong>, and contact the bank/platform promptly.</li>
+      </ul>
+    </section>
+
+    <!-- PART 9 -->
+    <section class="section" id="p9">
+      <div class="section-header"><span class="sec-num">09</span><h2>Penalties, Compensation, Adjudication &amp; Offences Section by Section</h2></div>
+
+      <h3>9.1 Chapter IX: Civil Contraventions (Sections 43 to 47)</h3>
+      <p><strong>Section 43 — Damage to computer, computer system, etc. (without permission):</strong> Liable to pay damages by way of compensation if a person without owner's permission: (1) accesses/secures access, (2) downloads/copies/extracts data, (3) introduces virus/contaminant, (4) damages computer/network/data/database, (5) disrupts system, (6) denies/prevents authorised access, (7) assists others in breaching law, (8) charges services used to another's account by tampering, (9) destroys/deletes/alters information or reduces its value/utility, or (10) steals/conceals/destroys/alters source code with intent to cause damage. <em>In addition to criminal liability under s.66.</em></p>
+      <p><strong>Section 43A — Failure to protect data:</strong> Body corporate negligent in maintaining reasonable security practices for sensitive personal data causing wrongful loss/gain is liable to compensate. <em>(To be omitted on 13 May 2027 under DPDP Act s.44(2).)</em></p>
+      <p><strong>Section 44:</strong> 44(a) failure to furnish document/return/report to CCA/CA: up to <strong>₹15 lakh</strong> each failure; 44(b) late filing: up to <strong>₹50,000/day</strong>; 44(c) failure to maintain books/records: up to <strong>₹1 lakh/day</strong>.</p>
+      <p><strong>Section 45 (Residuary):</strong> Penalty up to <strong>₹1 lakh</strong> + compensation up to <strong>₹10 lakh</strong> (intermediary/company/body corporate) or <strong>₹1 lakh</strong> (others); also covers contraventions of directions/orders.</p>
+      <p><strong>Sections 46 &amp; 47 (Adjudication):</strong> Central Government appoints Adjudicating Officer (rank of Director to GoI or State equivalent) with civil-court powers. Pecuniary limit: claims up to <strong>₹5 crore</strong> (above that, competent court). Under s.47, considers unfair advantage, loss caused, and repetitive nature.</p>
+
+      <h3>9.2 Chapter XI: Criminal Offences (Sections 65 to 76)</h3>
+      <ul>
+        <li><strong>Section 65 — Tampering with computer source documents:</strong> Knowingly/intentionally concealing, destroying, or altering source code required by law. <em>Punishment:</em> Up to <strong>3 years</strong> imprisonment, or fine up to <strong>₹2 lakh</strong>, or both.</li>
+        <li><strong>Section 66 — Computer-related offences:</strong> Dishonestly or fraudulently doing any s.43 act. <em>Punishment:</em> Up to <strong>3 years</strong>, or fine up to <strong>₹5 lakh</strong>, or both.</li>
+        <li><strong>Section 66A — Not enforceable:</strong> Struck down 24 Mar 2015; formally omitted by Jan Vishwas Act, 2023.</li>
+        <li><strong>Section 66B — Receiving stolen computer resource/device:</strong> Dishonestly receiving/retaining knowing it is stolen. <em>Punishment:</em> Up to <strong>3 years</strong>, or fine up to <strong>₹1 lakh</strong>, or both.</li>
+        <li><strong>Section 66C — Identity theft:</strong> Fraudulent/dishonest use of another's electronic signature, password or unique ID. <em>Punishment:</em> Up to <strong>3 years</strong> and fine up to <strong>₹1 lakh</strong>.</li>
+        <li><strong>Section 66D — Cheating by personation using computer resource:</strong> <em>Punishment:</em> Up to <strong>3 years</strong> and fine up to <strong>₹1 lakh</strong>. <em>(Exam tip: 66C = misuse of identity feature; 66D = cheating by personation.)</em></li>
+        <li><strong>Section 66E — Violation of privacy:</strong> Capturing/publishing/transmitting image of private area without consent. <em>Punishment:</em> Up to <strong>3 years</strong>, or fine up to <strong>₹2 lakh</strong>, or both.</li>
+        <li><strong>Section 66F — Cyber terrorism:</strong> Threatening unity, integrity, security, sovereignty or striking terror (incl. critical infrastructure). <em>Punishment:</em> Up to <strong>imprisonment for life</strong>.</li>
+        <li><strong>Section 67 — Obscene material:</strong> 1st conviction: up to <strong>3 years</strong> + <strong>₹5 lakh</strong>; subsequent: up to <strong>5 years</strong> + <strong>₹10 lakh</strong>.</li>
+        <li><strong>Section 67A — Sexually explicit act/conduct:</strong> 1st: up to <strong>5 years</strong> + <strong>₹10 lakh</strong>; subsequent: up to <strong>7 years</strong> + <strong>₹10 lakh</strong>.</li>
+        <li><strong>Section 67B — Child sexually explicit material:</strong> 1st: up to <strong>5 years</strong> + <strong>₹10 lakh</strong>; subsequent: up to <strong>7 years</strong> + <strong>₹10 lakh</strong>.</li>
+        <li><strong>Section 67C — Intermediary preservation/retention:</strong> Now penalty up to <strong>₹25 lakh</strong> (post-2023; earlier 3 years + fine).</li>
+        <li><strong>Section 68 — Controller's directions:</strong> Non-compliance now penalty up to <strong>₹25 lakh</strong> (earlier 2 years or ₹1 lakh or both).</li>
+        <li><strong>Section 69 — Interception, monitoring or decryption:</strong> Failure to comply: up to <strong>7 years</strong> and fine (unspecified).</li>
+        <li><strong>Section 70 — Protected system (Critical Information Infrastructure):</strong> Securing/attempting access in contravention: up to <strong>10 years</strong> and fine (unspecified).</li>
+        <li><strong>Section 71 — Misrepresentation / suppression of material fact:</strong> To CCA/CA for licence or ESC. Up to <strong>2 years</strong>, or fine up to <strong>₹1 lakh</strong>, or both.</li>
+        <li><strong>Section 72 (Breach of confidentiality/privacy by official exercising statutory power) vs. Section 72A (Disclosure in breach of lawful contract):</strong> Post-2023 penalties: s.72 up to <strong>₹5 lakh</strong>; s.72A up to <strong>₹25 lakh</strong>.</li>
+        <li><strong>Section 73 &amp; 74 — Electronic Signature Certificates:</strong> Publishing false/unissued/revoked/suspended ESC (s.73) or creating/publishing for fraudulent/unlawful purpose (s.74): up to <strong>2 years</strong>, or fine up to <strong>₹1 lakh</strong>, or both.</li>
+        <li><strong>Section 75 — Extra-territorial application</strong> (outside India involving Indian computer/system/network).</li>
+        <li><strong>Section 76 — Confiscation:</strong> Computer, system, floppies, CDs, tape drives, accessories used in contravention are liable to confiscation.</li>
+      </ul>
+
+      <h3>9.3 Related Provisions</h3>
+      <ul>
+        <li><strong>Section 69B:</strong> Traffic data monitoring for cyber security; intermediary contravention: up to <strong>1 year</strong> or fine up to <strong>₹1 crore</strong> or both (post-2023).</li>
+        <li><strong>Section 70B(7):</strong> Failure to comply with CERT-In direction: up to <strong>1 year</strong> or fine up to <strong>₹1 crore</strong> or both (post-2023).</li>
+      </ul>
+    </section>
+
+    <!-- PART 10 -->
+    <section class="section" id="p10">
+      <div class="section-header"><span class="sec-num">10</span><h2>Cyber Appellate Tribunal and Appeals (Chapter X)</h2></div>
+
+      <h3>10.1 Establishment &amp; Composition (Sections 48–55)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Section</th><th>Provision</th></tr></thead>
+          <tbody>
+            <tr><td><strong>48</strong></td><td>Central Government establishes appellate tribunals (Cyber Regulations Appellate Tribunal) and notifies jurisdiction. <em>(Functions moved to TDSAT from 26 May 2017.)</em></td></tr>
+            <tr><td><strong>49</strong></td><td>Original Act: Presiding Officer (later amended to Chairperson and members).</td></tr>
+            <tr><td><strong>50</strong></td><td>Qualification: High Court Judge, or member of Indian Legal Service holding Grade I post for at least 3 years.</td></tr>
+            <tr><td><strong>51</strong></td><td>Term of office: <strong>5 years</strong> or until <strong>age 65</strong>, whichever is earlier.</td></tr>
+            <tr><td><strong>53</strong></td><td>Vacancies filled by Central Government; proceedings continue from that stage.</td></tr>
+            <tr><td><strong>54</strong></td><td>Resignation (3 months' notice unless permitted earlier) and removal only for proven misbehaviour/incapacity after Supreme Court Judge inquiry.</td></tr>
+            <tr><td><strong>55</strong></td><td>Appointment orders are final and cannot be questioned for defect in constitution.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>10.2 Appeals, Procedure, Compounding &amp; Recovery (Sections 57–64)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Section</th><th>Provision</th></tr></thead>
+          <tbody>
+            <tr><td><strong>57</strong></td><td>Appeal against order of Controller or Adjudicating Officer (no appeal against consent order) within <strong>45 days</strong> of receipt (extendable for sufficient cause). Disposal target: <strong>6 months</strong>.</td></tr>
+            <tr><td><strong>58</strong></td><td>Not bound by CPC 1908; guided by <strong>natural justice</strong>; has civil-court powers (summoning, affidavits, reviewing decisions, ex parte, etc.).</td></tr>
+            <tr><td><strong>59</strong></td><td>Legal representation: appear in person or authorise legal practitioners.</td></tr>
+            <tr><td><strong>60</strong></td><td>Limitation Act, 1963 applies to appeals.</td></tr>
+            <tr><td><strong>61</strong></td><td>Civil courts barred where Adjudicating Officer or Tribunal has power; no injunction allowed.</td></tr>
+            <tr><td><strong>62</strong></td><td>Appeal to <strong>High Court</strong> on any fact or law within <strong>60 days</strong> of communication (extendable by further <strong>60 days</strong> for sufficient cause).</td></tr>
+            <tr><td><strong>63</strong></td><td><strong>Compounding of contraventions:</strong> By Controller/authorised officer/Adjudicating Officer, up to max penalty. Barred if same/similar contravention repeated within <strong>3 years</strong>.</td></tr>
+            <tr><td><strong>64</strong></td><td><strong>Recovery of penalty:</strong> Unpaid penalty recovered as <strong>arrears of land revenue</strong>; licence/DSC suspended until paid.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-mem">
+        <div class="callout-title">Remember — Key Numbers for Part 10</div>
+        <strong>45 days</strong> (appeal to Tribunal) · <strong>6 months</strong> (disposal target) · <strong>60 + 60 days</strong> (High Court) · <strong>3 years</strong> (no repeat compounding) · <strong>5 years or age 65</strong> (term) · <strong>₹5 crore</strong> (Adjudicating Officer's limit).
+      </div>
+    </section>
+
+    <!-- PART 11 -->
+    <section class="section" id="p11">
+      <div class="section-header"><span class="sec-num">11</span><h2>Master Tables for Revision</h2></div>
+
+      <h3>11.1 Civil Contraventions (Chapter IX)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Sec</th><th>Contravention</th><th>Current Law</th></tr></thead>
+          <tbody>
+            <tr><td><strong>43</strong></td><td>Damage to computer, computer system, etc. (without permission)</td><td>Compensation with no ceiling; Adjudicating Officer up to ₹5 crore, above that civil court.</td></tr>
+            <tr><td><strong>44(a)</strong></td><td>Failure to furnish document, return or report to Controller or CA</td><td>Up to <strong>₹15 lakh</strong> per failure.</td></tr>
+            <tr><td><strong>44(b)</strong></td><td>Failure to file return or furnish info within time</td><td>Up to <strong>₹50,000 per day</strong>.</td></tr>
+            <tr><td><strong>44(c)</strong></td><td>Failure to maintain books of account or records</td><td>Up to <strong>₹1 lakh per day</strong>.</td></tr>
+            <tr><td><strong>45</strong></td><td>Contravention with no separate penalty (residuary)</td><td>Penalty up to <strong>₹1 lakh</strong> + compensation up to <strong>₹10 lakh</strong> (intermediary/company/body corporate) or <strong>₹1 lakh</strong> (others).</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>11.2 Offences &amp; Penalties Master Table (Chapter XI)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Sec</th><th>Offence</th><th>Imprisonment (up to)</th><th>Fine / Penalty (up to)</th><th>Current Position</th></tr></thead>
+          <tbody>
+            <tr><td><strong>65</strong></td><td>Tampering with computer source documents</td><td>3 years</td><td>₹2 lakh</td><td>Imprisonment or fine or both.</td></tr>
+            <tr><td><strong>66</strong></td><td>Computer-related offences (dishonest/fraudulent s.43 act)</td><td>3 years</td><td>₹5 lakh</td><td>Or both.</td></tr>
+            <tr><td><strong>66A</strong></td><td>Sending offensive messages</td><td>—</td><td>—</td><td>Struck down 24 Mar 2015; omitted 2023.</td></tr>
+            <tr><td><strong>66B</strong></td><td>Receiving stolen computer resource/device</td><td>3 years</td><td>₹1 lakh</td><td>Or both.</td></tr>
+            <tr><td><strong>66C</strong></td><td>Identity theft</td><td>3 years</td><td>₹1 lakh</td><td>Imprisonment and fine.</td></tr>
+            <tr><td><strong>66D</strong></td><td>Cheating by personation using computer resource</td><td>3 years</td><td>₹1 lakh</td><td>Imprisonment and fine.</td></tr>
+            <tr><td><strong>66E</strong></td><td>Violation of privacy</td><td>3 years</td><td>₹2 lakh</td><td>Or both.</td></tr>
+            <tr><td><strong>66F</strong></td><td>Cyber terrorism</td><td><strong>Life</strong></td><td>—</td><td>Imprisonment up to life.</td></tr>
+            <tr><td><strong>67</strong></td><td>Obscene material</td><td>3 yrs (1st); 5 yrs (sub.)</td><td>₹5L (1st); ₹10L (sub.)</td><td>Imprisonment and fine.</td></tr>
+            <tr><td><strong>67A</strong></td><td>Sexually explicit act or conduct</td><td>5 yrs (1st); 7 yrs (sub.)</td><td>₹10 lakh (both)</td><td>Imprisonment and fine.</td></tr>
+            <tr><td><strong>67B</strong></td><td>Child sexually explicit material</td><td>5 yrs (1st); 7 yrs (sub.)</td><td>₹10 lakh (both)</td><td>Imprisonment and fine.</td></tr>
+            <tr><td><strong>67C</strong></td><td>Intermediary fails to preserve/retain info</td><td>—</td><td>₹25 lakh</td><td>Penalty only (post-2023).</td></tr>
+            <tr><td><strong>68</strong></td><td>Non-compliance with Controller's order</td><td>—</td><td>₹25 lakh</td><td>Penalty only (post-2023).</td></tr>
+            <tr><td><strong>69</strong></td><td>Failure to comply with interception/decryption direction</td><td>7 years</td><td>Fine (unspecified)</td><td>Imprisonment and fine.</td></tr>
+            <tr><td><strong>70</strong></td><td>Access/attempt to access protected system</td><td>10 years</td><td>Fine (unspecified)</td><td>Imprisonment and fine.</td></tr>
+            <tr><td><strong>71</strong></td><td>Misrepresentation / suppression of material fact</td><td>2 years</td><td>₹1 lakh</td><td>Or both.</td></tr>
+            <tr><td><strong>72</strong></td><td>Breach of confidentiality and privacy</td><td>—</td><td>₹5 lakh</td><td>Penalty only (post-2023).</td></tr>
+            <tr><td><strong>72A</strong></td><td>Disclosure in breach of lawful contract</td><td>—</td><td>₹25 lakh</td><td>Penalty only (post-2023).</td></tr>
+            <tr><td><strong>73</strong></td><td>Publishing false/revoked Electronic Signature Certificate</td><td>2 years</td><td>₹1 lakh</td><td>Or both.</td></tr>
+            <tr><td><strong>74</strong></td><td>Publishing ESC for fraudulent purpose</td><td>2 years</td><td>₹1 lakh</td><td>Or both.</td></tr>
+            <tr><td><strong>75 / 76</strong></td><td>Extra-territoriality (75) / Confiscation (76)</td><td>—</td><td>—</td><td>s.75 scope; s.76 confiscation of hardware.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>11.3 Memory Aids</h3>
+      <div class="callout callout-mem">
+        <div class="callout-title">66-Series in Five Words · Imprisonment Ladder · Fines</div>
+        <strong>66-Series:</strong> 66 computer-related · 66A (gone) · 66B stolen device · 66C credentials/identity · 66D deception (personation) · 66E exposure (private image) · 66F fear (terrorism, life).<br />
+        <strong>Imprisonment Ladder:</strong> <strong>2 yrs:</strong> 71, 73, 74 · <strong>3 yrs:</strong> 65, 66, 66B–66E, 67 (1st) · <strong>5 yrs:</strong> 67 (sub.), 67A &amp; 67B (1st) · <strong>7 yrs:</strong> 67A &amp; 67B (sub.), 69 · <strong>10 yrs:</strong> 70 · <strong>Life:</strong> 66F.<br />
+        <strong>Fines:</strong> ₹1L (66B, 66C, 66D, 71, 73, 74) · ₹2L (65, 66E) · ₹5L (66, 67 1st) · ₹10L (67 sub., 67A, 67B) · Unspecified (69, 70).
+      </div>
+    </section>
+
+    <!-- PART 12 -->
+    <section class="section" id="p12">
+      <div class="section-header"><span class="sec-num">12</span><h2>Case Illustrations, Exam Questions and Model Answers</h2></div>
+
+      <h3>12.1 Case-Based Illustrations: Identify the Offence</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Scenario</th><th>Likely Provision / Issue</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1</strong></td><td>Stranger obtains a person's password and logs into their email account, pretending to be the holder.</td><td><strong>s.66C</strong> (Identity theft); <strong>s.66D</strong> if deceiving others by personation.</td></tr>
+            <tr><td><strong>2</strong></td><td>Fraudster calls a customer pretending to be a bank officer and tricks them into revealing an OTP.</td><td><strong>s.66D</strong> (Cheating by personation); <strong>s.66C</strong> if another's identity feature is dishonestly used.</td></tr>
+            <tr><td><strong>3</strong></td><td>Person captures and shares an image of another's private area without consent violating privacy.</td><td><strong>s.66E</strong>, if all statutory ingredients are established.</td></tr>
+            <tr><td><strong>4</strong></td><td>Deliberate attack against a critical power-grid system intending to threaten national security.</td><td><strong>s.66F</strong> (Cyber terrorism), if statutory ingredients are proved.</td></tr>
+            <tr><td><strong>5</strong></td><td>Company employee deliberately accesses a database without authority and copies confidential files.</td><td><strong>s.43</strong> (civil compensation); <strong>s.66</strong> if done dishonestly or fraudulently.</td></tr>
+            <tr><td><strong>6</strong></td><td>Someone publishes a DSC knowing the Certifying Authority has revoked it.</td><td><strong>s.73</strong> (publishing revoked/suspended certificate).</td></tr>
+            <tr><td><strong>7</strong></td><td>Service provider under contract discloses customer's personal info without consent for wrongful gain.</td><td><strong>s.72A</strong> (disclosure in breach of lawful contract — monetary penalty up to ₹25 lakh).</td></tr>
+            <tr><td><strong>8</strong></td><td>Certifying Authority knowingly ignores a written order of the Controller to stop activities.</td><td><strong>s.68</strong> (non-compliance with Controller's order — monetary penalty up to ₹25 lakh).</td></tr>
+            <tr><td><strong>9</strong></td><td>Person abroad hacks into a bank's server located in India.</td><td><strong>s.75</strong> with <strong>ss.43 &amp; 66</strong> (extra-territoriality; enforcement depends on international cooperation).</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>12.2 Frequently Asked Examination Questions</h3>
+      <div class="card-grid">
+        <div class="mini-card">
+          <h4>Long-Answer Questions (10)</h4>
+          <ol>
+            <li>Objectives and significance of the IT Act, 2000.</li>
+            <li>Salient features of the IT Act, 2000.</li>
+            <li>Institutional framework (CCA, CA, CERT-In, AO, Tribunal).</li>
+            <li>Cybercrime classification (target/tool/medium; victim groups).</li>
+            <li>Creating &amp; verifying a digital signature; obtaining a DSC.</li>
+            <li>Distinguish digital signatures from electronic signatures.</li>
+            <li>Offences &amp; penalties (ss.65–67C) and contraventions (ss.43–45).</li>
+            <li>Applicability &amp; non-applicability of the Act; explain s.75.</li>
+            <li>Cyber Appellate Tribunal: establishment, appeal, procedure, HC appeal.</li>
+            <li>2008 amendment, Section 66A, and <em>Shreya Singhal</em>.</li>
+          </ol>
+        </div>
+        <div class="mini-card">
+          <h4>Short-Answer (12) &amp; Problem Questions (4)</h4>
+          <p><strong>Short:</strong> Cyber law; Phishing; Identity theft (s.66C); Role of CCA; CERT-In; Hash function; Intermediary; Why s.66A is unenforceable; Excluded documents; Appeal time limits; Compounding (s.63); Penalty recovery (s.64).</p>
+          <p><strong>Problem:</strong> (1) Using another's password; (2) Fake bank employee obtaining OTP; (3) Ransomware prevention &amp; response; (4) Detecting alteration of signed digital document.</p>
+        </div>
+      </div>
+
+      <h3>12.3 Model Answers</h3>
+      <div class="qa-box">
+        <div class="qa-q">Q1. Differentiate cyber law and cybercrime.</div>
+        <div class="qa-a">Cyber law is the body of legal rules governing digital activity, electronic records, online transactions, data and computer networks. Cybercrime is unlawful conduct in which a computer or network is the target, tool or medium. Cyber law includes enabling rules as well as prohibitions and penalties; cybercrime is only the unlawful conduct prohibited by law.</div>
+      </div>
+      <div class="qa-box">
+        <div class="qa-q">Q2. Explain the role of CERT-In.</div>
+        <div class="qa-a">Under Section 70B, CERT-In is the national agency for specified cyber-security functions. It collects, analyses and disseminates cyber incident information and coordinates response. Its Directions of 28 April 2022 require specified entities to report listed incidents within six hours.</div>
+      </div>
+      <div class="qa-box">
+        <div class="qa-q">Q3. Explain digital signature verification.</div>
+        <div class="qa-a">The sender hashes the electronic record and signs the hash with the private key. The recipient uses the corresponding public key to verify the signature and recomputes the record's hash. Successful verification shows the record has not been altered after signing and the signature corresponds to the key pair (it does not prove content truth).</div>
+      </div>
+      <div class="qa-box">
+        <div class="qa-q">Q4. Distinguish Sections 66C and 66D.</div>
+        <div class="qa-a">Section 66C concerns fraudulent or dishonest use of another person's electronic signature, password or unique ID. Section 66D concerns cheating by personation using a communication device or computer resource. Both carry imprisonment up to 3 years and fine up to ₹1 lakh.</div>
+      </div>
+      <div class="qa-box">
+        <div class="qa-q">Q5. Why was Section 66A removed from enforcement?</div>
+        <div class="qa-a">The Supreme Court struck down Section 66A in <em>Shreya Singhal v. Union of India</em> (24 March 2015) as unconstitutional for violating Article 19 freedom of speech and expression due to vague terms like "annoyance" and "inconvenience". The Jan Vishwas Act, 2023 formally omitted it.</div>
+      </div>
+      <div class="qa-box">
+        <div class="qa-q">Q6. Distinguish Section 43 and Section 66.</div>
+        <div class="qa-a">Section 43 lists unauthorised acts on computer resources without owner's permission and imposes civil compensation decided by an Adjudicating Officer. Section 66 applies when the same acts are done dishonestly or fraudulently, making them a criminal offence punishable with imprisonment up to 3 years or fine up to ₹5 lakh, or both.</div>
+      </div>
+      <div class="qa-box">
+        <div class="qa-q">Q7. Explain Section 75 of the IT Act.</div>
+        <div class="qa-a">Section 75 gives the Act extra-territorial application: any person of any nationality committing an offence or contravention outside India is liable under the Act if the conduct involves a computer, system or network located in India. Practical limit: international cooperation for enforcement.</div>
+      </div>
+      <div class="qa-box">
+        <div class="qa-q">Q8. What is the appeal procedure under the Act?</div>
+        <div class="qa-a">Appeal against an order of the Controller or Adjudicating Officer lies to the Appellate Tribunal (now TDSAT) within 45 days of receipt (extendable for sufficient cause; no appeal against consent orders); disposal target is 6 months. Further appeal on fact or law lies to the High Court within 60 days (extendable by 60 days).</div>
+      </div>
+      <div class="qa-box">
+        <div class="qa-q">Q9. What documents are outside the IT Act?</div>
+        <div class="qa-a">Under Section 1(4) and the First Schedule: negotiable instruments other than cheques; powers of attorney; trusts; wills and other testamentary dispositions; contracts for sale or conveyance of immovable property or any interest in it; and any other class notified by the Central Government.</div>
+      </div>
+    </section>
+
+    <div class="footer">
+      LA · Module 5 · Information Technology Act, 2000 — Complete Unabridged Notes (BBA Sem V)
     </div>
   </div>
-  <div class="section" id="p1"><div class="sec-head"><span class="sec-num">Part 1</span><h2>Background, Nature and Structure of the IT Act</h2></div><h3>1.1 Why the Act was needed Technology and commerce. Computers, networks and electronic communication changed how people create, store, exchange and authenticate information. Contracts, orders, payments, applications and records moved from paper to electronic form. A legal framework was needed so that electronic records and transactions could be recognised and used with confidence. Risks created by digital activity. Digital systems also opened the door to unauthorised access, data alteration, impersonation, fraud, malware and misuse of information. Important systems, including those relevant to public administration and national security, could be attacked. Paper-based legal processes did not answer every question about electronic records and computer misconduct. Legislative response. The Information Technology Act, 2000 was enacted to give legal recognition to electronic records and electronic authentication, to facilitate electronic commerce and e-governance, and to create legal consequences for specified computer-related acts.</h3>
-<h3>1.2 What the Act is</h3>
-<ul>
-<li>The Information Technology Act, 2000 (Act No. 21 of 2000) is India’s primary legislation dealing with cybercrime and electronic commerce. It is commonly called the IT Act, 2000.</li>
-<li>It was framed on the basis of the UNCITRAL Model Law on Electronic Commerce, 1996. The UN General Assembly adopted that Model Law by resolution A/RES/51/162 dated 30 January 1997 and recommended that States give it favourable consideration to achieve uniformity in the law on alternatives to paper-based communication and storage.</li>
-<li>It is described as the first cyber law approved by the Indian Parliament (M5). It provides the central statutory foundation for e-governance, e-banking, e-commerce, electronic authentication and specified cyber offences.</li>
-<li><strong>Size:</strong> 94 sections, 13 chapters and 2 schedules.</li>
-<li><strong>Dates:</strong> the Act is dated 9 June 2000 and came into force on 17 October 2000. It operates on individuals regardless of nationality and location to the extent provided in Section 1(2) and Section 75 (see Part 4).</li>
-</ul>
-<h3>1.3 The long title and preamble in simple words The Act is stated to be one:</h3>
-<ul>
-<li>1. to give legal recognition to transactions carried out by electronic data interchange and other means of electronic communication (“electronic commerce”), which use alternatives to paper-based communication and storage;</li>
-<li>2. to facilitate electronic filing of documents with Government agencies;</li>
-<li>3. to amend the Indian Penal Code, the Indian Evidence Act, 1872, the Bankers’ Books Evidence Act, 1891 and the Reserve Bank of India Act, 1934, and for connected matters. The preamble also records that the UN resolution recommends uniformity of law, that it is necessary to give effect to the resolution, and that the Act aims to promote efficient delivery of Government services by means of reliable electronic records.</li>
-</ul>
-<div class="callout blue"><strong>EXAM TIP —</strong> Dual purpose The Act is both an enabling law (it makes electronic records, signatures and transactions legally workable) and a regulatory and penal law (it deals with specified cyber misconduct). Never describe it only as a law that punishes hackers. Its e-commerce and e-governance functions are equally important.</div>
-<h3>1.4 Meaning and scope</h3>
-<ul>
-<li>The Act deals with legal recognition of electronic records and electronic signatures, and with specified offences and regulatory matters involving computer resources.</li>
-<li><strong>It has provisions with extra-territorial reach:</strong> conduct outside India involving a computer, computer system or network located in India can fall within the Act (Sections 1(2) and 75).</li>
-</ul>
-<p>NOTE — Do not over-apply the Act Not every online dispute is an offence under the IT Act. The conduct must satisfy the ingredients of a particular provision. A single incident may also involve other laws. Always separate: (a) a civil contravention, (b) a criminal offence, (c) a contractual dispute, and (d) a technical security incident.</p>
-<h3>1.5 Chapter map (orientation only) You need not memorise all chapters, but these are the ones this material keeps returning to. Chapter Sections Subject II 3, 3A Digital signature and electronic signature III 4 – 10A Electronic governance (legal recognition of electronic records and signatures; use in Government; retention) VI 17 – 34 Regulation of Certifying Authorities (including the Controller, s.17) IX 43 – 47 Penalties, Compensation and Adjudication (civil contraventions; Adjudicating Officer) X 48 – 64 Appellate Tribunal (originally the Cyber Appellate Tribunal) XI 65 – 78 Offences (criminal provisions: ss.65 to 74 are the ones in this notes) XII 79 Intermediaries not to be liable in certain cases XIII 80 – 94 Miscellaneous (including powers of police officers to enter, search and arrest, s.80)</h3></div><div class="section" id="p2"><div class="sec-head"><span class="sec-num">Part 2</span><h2>Objectives, Significance and Salient Features</h2></div><h3>2.1 Objectives of the Act</h3>
-<p>Broad objectives</p>
-<ul>
-<li>1. Promote efficient delivery of government services electronically and facilitate digital transactions between firms and individuals.</li>
-<li>2. Impose penalties on cybercrimes such as data theft, identity theft and cyberstalking in order to create a secure cyber landscape.</li>
-<li>3. Formulate rules and regulations that monitor cyber activity and electronic mediums of communication and commerce.</li>
-<li>4. Promote the expansion of, and foster innovation and entrepreneurship in, the Indian IT/ITES sector.</li>
-</ul>
-<p>Specific objectives Objective Explanation Legal recognition of electronic records Where law requires information in writing, an electronic record can serve, subject to the Act’s conditions and exclusions. Electronic filing with Government Facilitates electronic filing, issue, grant, receipt and retention of documents by Government agencies where relevant law and procedure permit. Supports e-governance and reduces paperwork. Recognition of electronic authentication Gives legal recognition to digital signatures and electronic signatures that meet statutory requirements. Authentication shows who signed and whether the record was altered. Electronic storage Electronic storage can replace paper storage when legal requirements are satisfied. Reducing cybercrime Defines specified computer-related offences and prescribes penalties or compensation, discouraging unlawful interference with computer resources. Consequential amendments Amends the IPC, the Indian Evidence Act, 1872, the Bankers’ Books Evidence Act, 1891 and the RBI Act, 1934 to accommodate electronic records. (The IPC has since been replaced by the Bharatiya Nyaya Sanhita, 2023, in force 1 July 2024.)</p>
-<h3>2.2 Significance of the Act</h3>
-<ul>
-<li>(a) E-commerce and e-governance</li>
-<li>Legal certainty. Electronic records are not denied legal effect merely because they are electronic. This is the foundation for online orders, electronic communications and digital applications.</li>
-<li>Electronic signatures are recognised as a legal equivalent of handwritten signatures when statutory requirements are met.</li>
-<li>Business efficiency. Less paperwork, storage and dispatch time; searchable databases; service across geographical boundaries.</li>
-<li>Government services. Electronic filing and communication support online applications, registrations and tax-related processes, subject to applicable rules.</li>
-<li>Trust. Reliable authentication lets recipients verify the source and integrity of a record.</li>
-<li>(b) Institutions created</li>
-<li>The Controller of Certifying Authorities (CCA) licenses and regulates Certifying Authorities and sets standards for digital signature certificates.</li>
-<li>Adjudicating Officers deal with specified contraventions; an appellate tribunal hears appeals (the Cyber Appellate Tribunal, now TDSAT).</li>
-<li>(c) Data, compensation and liability</li>
-<li>Individuals can seek compensation for damage or unauthorised misuse of their data or systems (Section 43; Section 43A for body corporates failing to protect sensitive personal data).</li>
-<li><strong>The Act criminalises specified conduct:</strong> certain computer-related offences, identity theft, cheating by personation, privacy violations, cyber terrorism and unlawful electronic publication or transmission.</li>
-<li>Provisions on protected systems and Critical Information Infrastructure safeguard computer resources whose incapacity or destruction would seriously affect national security, the economy, public health or safety (M6 gives communication networks and power grids as examples).</li>
-</ul>
-<div class="callout blue"><strong>EXAM TIP —</strong> Keep three ideas separate In the answer, write separately about (a) legal recognition of electronic transactions, (b) civil compensation for specified contraventions, and (c) criminal punishment for offences. They are related but not interchangeable.</div>
-<h3>2.3 Salient features of the Act # Feature Explanation and accuracy notes a Electronic contracts made through secure electronic channels are legally valid. Flows from legal recognition of electronic records (s.4). Some documents are excluded (see Part 4). b Legal recognition for digital signatures. Digital signature: s.3. Wider electronic signature concept: s.3A (see Part 6). c Security measures for electronic records and digital signatures. The Act provides for secure electronic records and secure signatures and for security procedures. d Procedure for appointing Adjudicating Officers to hold inquiries.</h3>
-<h3>Section 46. Officer not below the rank of Director to the Government of India (or equivalent in a State). e Provision for a Cyber Regulatory Appellate Tribunal to hear appeals against orders of the Controller or Adjudicating Officer. Chapter X. Now the Appellate Tribunal is TDSAT (from 26 May 2017). See Part 10. f Appeal against the Tribunal’s order lies only to the High Court.</h3>
-<h3>Section 62: within 60 days, extendable by a further 60 for sufficient cause. g Digital signatures use an asymmetric cryptosystem and a hash function.</h3>
-<h3>Section 3. See Part 6. h Controller of Certifying Authorities licenses and regulates Certifying Authorities and acts as repository of digital signatures.</h3>
-<h3>Section 17 provides for the Controller. The repository role is described this way as a feature of the original Act; check the current text before relying on it. i The Act applies to offences or contraventions committed outside India.</h3>
-<h3>Sections 1(2) and 75: where the conduct involves a computer, system or network located in India. j Senior police and other officers can enter any public place and search and arrest without warrant.</h3>
-<h3>Section 80. The 2008 amendment raised the minimum rank to Inspector (earlier DSP). Power applies to reasonable suspicion of offences under the Act. k Cyber Regulations Advisory Committee to advise the Central Government and the Controller. Listed in M6 as a feature; it is an advisory body.</h3></div><div class="section" id="p3"><div class="sec-head"><span class="sec-num">Part 3</span><h2>Amendments and Later Developments</h2></div><h3>3.1 Timeline Date Development Why it matters 9 Jun 2000 / 17 Oct 2000 IT Act, 2000 enacted; brought into force on 17 October 2000. Starting point of Indian cyber law. 2008 (in force 27 Oct 2009) Information Technology (Amendment) Act, 2008. The big revision: electronic signatures, new offences (66A–66F, 67B), s.43A, intermediaries, CERT-In. 2011 SPDI Rules (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information). Rules made under s.43A and s.87(2)(ob); core of data protection under the IT Act until the DPDP Act takes over. 24 Mar 2015 Shreya Singhal v. Union of India (Supreme Court).</h3>
-<h3>Section 66A struck down in its entirety as unconstitutional. 26 May 2017 Finance Act, 2017. Functions of the Cyber Appellate Tribunal moved to TDSAT. 28 Apr 2022 CERT-In Directions under s.70B. Specified entities must report listed incidents within six hours. 11 Aug 2023 (IT Act provisions in force 30 Nov 2023) Jan Vishwas (Amendment of Provisions) Act, 2023. Revised penalties in ss.33, 44, 45, 67C, 68, 69B, 70B, 72, 72A; omitted s.66A. 1 Jul 2024 Bharatiya Nyaya Sanhita, 2023 replaces the IPC. IPC references are now historical. 13 Nov 2025 (to 13 May 2027) DPDP Act, 2023: commencement notification and Rules (13 Nov 2025).</h3>
-<h3>Section 44(2) takes effect 18 months later. Omits s.43A of the IT Act on commencement of s.44(2), 13 May 2027.</h3>
-<h3>3.2 The 2008 amendment at a glance</h3>
-<ul>
-<li>Laid emphasis on data privacy and information security (for example s.43A on body corporates and s.72A on disclosure in breach of a lawful contract).</li>
-<li>Defined cyber cafe.</li>
-<li>Made digital signature recognition technology neutral by bringing in the broader electronic signature (s.3A).</li>
-<li>Defined the security process to be followed by a corporate (reasonable security practices).</li>
-<li>Redefined the role of intermediaries (conditional protection, s.79).</li>
-<li>Recognised the Indian Computer Emergency Response Team (s.70B).</li>
-<li>Made way for new crimes such as child pornography (s.67B) and cyber terrorism (s.66F). Identity theft, cheating by personation and privacy violation (ss.66C to 66E).</li>
-<li>Vested an Inspector with the right to investigate cyber crimes; this was earlier done by a DSP (Deputy Superintendent of Police).</li>
-</ul>
-<h3>3.3 Section 66A: what it was and why it is gone</h3>
-<h3>Section 66A punished sending offensive messages through communication services:</h3>
-<ul>
-<li>sending information that is grossly offensive or has a menacing character;</li>
-<li>using a computer resource or communication device to send false information to cause annoyance, inconvenience, danger, obstruction, insult, injury, criminal intimidation, enmity, hatred or ill will;</li>
-<li>sending an electronic mail or message to cause annoyance or inconvenience or to deceive or mislead the recipient.</li>
-</ul>
-<p>Because words such as “offensive”, “annoyance” and “inconvenience” were vague, many people were punished for harmless speech. The Supreme Court struck the section down in Shreya Singhal v. Union of India (24 March 2015) as violating the freedom of speech and expression under Article 19 of the Constitution. The Ministry of Home Affairs later reminded law-enforcement authorities not to register cases under it (M5), and the Jan Vishwas Act, 2023 formally omitted the section.</p>
-<p>NOTE — Related point from the same case (additional context) The same judgment upheld Section 69A (blocking of public access to information) with its safeguards and read down Section 79 (intermediary protection) so that an intermediary must act on a court order or government notification.</p>
-<h3>3.4 Jan Vishwas (Amendment of Provisions) Act, 2023 The Act received assent on 11 August 2023. Its provisions amending the IT Act were brought into force on 30 November 2023 (MeitY notification dated 31 October 2023). It converted several imprisonment-based provisions into monetary penalties and revised other figures. Section Before After 33(2) Failure to surrender licence Imprisonment up to 6 months or fine up to ₹10,000 or both. Penalty up to ₹5 lakh. 44(a) Failure to furnish document, return or report to the Controller or Certifying Authority Up to ₹1.5 lakh for each failure. Up to ₹15 lakh for each failure. 44(b) Failure to file return or furnish information within time Up to ₹5,000 per day. Up to ₹50,000 per day. 44(c) Failure to maintain books of account or records Up to ₹10,000 per day. Up to ₹1 lakh per day. 45 Residuary penalty Compensation up to ₹25,000 to the affected person, or penalty up to ₹25,000. Penalty up to ₹1 lakh, in addition to compensation up to ₹10 lakh (intermediary, company or body corporate) or ₹1 lakh (any other person). Also extended to contraventions of directions and orders. 46 Adjudication Claims “for injury or damage” up to ₹5 crore. Words “injury or” omitted; “damage” up to ₹5 crore; larger claims vest in the competent court. 66A Struck down in 2015 but still printed. Omitted. 67C(2) Intermediary fails to preserve and retain information Imprisonment up to 3 years and fine. Penalty up to ₹25 lakh. 68(2) Non-compliance with Controller’s order Imprisonment up to 2 years or fine up to ₹1 lakh or both. Penalty up to ₹25 lakh. 69B(4) Intermediary fails to assist in monitoring and collecting traffic data for cyber security Imprisonment up to 3 years and fine. Imprisonment up to 1 year, or fine up to ₹1 crore, or both.</h3>
-<h3>Section Before After 70B(7) Failure to provide information or comply with CERT-In direction Imprisonment up to 1 year or fine up to ₹1 lakh or both. Imprisonment up to 1 year or fine up to ₹1 crore or both. 72 Breach of confidentiality and privacy Imprisonment up to 2 years or fine up to ₹1 lakh or both. Penalty up to ₹5 lakh. 72A Disclosure of information in breach of lawful contract Imprisonment up to 3 years or fine up to ₹5 lakh or both. Penalty up to ₹25 lakh.</h3>
-<h3>3.5 Data protection: Section 43A, the SPDI Rules and the DPDP Act, 2023</h3>
-<ul>
-<li>Section 43A makes a body corporate that is negligent in implementing reasonable security practices for sensitive personal data or information liable to pay compensation to the affected person. The SPDI Rules, 2011 were made under s.43A and s.87(2)(ob).</li>
-<li>The Digital Personal Data Protection Act, 2023 (assent 11 August 2023) provides in s.44(2) that</li>
-</ul>
-<h3>Section 43A of the IT Act is to be omitted, along with the rule-making power in s.87(2)(ob).</h3>
-<ul>
-<li>The Central Government notified the commencement and the DPDP Rules, 2025 on 13 November 2025.</li>
-</ul>
-<h3>Section 44(2) falls in the tranche that starts 18 months later, that is 13 May 2027.</h3></div><div class="section" id="p4"><div class="sec-head"><span class="sec-num">Part 4</span><h2>Applicability, Non-Applicability and Key Terms</h2></div><h3>4.1 Applicability</h3>
-<ul>
-<li>Territorial extent (s.1(2)). The Act extends to the whole of India. The inclusion of Jammu and Kashmir to Article 253 of the Constitution; the Act does not depend on citizenship and has extra-territorial jurisdiction.</li>
-<li>Offences outside India (s.1(2) with s.75). If the conduct constituting the offence or contravention involves a computer, computer system or computer network located in India, the person is punishable under the Act irrespective of nationality, even if the act was done outside India.</li>
-<li>Practical limit. lack of international cooperation is the only limitation on this provision: the law may apply, but enforcement against a person abroad depends on cooperation from other countries.</li>
-</ul>
-<div class="callout blue"><strong>EXAM TIP —</strong> Section 75 in one line Applies to any offence or contravention committed outside India by any person, of any nationality, if the act involves a computer, computer system or computer network located in India.</div>
-<h3>4.2 Non-applicability (Section 1(4) and the First Schedule) The Act does not apply to the following documents or transactions:</h3>
-<ul>
-<li>1. Execution of a negotiable instrument under the Negotiable Instruments Act, 1881, except cheques.</li>
-<li>2. Execution of a power of attorney under the Powers of Attorney Act, 1882.</li>
-<li>3. Creation of a trust under the Indian Trusts Act, 1882 (written “Indian Trust Act”).</li>
-<li>4. Execution of a will under the Indian Succession Act, 1925, including any other testamentary disposition by whatever name called.</li>
-<li>5. A contract for the sale or conveyance of immovable property or any interest in such property.</li>
-<li>6. Any other class of documents or transactions that the Central Government notifies in the Gazette.</li>
-</ul>
-<div class="callout amber"><strong>REMEMBER</strong> Memory aid N-P-T-W-I : Negotiable instruments (not cheques), Power of attorney, Trust, Will, Immovable property contracts. Then add “notified classes”.</div>
-<h3>4.3 Key terms for quick recall Term Meaning for exam purposes Electronic record Information generated, sent, received or stored electronically. Computer resource Statutory term covering computers, systems, networks, data, databases and software. Intermediary A person who receives, stores or transmits an electronic record on behalf of another, or provides a service in relation to that record. Conditionally protected from liability (s.79) if statutory requirements and due diligence are met. Not every intermediary is automatically exempt. Digital signature</h3>
-<h3>Section 3: authentication of an electronic record using an asymmetric cryptosystem and a hash function. Electronic signature The wider section 3A category: authentication by a reliable electronic technique specified in the Second Schedule; technology neutral. Certifying Authority (CA) A licensed entity that issues Digital Signature Certificates. Controller of Certifying Authorities (CCA) Supervises and regulates CAs (s.17). Subscriber The person in whose name a Digital Signature Certificate is issued; responsible for safeguarding the private key. Adjudicating Officer Officer who decides specified contraventions and claims for penalty or compensation (s.46).</h3>
-<p>Term Meaning for exam purposes Critical Information Infrastructure Computer resources whose disruption or destruction would seriously affect national security, the economy, public health or safety; may be declared a protected system (s.70).</p></div><div class="section" id="p5"><div class="sec-head"><span class="sec-num">Part 5</span><h2>Institutional Framework</h2></div><p>Institution Section Role Controller of Certifying Authorities (CCA) s.17 Supervises Certifying Authorities; licenses and regulates them; lays down standards and procedures for digital signature certificates. Appoints/authorises Certifying Agencies (M6). Can direct a Certifying Authority to take measures or cease activities (s.68). Certifying Authority (CA) Ch. VI Licensed to issue Digital Signature Certificates after verifying applicants’ identity under prescribed procedures. CERT-In (Indian Computer Emergency Response Team) s.70B National nodal agency for cyber-incident response: collects, analyses and disseminates incident information, issues alerts, advisories and directions, and coordinates response. Adjudicating Officer s.46 Holds inquiries into specified contraventions (Chapter IX) and awards penalty or compensation; has civil-court powers for the inquiry. Jurisdiction up to ₹5 crore. Appellate Tribunal (originally Cyber Appellate Tribunal) Ch. X (ss.48–64) Hears appeals against orders of the Controller or Adjudicating Officer. Functions moved to TDSAT from 26 May 2017 (Finance Act, 2017). High Court s.62 Hears appeals from the Tribunal’s order, on any question of fact or law, within 60 days (extendable by 60). Cyber Regulations Advisory Committee (M6) Advises the Central Government and the Controller. Police officers (Inspector and above) ss.78, 80 Investigation of offences under the Act by an officer not below the rank of Inspector; power to enter public places and search and arrest without warrant on reasonable suspicion. Central/State Governments ss.69, 70 May direct interception, monitoring or decryption (s.69) and declare protected systems (s.70).</p>
-<div class="callout blue"><strong>EXAM TIP —</strong> Exam-ready distinction The CA issues the certificate; the CCA regulates the CA framework; the subscriber holds and uses the key pair; the recipient verifies the signature using the public key. CERT-In responds to cyber incidents. The Adjudicating Officer decides civil contraventions; criminal courts try offences.</div></div><div class="section" id="p6"><div class="sec-head"><span class="sec-num">Part 6</span><h2>Electronic Governance, Digital &amp; Electronic Signatures</h2></div><h3>6.1 Electronic governance (Sections 4 to 7) Electronic governance (e-governance) means applying legal rules and regulations to manage, control and administer government processes conducted through electronic means. The Act deals with it in these provisions:</h3>
-<h3>Section What it provides Notes 4 Legal recognition of electronic records. Where law requires information to be in writing, an electronic record satisfies this if it is rendered or made available in electronic form and is accessible for later reference, subject to the section and exclusions. Electronic records become the equivalent of paper documents. 5 Legal recognition of electronic signatures. Where law requires a signature, it can be met by an electronic signature affixed in the prescribed manner, subject to the Act and rules. The “digital signatures”; in the amended Act the section is framed around electronic signatures, of which digital signatures are one form. Authentication is governed by what the Central Government prescribes. 6 Use of electronic records and signatures in Government and its agencies. Removes red tape. Covers online filing of documents, electronic issue of licences and approvals, and digital receipt and payment of money. 7 Retention of electronic records. Authorises keeping electronic records to meet legal requirements to retain records.</h3>
-<div class="callout blue"><strong>EXAM TIP —</strong> Do not overstate Sections 4 and 5 They do not make every digital file admissible or every pasted signature image legally sufficient. The relevant law may prescribe a form, method, certification or exclusion. Use the phrase “subject to the Act and applicable requirements”. Memory aid: Section 4 = electronic records. Section 5 = electronic signatures.</div>
-<h3>6.2 Digital signature: meaning and purpose</h3>
-<ul>
-<li>Under Section 3, a digital signature authenticates an electronic record using the prescribed asymmetric cryptosystem and hash function. It is a cryptographic method, not a picture of a handwritten signature pasted into a document.</li>
-<li><strong>Purpose:</strong> the recipient can verify that the record is associated with the holder of the private key (authentication) and that the signed content has not changed after signing (integrity).</li>
-<li><strong>Asymmetric cryptography:</strong> a mathematically related key pair. The private key stays confidential with the subscriber; the public key is made available to those who verify.</li>
-<li><strong>Hash function:</strong> processes the record to produce a fixed-length hash value or message digest. A small change in the record normally produces a different hash.</li>
-<li><strong>Limit:</strong> a verified signature does not prove that every statement in the document is true, or that the signer had legal authority for every transaction.</li>
-</ul>
-<h3>6.3 How a digital signature works</h3>
-<p>Step What happens</p>
-<ul>
-<li>1. Prepare the record The sender creates the electronic document to be signed. The signature software processes the exact content.</li>
-<li>2. Generate a hash A hash function produces a message digest, a compact representation of the content.</li>
-</ul>
-<p>Step What happens</p>
-<ul>
-<li>3. Sign with the private key The sender’s private key is applied to the hash under the cryptographic algorithm. The resulting digital signature is associated with the record.</li>
-<li>4. Send The sender transmits the record, the signature and the relevant certificate information.</li>
-<li>5. Verify with the public key The recipient’s software uses the signer’s public key to verify the signature and recomputes the hash of the record. If it matches, the record is unaltered since signing and the signature corresponds to the key pair.</li>
-</ul>
-<div class="callout amber"><strong>REMEMBER</strong> Key security The private key must stay under the subscriber’s control. If another person obtains it, that person can create signatures that appear to come from the subscriber. Protect tokens, credentials and signing devices, and report suspected compromise promptly. (Compare s.66C on dishonest use of another person’s electronic signature or password.)</div>
-<div class="callout blue"><strong>EXAM TIP —</strong> Altered after signing If a digital document is changed after signing, the hash recomputed by the recipient will not match the hash that was signed, so verification fails. That is how the change is detected.</div>
-<h3>6.4 Digital Signature Certificates and Certifying Authorities</h3>
-<ul>
-<li><strong>Certifying Authority (CA):</strong> a licensed entity that issues Digital Signature Certificates after prescribed identity verification.</li>
-<li><strong>Digital Signature Certificate (DSC):</strong> links the subscriber’s identity with the subscriber’s public key, so that a recipient can judge whether the public key belongs to the claimed person and whether the certificate is valid for the purpose.</li>
-<li><strong>CCA:</strong> supervises and regulates CAs; sets standards and procedures. Certification Agencies are appointed by the office of the Controller (M6).</li>
-<li><strong>Verification checks by a recipient:</strong> validity, identity details, issuing authority, expiry and revocation status. A technically valid signature should still be assessed in the context of the transaction.</li>
-</ul>
-<p>Practical details Topic What the module says Where used The Act provides for digital signatures on documents submitted in electronic form for security and authenticity. All filings by companies and LLPs under the MCA21 e-Governance programme must be made using a digital signature by the authorised signatory. Legal warning You may use only the valid digital signature issued to you. It is illegal to use the digital signature of anybody other than the person to whom it was issued. Certification agencies Appointed by the CCA under the Act. Eight were authorised to issue DSCs; details are on the portal of the Ministry/Certifying Authorities. (The list can change, so check the CCA site.) Class of DSC The Ministry of Corporate Affairs stipulated a Class-II or above signing certificate for e-filing under MCA21. A person already holding the specified DSC for another application can use it for MCA21 and need not obtain a fresh one. (Class categories have been revised over time; check the current MCA requirement.) Validity Typically issued with one-year or two-year validity; renewable on expiry.</p>
-<p><strong>Topic What the module says Cost Three elements:</strong> cost of the medium (a USB token, one-time), the issuance cost, and the renewal cost. Company representatives and professionals may buy from any approved Certification Agency listed on the MCA portal; issuance costs vary and are market driven. Obtaining a DSC</p>
-<ul>
-<li>Approach a Certifying Authority directly with original supporting documents; self-attested copies suffice.</li>
-<li>Where offered by the CA, use Aadhaar e-KYC based authentication; supporting documents are then not required.</li>
-<li>A letter/certificate from a Bank containing the applicant’s information as held in the bank database can be accepted, certified by the Bank Manager.</li>
-</ul>
-<h3>6.5 Electronic signature: Section 3A</h3>
-<ul>
-<li>Broader concept. Section 3A recognises electronic signatures using reliable electronic techniques specified in the Second Schedule. It is technology neutral and can include techniques other than the digital-signature method in Section 3, if statutory requirements are met.</li>
-<li>Digital signature sits inside the wider framework. A digital signature (s.3) is one particular cryptographic technique; an electronic signature (s.3A) is the broader statutory category.</li>
-<li><strong>Example:</strong> Aadhaar e-KYC based e-Sign, notified in 2015, uses an identity-verification process and a prescribed electronic signing workflow.</li>
-<li><strong>Reliability:</strong> a technique must meet the statutory requirements including reliability and prescribed conditions. Calling something “e-sign” does not make it valid.</li>
-<li><strong>Image of a handwritten signature:</strong> a scanned or pasted image is not automatically a valid electronic signature under s.3A. Its legal effect depends on applicable law, consent, authentication evidence and context.</li>
-</ul>
-<h3>6.6 Digital signature versus electronic signature Basis Digital signature Electronic signature Section</h3>
-<h3>Section 3</h3>
-<h3>Section 3A and the Second Schedule Nature A defined public-key cryptographic method (asymmetric cryptosystem and hash function). Technology-neutral umbrella category; includes digital signatures and other reliable techniques notified or specified. Verification Using the subscriber’s public key and the cryptographic verification process. By the procedure prescribed for that method. Example Signature backed by a Digital Signature Certificate from a CA. Aadhaar e-KYC based e-Sign. Relationship A specific form within the electronic- signature framework. The wider category.</h3>
-<div class="callout blue"><strong>EXAM TIP —</strong> Common exam mistake Do not write that the two terms are completely unrelated. The accurate relationship is that a digital signature is a specific form within the broader electronic-signature framework.</div></div><div class="section" id="p7"><div class="sec-head"><span class="sec-num">Part 7</span><h2>Cyber Law, Cybercrime and Its Classification</h2></div><h3>7.1 Cyber law in India</h3>
-<ul>
-<li>Meaning. Cyber law means the legal rules that govern the use of computers, digital networks, electronic communications, electronic records, online transactions, data and conduct in cyberspace. It includes enabling rules for lawful digital transactions as well as prohibitions and penalties against unlawful online conduct.</li>
-<li>Role of the IT Act. It is the central statutory foundation for e-governance, e-banking, e-commerce, electronic authentication and specified cyber offences.</li>
-<li>Other instruments. The classroom presentation lists the IT Act, the Indian Penal Code, the IT Rules, the Companies Act, 2013 and the National Cyber Security Framework (written “NCFS” there) as related parts of the cyber-security landscape. This is a teaching list, not an exhaustive list of laws.</li>
-<li>Current criminal-law terminology. The IPC has been replaced by the Bharatiya Nyaya Sanhita, 2023 (in force 1 July 2024).</li>
-</ul>
-<div class="callout blue"><strong>EXAM TIP —</strong> Cyber law is wider than the IT Act The IT Act is central, but one cyber incident may also involve criminal law, evidence law, company law, sectoral regulation, contract and data-protection requirements.</div>
-<h3>7.2 Scope of cyber law Cyber law is associated with all areas of business that have a technological bend. Six areas of concern are named: # Area What it covers 1 E-commerce Legal framework for buying, selling and contracting electronically. 2 Online contracts Validity and enforceability of contracts formed through electronic channels. 3 Business software patenting Protection of software-related inventions and rights. 4 E-taxation Tax compliance and administration through electronic means. 5 E-governance Delivery of government services and filings electronically (Sections 4 to 7). 6 Cyber crimes Offences committed through or against computer systems and networks.</h3>
-<h3>7.3 Meaning and nature of cybercrime Definition. A cybercrime is an unlawful act in which a computer, computer system, computer network or computer resource is the target, the tool or the medium of the offence. Role of the computer Explanation Examples Target The offender attacks the computer system or the data in it. The system is the object of the attack. Unauthorised access, damaging data, introducing malware, tampering with computer source documents. Tool The offender uses a computer or network to commit another kind of wrongdoing. The computer is the instrument of deception or harm. Identity theft, online impersonation, cheating by personation. Medium The computer or network is used to create, store, publish or transmit unlawful electronic content. Obscene or sexually explicit material; child sexual-abuse material (subject to the statutory ingredients).</h3>
-<p>NOTE — One incident, several categories A compromised email account may involve unauthorised access (target) and impersonation of the owner (tool). Classification explains the conduct; the actual section depends on evidence and statutory ingredients.</p>
-<h3>7.4 Classification of cybercrimes by victim Based on the subject of the crime, cybercrimes fall into three broad groups. Group Examples</h3>
-<ul>
-<li>1. Crimes against individuals (against persons or their property)</li>
-<li>Email harassment; cyber-stalking</li>
-<li>Spreading obscene material; indecent exposure</li>
-<li>Unauthorised access to or control over a computer system</li>
-<li>Spoofing via email; fraud and cheating</li>
-<li><strong>Against individual property:</strong> computer vandalism, transmitting a virus, trespassing online, intellectual-property crimes, internet time theft</li>
-<li>2. Crimes against organisations</li>
-<li>Possessing unauthorised information</li>
-<li>Cyber terrorism against a government organisation</li>
-<li>Distributing pirated software</li>
-<li>3. Crimes against society</li>
-<li>Polluting the youth through indecent exposure</li>
-<li>Trafficking; financial crimes</li>
-<li>Selling illegal articles; online gambling; forgery</li>
-</ul>
-<p>Apart from these, crimes such as hacking, denial-of-service attacks and e-mail bombing are also present in cyberspace.</p>
-<h3>7.5 Types of cybercrime and the sections Against individuals Offence Section Key idea and example Identity theft 66C Fraudulent or dishonest use of another person’s electronic signature, password or other unique identification feature. Example: using stolen login credentials while pretending to be the account holder. Cheating by personation 66D Cheating by personation using a communication device or computer resource. Example: a fraudster poses as a bank employee and gets a customer to disclose an OTP or transfer money. Violation of privacy 66E Intentionally or knowingly capturing, publishing or transmitting the image of a private area of a person without consent, in circumstances violating privacy. Not every privacy complaint falls under it. Obscene and sexually explicit material 67, 67A Publishing or transmitting specified obscene material (67) or material containing sexually explicit acts (67A) in electronic form. Scope and penalties differ. Child-related sexually explicit material 67B Specified conduct involving material depicting children in sexually explicit acts or conduct. A serious offence; the exact prohibited acts are set out in the statute.</h3>
-<p>Against systems, data and society Offence Section Key idea Tampering with computer source documents 65 Knowingly or intentionally concealing, destroying or altering computer source code that the law requires to be kept or maintained. Narrower than “any editing of a file”. Computer-related offences 66 A dishonest or fraudulent act referred to in Section 43. The dishonest or fraudulent intention is what turns the civil contravention into a crime. Receiving stolen computer resource or device 66B Dishonestly receiving or retaining a stolen computer resource or communication device, knowing or having reason to believe it is stolen. Cyber terrorism 66F Specified acts with intent to threaten the unity, integrity, security or sovereignty of India or to strike terror, including specified attacks on protected or critical systems. Not a label for every cyberattack. Preservation by intermediaries 67C Intermediaries must preserve and retain information in the manner and for the duration prescribed by the Central Government. Failure is penalised (see Part 9).</p>
-<h3>7.6 Common cybercrimes in detail</h3>
-<ul>
-<li>(a) Hacking and unauthorised access</li>
-<li>In ordinary speech, hacking means gaining access to a computer system or account. In a legal answer, use the statutory terms and identify the specific act, not only the word “hacking”.</li>
-<li><strong>Illustration:</strong> a person finds a weak password for a company database, enters without permission and downloads confidential files. This may involve unauthorised access and downloading or copying of data.</li>
-<li><strong>Sections:</strong> 43 (specified unauthorised acts and compensation) and 66 (criminal offence when the act is done dishonestly or fraudulently).</li>
-<li><strong>Why authorisation matters:</strong> a security professional testing a system with the owner’s written permission is in a different position from a person accessing the same system without authority. Scope, consent, purpose and conduct all matter.</li>
-</ul>
-<div class="callout blue"><strong>EXAM TIP —</strong> Answer structure for hacking questions Define the conduct → state that unauthorised access is involved → cite Section 43 and, where dishonest or fraudulent intent is shown, Section 66 → state the remedy or punishment. Do not say every security test or access error is a crime.</div>
-<ul>
-<li>(b) Phishing</li>
-<li>A deceptive message, email, website or call designed to trick a person into revealing credentials, OTPs, card information or other sensitive details. Example: a fake bank SMS that leads to a fraudulent login page.</li>
-<li><strong>Legal treatment:</strong> the classroom presentation links phishing with Sections 66C and 66D. 66C may apply where another person’s password or unique identification feature is dishonestly or fraudulently used; 66D where cheating by personation is done using a computer resource or communication device. Phishing is not itself a separately named offence in these sections.</li>
-<li>(c) Identity theft</li>
-<li>Dishonest or fraudulent use of another person’s electronic signature, password or other unique identification feature (s.66C). It may follow phishing, data breaches or social engineering.</li>
-<li>(d) Virus, malware and ransomware</li>
-<li>Malware is software or code meant to disrupt, damage, spy on or gain unauthorised control of a device or system. Ransomware commonly encrypts or locks files and demands payment for restoration.</li>
-<li>Linked with Sections 43 and 66, depending on the acts and the mental element. (Introducing a computer virus or contaminant is among the acts listed in s.43.)</li>
-<li>(e) Privacy violations (Section 66E)</li>
-<li><strong>Illustration:</strong> capturing or sharing a person’s private image without consent. The section is framed around the image of a private area and the circumstances and lack of consent described in it. It is not a general provision for every online privacy concern.</li>
-<li>(f) Cyber terrorism (Section 66F)</li>
-<li>A high-severity provision. It concerns conduct with the intention or knowledge required by the section, such as threatening India’s unity, integrity, security or sovereignty or striking terror, and includes specified interference with protected systems or critical information infrastructure.</li>
-<li><strong>Illustration:</strong> deliberately attacking a critical power-system network as part of a plan to threaten national security. If the statutory elements are proved, s.66F may apply. A routine website outage or ordinary malware incident should not automatically be labelled cyber terrorism.</li>
-<li><strong>Penalty:</strong> imprisonment which may extend to imprisonment for life, the highest penalty in the offence table.</li>
-</ul>
-<h3>7.7 Computer-related crimes under the IPC and special laws Crime Provision Note Sending threatening messages by email Sec 503 IPC Criminal intimidation Sending defamatory messages by email Sec 499, 500 IPC Defamation and its punishment Forgery of electronic records Sec 463, 470, 471 IPC Forgery; forged document; using a forged document as genuine Bogus websites, cyber frauds Sec 420 IPC Cheating Email spoofing Sec 416, 417, 463 IPC Cheating by personation; punishment for cheating; forgery Online sale of drugs NDPS Act Narcotic Drugs and Psychotropic Substances Act Web-jacking Sec 383 IPC Extortion Online sale of arms Arms Act</h3>
-<h3>7.8 Contravention versus offence Basis Civil contravention (Chapter IX) Criminal offence (Chapter XI) Sections 43, 44, 45 (adjudication under 46) 65 to 74 and related provisions Remedy Penalty and/or compensation to the affected person Imprisonment and/or fine (or, since 2023, a monetary penalty in a few provisions) Decided by Adjudicating Officer (claims up to ₹5 crore); larger claims by the competent civil court Criminal courts Mental element Not required for Section 43 in general Dishonest, fraudulent or other specified intent is usually essential (e.g., s.66) Link</h3>
-<h3>Section 43 lists the unauthorised acts</h3>
-<h3>Section 66 punishes the same acts when done dishonestly or fraudulently</h3>
-<div class="callout blue"><strong>EXAM TIP —</strong> Layered framework</div>
-<h3>Sections 43 and 66 form a layered framework: compensation for harm under Section 43, and criminal prosecution under Section 66 when dishonest or fraudulent intent is proved. Do not confuse a civil contravention with a criminal offence.</h3></div><div class="section" id="p8"><div class="sec-head"><span class="sec-num">Part 8</span><h2>Prevention of Computer Crime and Reporting</h2></div><h3>8.1 Individual users Measure What to do and why Strong credentials Use a unique, long password or passphrase for each important account. Reuse creates a chain risk: one breach lets attackers try the same password elsewhere. Use a reputable password manager where appropriate. Multi-factor authentication (MFA) Enable it, especially for email, banking, cloud storage and social media. It needs an extra verification factor beyond the password and reduces the risk from stolen credentials. Updates and security software Install operating-system, browser, application and firmware updates; they repair known weaknesses. Use reputable security software and keep it updated. Think before clicking Check the sender, domain name, spelling, urgency and requested action. Never give an OTP, PIN or password to a caller or through an unexpected link. Contact the organisation through a known official channel if unsure. Secure networks and privacy Avoid sensitive transactions on untrusted public Wi-Fi. Use secure websites; lock devices; share only necessary personal information online; review privacy settings. Backups Back up important files regularly and keep at least one copy separate from the main device or network, so ransomware or device failure does not destroy every copy.</h3>
-<h3>8.2 Organisations and institutions Measure What to do and why Technical controls Firewalls, endpoint protection, encryption, secure configuration, access controls and network segmentation. Give staff only the access they need and remove it promptly when roles change. People and awareness Train staff to spot phishing, social engineering, suspicious attachments and unusual payment requests. Run realistic exercises and make it easy to report suspicious activity without fear of blame. Incident response Have a plan naming decision-makers, technical responders, legal/compliance contacts, communication channels, evidence-preservation steps and recovery priorities. Test it through exercises. Backups and continuity Keep tested backups and documented recovery procedures. A backup is useful only if it can be restored. Critical organisations should prioritise essential systems. Privacy and governance Collect and use personal data only on a lawful basis; protect it through access control, secure storage, retention limits and breach-response processes. Exact duties depend on the entity and current law.</h3>
-<h3>8.3 CERT-In and reporting</h3>
-<ul>
-<li>CERT-In performs national cyber-incident-response functions under Section 70B.</li>
-<li>The CERT-In Directions dated 28 April 2022 require specified entities to report listed cyber incidents within six hours of noticing them or being notified, subject to the Directions and FAQs. This is an organisational obligation; it is not a universal six-hour deadline for every individual victim.</li>
-<li>Citizens can report through the National Cyber Crime Reporting Portal (cybercrime.gov.in) and the financial-fraud helpline 1930. In an emergency, also contact the bank or platform and the law- enforcement channel promptly.</li>
-</ul>
-<div class="callout amber"><strong>REMEMBER</strong> Prevention in one line S-M-U-T-S-B : Strong passwords, MFA, Updates, Think before you click, Secure networks, Backups.</div></div><div class="section" id="p9"><div class="sec-head"><span class="sec-num">Part 9</span><h2>Penalties, Compensation &amp; Offences Section by Section</h2></div><h3>9.1 Chapter IX: Penalties, Compensation and Adjudication (civil)</h3>
-<h3>Section 43 — Penalty and compensation for damage to computer, computer system, etc. If any person, without permission of the owner or any other person in charge of a computer, computer system or computer network, does any of the following, he is liable to pay damages by way of compensation to the person affected: Act (plain words) Notes Accesses or secures access to the computer, system or network “access information from the system”. Downloads, copies or extracts data without authorisation The act is wrongful only when unauthorised. Introduces a computer virus or other malicious software (computer contaminant)</h3>
-<p>Damages or causes damage to a computer, network, data or database</p>
-<p>Disrupts the system</p>
-<p>Denies or prevents an authorised user from accessing the system</p>
-<p>Assists others in breaching the provisions of the law Facilitating unauthorised access. Charges the services used by one person to the account of another by tampering “charge someone for services they have not utilised”. Destroys, deletes or alters information, or reduces its value or utility or affects it injuriously “alter or remove information to reduce its value or cause harm”. Steals, conceals, destroys or alters computer source code with intent to cause damage “steal or mess with the code that makes a computer program work”.</p>
-<p>The remedy under Section 43 is in addition to any criminal liability for the same conduct (see Section 66).</p>
-<h3>Section 43A — Compensation for failure to protect data A body corporate that possesses, deals with or handles sensitive personal data or information and is negligent in implementing and maintaining reasonable security practices, causing wrongful loss or wrongful gain to any person, is liable to compensate the affected person. Inserted by the 2008 amendment; to be omitted on commencement of s.44(2) of the DPDP Act, 2023 (13 May 2027).</h3>
-<h3>Section 44 — Penalty for failure to furnish information, return, etc. Failure</h3>
-<p>Current law (from 30 Nov 2023) 44(a) Not furnishing a document, return or report to the Controller or Certifying Authority Up to ₹1,50,000 for each failure Up to ₹15 lakh for each failure 44(b) Not filing a return or furnishing information, books or documents within the prescribed time Up to ₹5,000 for every day the failure continues Up to ₹50,000 for every day 44(c) Not maintaining books of account or records Up to ₹10,000 for every day the failure continues Up to ₹1 lakh for every day</p>
-<h3>Section 45 — Residuary penalty</h3>
-<ul>
-<li>Applies to contraventions for which no penalty is separately provided.</li>
-<li>Compensation not exceeding ₹25,000 to the affected person or a penalty not exceeding ₹25,000.</li>
-<li><strong>Current:</strong> a penalty not exceeding ₹1 lakh, in addition to compensation to the affected person not exceeding ₹10 lakh (if the contravener is an intermediary, company or body corporate) or ₹1 lakh (any other person). It now also covers contraventions of directions and orders, not only rules and regulations.</li>
-</ul>
-<h3>Section 46 and 47 — Adjudication</h3>
-<ul>
-<li>The Central Government appoints an Adjudicating Officer (not below the rank of Director to the Government of India, or an equivalent State officer) to inquire whether a contravention has occurred that makes the person liable to penalty or compensation.</li>
-<li><strong>Jurisdiction:</strong> claims up to ₹5 crore; above that, the competent court.</li>
-<li>The officer has the powers of a civil court. When deciding the amount, the officer has regard to the gain of unfair advantage (where quantifiable), the loss caused to any person, and the repetitive nature of the default (s.47).</li>
-</ul>
-<h3>9.2 Chapter XI: Offences (criminal)</h3>
-<h3>Section 65 — Tampering with computer source documents</h3>
-<ul>
-<li>Whoever knowingly or intentionally conceals, destroys or alters, or intentionally or knowingly causes another to conceal, destroy or alter, computer source code that must be kept or maintained by law.</li>
-<li>“Computer source code” means the listing of programmes, computer commands, design and layout and programme analysis of a computer resource in any form.</li>
-<li><strong>Punishment:</strong> imprisonment up to 3 years, or fine up to ₹2 lakh, or both.</li>
-</ul>
-<h3>Section 66 — Computer-related offences</h3>
-<ul>
-<li>If any person, dishonestly or fraudulently, does any act referred to in Section 43.</li>
-<li><strong>Punishment:</strong> imprisonment up to 3 years, or fine up to ₹5 lakh, or both.</li>
-</ul>
-<h3>Section 66A — not enforceable Struck down by the Supreme Court on 24 March 2015 and formally omitted by the Jan Vishwas Act, 2023. Do not treat it as an offence. (See Part 3.3.)</h3>
-<h3>Section 66B — Receiving stolen computer resource or communication device</h3>
-<ul>
-<li>Whoever dishonestly receives or retains any stolen computer resource or communication device, knowing or having reason to believe it is stolen.</li>
-<li><strong>Punishment:</strong> imprisonment up to 3 years, or fine up to ₹1 lakh, or both.</li>
-</ul>
-<h3>Section 66C — Identity theft</h3>
-<ul>
-<li>Fraudulent or dishonest use of the electronic signature, password or any other unique identification feature of any other person.</li>
-<li><strong>Punishment:</strong> imprisonment up to 3 years and fine up to ₹1 lakh.</li>
-</ul>
-<h3>Section 66D — Cheating by personation using a computer resource</h3>
-<ul>
-<li>Cheating by personation by means of any communication device or computer resource.</li>
-<li><strong>Punishment:</strong> imprisonment up to 3 years and fine up to ₹1 lakh.</li>
-</ul>
-<div class="callout blue"><strong>EXAM TIP —</strong> Distinguish 66C and 66D 66C focuses on dishonest or fraudulent use of another person’s identity feature (signature, password, unique ID). 66D focuses on cheating by personation through a computer resource or device. One incident may raise both, but each has its own ingredients.</div>
-<h3>Section 66E — Violation of privacy</h3>
-<ul>
-<li>Intentionally or knowingly captures, publishes or transmits the image of a private area of any person without consent, under circumstances violating privacy.</li>
-<li><strong>Punishment:</strong> imprisonment up to 3 years, or fine up to ₹2 lakh, or both.</li>
-</ul>
-<h3>Section 66F — Cyber terrorism</h3>
-<ul>
-<li>Acts done with intent to threaten the unity, integrity, security or sovereignty of India or to strike terror in the people, including specified attacks on protected systems or critical information infrastructure.</li>
-<li><strong>Punishment:</strong> imprisonment which may extend to imprisonment for life.</li>
-</ul>
-<h3>Section 67 — Publishing or transmitting obscene material in electronic form</h3>
-<ul>
-<li>Material that is lascivious or appeals to the prurient interest, or whose effect tends to deprave and corrupt persons likely to read, see or hear it.</li>
-<li><strong>First conviction:</strong> imprisonment up to 3 years and fine up to ₹5 lakh.</li>
-<li><strong>Second or subsequent conviction:</strong> imprisonment up to 5 years and fine up to ₹10 lakh.</li>
-</ul>
-<h3>Section 67A — Material containing sexually explicit act or conduct</h3>
-<ul>
-<li><strong>First conviction:</strong> imprisonment up to 5 years and fine up to ₹10 lakh.</li>
-<li><strong>Second or subsequent conviction:</strong> imprisonment up to 7 years and fine up to ₹10 lakh.</li>
-</ul>
-<h3>Section 67B — Material depicting children in sexually explicit acts, etc.</h3>
-<ul>
-<li>Publishing or transmitting such material in electronic form (the statute sets out the exact prohibited acts).</li>
-<li><strong>First conviction:</strong> imprisonment up to 5 years and fine up to ₹10 lakh. Subsequent: up to 7 years and fine up to ₹10 lakh.</li>
-</ul>
-<h3>Section 67C — Preservation and retention of information by intermediaries</h3>
-<ul>
-<li>Intermediaries must preserve and retain specified information for the duration and in the manner and format the Central Government prescribes.</li>
-<li>imprisonment up to 3 years and also liable to fine (no fixed amount stated).</li>
-<li><strong>Current (from 30 Nov 2023):</strong> an intermediary who intentionally or knowingly contravenes this is liable to a penalty up to ₹25 lakh.</li>
-</ul>
-<h3>Section 68 — Power of the Controller to give directions</h3>
-<ul>
-<li>The Controller may direct a Certifying Authority or its employee to take measures or cease activities necessary to ensure compliance with the Act, rules or regulations.</li>
-<li><strong>Intentional or knowing non-compliance:</strong> as in the M6 text, imprisonment up to 2 years or fine up to ₹1 lakh or both (the M6 table’s “3 years / ₹2 lakh” is wrong). Current: penalty up to ₹25 lakh.</li>
-</ul>
-<h3>Section 69 — Power to intercept, monitor or decrypt</h3>
-<ul>
-<li>The Central or a State Government (or an officer specially authorised), if satisfied that it is necessary or expedient in the interest of the sovereignty or integrity of India, defence of India, security of the State, friendly relations with foreign States or public order, or for preventing incitement to a cognizable offence relating to these, or for investigating any offence, may, for reasons recorded in writing, direct any agency to intercept, monitor or decrypt information in any computer resource.</li>
-<li>Failure to comply (e.g., failing to extend facilities to decrypt): imprisonment up to 7 years and fine. The amount of fine is not specified in the Act.</li>
-</ul>
-<h3>Section 70 — Protected system</h3>
-<ul>
-<li>The appropriate Government may, by notification in the Official Gazette, declare a computer resource that directly or indirectly affects the facility of Critical Information Infrastructure to be a protected system.</li>
-<li><strong>Punishment:</strong> whoever secures, or attempts to secure, access to a protected system in contravention of the section: imprisonment up to 10 years and fine (amount not specified).</li>
-</ul>
-<h3>Section 71 — Misrepresentation or suppression of material fact</h3>
-<ul>
-<li>Misrepresenting to, or suppressing any material fact from, the Controller or Certifying Authority to obtain a licence or Electronic Signature Certificate.</li>
-<li><strong>Punishment:</strong> imprisonment up to 2 years, or fine up to ₹1 lakh, or both.</li>
-</ul>
-<h3>Sections 72 and 72A — Breach of confidentiality and privacy; disclosure in breach of lawful contract</h3>
-<h3>Section 72</h3>
-<h3>Section 72A Who A person who has secured access to an electronic record, book, register, correspondence, information, document or other material in pursuance of powers conferred under the Act, rules or regulations. Any person, including an intermediary, who has secured access to material containing personal information about another person while providing services under a lawful contract. Wrong Discloses the material to another person without the consent of the person concerned. Discloses it without consent, or in breach of a lawful contract, with intent to cause, or knowing that he is likely to cause, wrongful loss or wrongful gain.</h3>
-<p>Imprisonment up to 2 years or fine up to ₹1 lakh or both. Imprisonment up to 3 years or fine up to ₹5 lakh or both. Current (from 30 Nov 2023) Penalty up to ₹5 lakh. Penalty up to ₹25 lakh.</p>
-<h3>Sections 73 and 74 — Electronic Signature Certificates</h3>
-<ul>
-<li><strong>Section 73:</strong> publishing an Electronic Signature Certificate, or making it available to another, knowing that the Certifying Authority has not issued it, the subscriber has not accepted it, or it has been revoked or suspended.</li>
-<li><strong>Punishment:</strong> up to 2 years, or fine up to ₹1 lakh, or both.</li>
-<li><strong>Section 74:</strong> knowingly creating, publishing or otherwise making available an Electronic Signature Certificate for a fraudulent or unlawful purpose. Punishment: up to 2 years, or fine up to ₹1 lakh, or both.</li>
-</ul>
-<h3>Section 75 — Offence or contravention outside India The Act applies to any offence or contravention committed outside India by any person of any nationality, if the conduct involves a computer, computer system or network located in India. (Details in Part 4.)</h3>
-<h3>Section 76 — Confiscation</h3>
-<ul>
-<li>Any computer, computer system, floppies, compact disks, tape drives or other accessories in respect of which any provision of the Act, rules, orders or regulations has been or is being contravened is liable to confiscation.</li>
-</ul>
-<h3>9.3 Related provisions</h3>
-<ul>
-<li>Section 63 — Compounding of contraventions and Section 64 — Recovery of penalty are explained with the tribunal provisions in Part 10.</li>
-<li><strong>Section 69B (additional):</strong> the Central Government may authorise an agency to monitor and collect traffic data for cyber security. An intermediary that intentionally or knowingly contravenes the section faces up to 1 year or a fine up to ₹1 crore or both (after 2023).</li>
-<li><strong>Section 70B(7) (additional):</strong> failure to provide information or comply with a CERT-In direction: imprisonment up to 1 year or fine up to ₹1 crore or both (after 2023).</li>
-</ul></div><div class="section" id="p10"><div class="sec-head"><span class="sec-num">Part 10</span><h2>Cyber Appellate Tribunal and Appeals</h2></div><h3>10.1 Establishment and composition Section Provision 48 The Central Government establishes appellate tribunals called the Cyber Regulations Appellate Tribunal and specifies in the notification the matters and places within their jurisdiction. 49 Original Act: only one person, the Presiding Officer, is appointed. (Later amended to Chairperson and members.) 50 Qualification of the Presiding Officer: qualified as a Judge of a High Court; or is or was a member of the Indian Legal Service and holds or has held a post in Grade I of that service for at least three years. 51 Term of office: five years from entering office or until age 65, whichever is earlier. 53 Vacancies (other than temporary absence): the Central Government appoints another person; proceedings continue from the stage at which the vacancy is filled. 54 Resignation by written notice to the Central Government: the officer holds office until three months from receipt of notice (unless the Government permits earlier), or until a successor is appointed, or until the expiry of the term, whichever is earlier. Removal only for proven misbehaviour or incapacity, after an inquiry by a Judge of the Supreme Court where the officer knows the charges and has a reasonable opportunity to defend himself. The Central Government can regulate the inquiry procedure. 55 Orders appointing the officer are final and cannot be questioned; no proceeding before the Tribunal can be questioned merely on grounds of a defect in its constitution.</h3>
-<h3>10.2 Appeals and procedure Section Provision 57 Who may appeal: a person not satisfied with an order of the Controller or an Adjudicating Officer. No appeal lies from an order made by an Adjudicating Officer with the consent of the parties. Time limit: 45 days from receipt of the order, with the prescribed fee. The Tribunal may admit a late appeal if satisfied about the reasons for delay. Opportunity to be heard to all parties before an order; a copy of every order goes to the parties and to the Controller or Adjudicating Officer. The Tribunal must try to dispose of the appeal within six months of receiving it. 58 Not bound by the Code of Civil Procedure, 1908; guided by principles of natural justice and the Act; may regulate its own procedure. Has the powers of a civil court on: summoning and examining persons on oath; requiring documents or electronic records; receiving evidence on affidavits; issuing commissions to examine witnesses or documents; reviewing its decisions; dismissing an application for default or deciding it ex parte. Its proceedings are judicial proceedings under IPC ss.193, 228 and 196, and it is treated as a civil court for s.195 and Chapter XXVI of the Code of Criminal Procedure, 1973. 59 Legal representation: the appellant may appear in person or authorise one or more legal practitioners. 60 Limitation: the Limitation Act, 1963 applies to appeals. 61 Civil courts barred: where the Act empowers the Adjudicating Officer or Tribunal, no civil court may entertain a suit or proceeding for the same matter, and no court may grant an injunction on any action taken under powers conferred by the Act.</h3>
-<h3>Section Provision 62 Appeal to High Court: against the Tribunal’s decision or order, on any fact or law arising from it, within 60 days of communication. The High Court may extend by a further 60 days if satisfied of sufficient cause. 63 Compounding of contraventions: the Controller or an authorised officer, or the Adjudicating Officer, may compound any contravention before or after adjudication begins, on specified conditions, provided the sum does not exceed the maximum penalty for that contravention. Not available to a person who commits the same or a similar contravention within three years of the date on which his first contravention was compounded. After the three years, a new contravention counts as a first contravention. Once compounded, no further proceeding lies against the person for that contravention. 64 Recovery of penalty: an unpaid penalty is recovered as arrears of land revenue; the licence or digital signature certificate is suspended until the penalty is paid.</h3>
-<h3>10.3 Appeal path in one picture Stage Forum Time limit 1 Order of the Controller or Adjudicating Officer — 2 Appeal to the Appellate Tribunal (originally Cyber Appellate Tribunal; now TDSAT) 45 days from receipt of order (extendable for sufficient cause); disposal target six months 3 Appeal to the High Court 60 days from communication (extendable by 60)</h3>
-<div class="callout amber"><strong>REMEMBER</strong> Numbers for this part 45 days (appeal to Tribunal) • 6 months (disposal target) • 60 + 60 days (High Court) • 3 years (no repeat compounding) • 5 years or age 65 (term) • ₹5 crore (Adjudicating Officer’s limit).</div></div><div class="section" id="p11"><div class="sec-head"><span class="sec-num">Part 11</span><h2>Master Tables for Revision &amp; Memory Aids</h2></div><h3>11.1 Civil contraventions (Chapter IX) Sec Contravention Current law 43 Damage to computer, computer system, etc. (without permission) Penalty and compensation; M6 table: “Rs. 1 crore” Compensation with no ceiling; Adjudicating Officer up to ₹5 crore, above that the civil court 44(a) Failure to furnish document, return or report to Controller or CA Up to ₹1.5 lakh per failure Up to ₹15 lakh per failure 44(b) Failure to file return or furnish information within time Up to ₹5,000 per day Up to ₹50,000 per day 44(c) Failure to maintain books of account or records Up to ₹10,000 per day Up to ₹1 lakh per day 45 Contravention with no separate penalty (residuary) Compensation up to ₹25,000 or penalty up to ₹25,000 Penalty up to ₹1 lakh plus compensation up to ₹10 lakh (intermediary/company/body corporate) or ₹1 lakh (others)</h3>
-<h3>11.2 Offences and penalties (Chapter XI and related)</h3>
-<p>Sec Offence Imprisonment (up to) Fine / penalty (up to) Current position and remarks 65 Tampering with computer source documents 3 years ₹2 lakh Imprisonment or fine or both. Unchanged. 66 Computer-related offences (dishonest or fraudulent act under s.43) 3 years ₹5 lakh Or both. Unchanged. M6 table’s ₹2 lakh is pre-2009. 66A Sending offensive messages — — Struck down 24 Mar 2015; omitted 2023. Not enforceable. 66B Dishonestly receiving stolen computer resource or device 3 years ₹1 lakh Imprisonment or fine or both. Unchanged. 66C Identity theft 3 years ₹1 lakh Imprisonment and fine. Unchanged. 66D Cheating by personation using computer resource 3 years ₹1 lakh Imprisonment and fine. Unchanged. 66E Violation of privacy 3 years ₹2 lakh Imprisonment or fine or both. Unchanged. 66F Cyber terrorism Life — Imprisonment which may extend to life. Unchanged. 67 Publishing/transmitting obscene material 3 years (1st); 5 years (subsequent) ₹5 lakh (1st); ₹10 lakh (subsequent) Imprisonment and fine. Unchanged. M6 table’s ₹1 lakh / 5 years is pre-2009. 67A Sexually explicit act or conduct 5 years (1st); 7 years (subsequent) ₹10 lakh (both) Imprisonment and fine. Unchanged.</p>
-<p>Sec Offence Imprisonment (up to) Fine / penalty (up to) Current position and remarks 67B Material depicting children in sexually explicit acts 5 years (1st); 7 years (subsequent) ₹10 lakh (both) Imprisonment and fine. Unchanged. 67C Intermediary fails to preserve and retain information 3 years fine (no amount) Now penalty up to ₹25 lakh (no imprisonment). 68 Non-compliance with Controller’s order 2 years ₹1 lakh Now penalty up to ₹25 lakh. M6 table’s 3 years / ₹2 lakh is wrong. 69 Failure to comply with interception, monitoring or decryption direction 7 years Fine (amount not specified) Imprisonment and fine. Unchanged. 70 Securing or attempting to secure access to a protected system 10 years Fine (amount not specified) Imprisonment and fine. Unchanged. 71 Misrepresentation or suppression of material fact 2 years ₹1 lakh Imprisonment or fine or both. Unchanged. 72 Breach of confidentiality and privacy 2 years ₹1 lakh Now penalty up to ₹5 lakh. 72A Disclosure of information in breach of lawful contract 3 years ₹5 lakh Now penalty up to ₹25 lakh. 73 Publishing Electronic Signature Certificate false in certain particulars 2 years ₹1 lakh Imprisonment or fine or both. Unchanged. 74 Publishing Electronic Signature Certificate for fraudulent purpose 2 years ₹1 lakh Imprisonment or fine or both. Unchanged. 75 Offence or contravention outside India — — Extra-territorial application, not a penalty section. 76 Confiscation — — Computer and accessories liable to confiscation.</p>
-<h3>11.3 Memory aids</h3>
-<div class="callout amber"><strong>REMEMBER</strong> The 66-series in five words 66 computer-related • 66A (gone) • 66B stolen device • 66C credentials/identity • 66D deception (cheating by personation) • 66E exposure (private image) • 66F fear (terrorism, life imprisonment).</div>
-<div class="callout amber"><strong>REMEMBER</strong> Maximum imprisonment ladder</div>
-<ul>
-<li><strong>2 years:</strong> ss.71, 73, 74</li>
-<li><strong>3 years:</strong> ss.65, 66, 66B, 66C, 66D, 66E, and s.67 (first conviction)</li>
-<li><strong>5 years:</strong> s.67 (subsequent), ss.67A and 67B (first)</li>
-<li><strong>7 years:</strong> ss.67A and 67B (subsequent), and s.69</li>
-<li><strong>10 years:</strong> s.70</li>
-<li><strong>Life:</strong> s.66F Before 2023, ss.67C, 68, 72 and 72A also carried imprisonment (3, 2, 2 and 3 years respectively); they are now monetary penalties.</li>
-</ul>
-<div class="callout amber"><strong>REMEMBER</strong> Fines at a glance ₹1 lakh: 66B, 66C, 66D, 71, 73, 74 • ₹2 lakh: 65, 66E • ₹5 lakh: 66, 67 (first) • ₹10 lakh: 67 (subsequent), 67A, 67B • Unspecified: 69, 70.</div>
-<h3>11.4 Key dates and numbers Fact Value Structure of the Act 94 sections, 13 chapters, 2 schedules Act dated / in force 9 June 2000 / 17 October 2000 UNCITRAL Model Law on Electronic Commerce 1996 (UN General Assembly resolution A/RES/51/162, 30 January 1997) 2008 amendment provisions in force 27 October 2009</h3>
-<h3>Section 66A struck down 24 March 2015 (Shreya Singhal v. Union of India) Cyber Appellate Tribunal functions to TDSAT 26 May 2017 (Finance Act, 2017) CERT-In Directions (six-hour reporting) 28 April 2022 Jan Vishwas Act, 2023: assent / IT Act provisions in force 11 August 2023 / 30 November 2023 IPC replaced by BNS 1 July 2024</h3>
-<h3>Section 43A to be omitted (DPDP Act s.44(2)) 13 May 2027 Adjudicating Officer’s pecuniary limit ₹5 crore Appeal to Tribunal / High Court 45 days / 60 days (+60 for sufficient cause) Citizen reporting cybercrime.gov.in and helpline 1930</h3></div><div class="section" id="p12"><div class="sec-head"><span class="sec-num">Part 12</span><h2>Case Illustrations, Exam Questions &amp; Model Answers</h2></div><h3>12.1 Case-based illustrations: identify the offence These are teaching examples, not reports of real cases. Use “may apply” where facts are incomplete: a final legal conclusion cannot be drawn from a short classroom hypothetical. # Scenario Likely issue 1 A stranger obtains a person’s password and logs in to the person’s email account, pretending to be the account holder. Identity theft, s.66C. If the person also deceives others by personation, s.66D may also need consideration. 2 A fraudster calls a customer pretending to be a bank officer and tricks the customer into revealing an OTP. Cheating by personation, s.66D. Section 66C may also be relevant if another person’s identity feature is dishonestly used. 3 A person captures and shares an image of another person’s private area without consent in circumstances violating privacy. s.66E, if all statutory ingredients are established. 4 An attack is deliberately launched against a critical power-grid system with the intention of threatening national security. s.66F may be relevant if the statutory ingredients are proved. 5 A company employee deliberately accesses a database without authority and copies confidential files. s.43 may be relevant; s.66 may apply if the act is done dishonestly or fraudulently.</h3>
-<p>Extra practice # Scenario Likely issue 6 Someone publishes a Digital Signature Certificate knowing that the Certifying Authority has revoked it. s.73 (publishing a certificate knowing it has been revoked or suspended). 7 A service provider, under a contract with a customer, discloses the customer’s personal information to a third party without consent, intending to make a wrongful gain. s.72A (disclosure in breach of a lawful contract); now a monetary penalty. 8 A Certifying Authority knowingly ignores a written order of the Controller to stop certain activities. s.68 (non-compliance with Controller’s order); now a monetary penalty. 9 A person abroad hacks into a bank’s server located in India. s.75 with ss.43 and 66: the Act can apply irrespective of nationality because the system is in India. Enforcement depends on international cooperation.</p>
-<div class="callout blue"><strong>EXAM TIP —</strong> Answer technique for problem questions Identify the conduct → identify the section → state the essential legal element → give the penalty → add the qualification (“may apply if ingredients are proved”). Do not call every cyber incident “cyber terrorism”, and do not say every access error or security test is a crime.</div>
-<h3>12.2 Frequently asked examination questions</h3>
-<p>Long-answer questions</p>
-<ul>
-<li>1. Explain the objectives and significance of the Information Technology Act, 2000.</li>
-<li>2. Discuss the salient features of the IT Act, 2000.</li>
-<li>3. Discuss the institutional framework under the Act (CCA, CA, CERT-In, Adjudicating Officer, Appellate Tribunal).</li>
-<li>4. Explain cybercrime and classify it with examples (target/tool/medium; individuals/organisations/society).</li>
-<li>5. Describe the process of creating and verifying a digital signature, and explain how a Digital Signature Certificate is obtained.</li>
-<li>6. Distinguish digital signatures from electronic signatures.</li>
-<li>7. Explain the major offences and penalties under Sections 65 to 67C and the Sections 43 to 45 contraventions.</li>
-<li>8. Discuss the applicability and non-applicability of the Act. Explain Section 75.</li>
-<li><strong>9. Explain the Cyber Appellate Tribunal:</strong> establishment, appeal, procedure and appeal to the High Court.</li>
-<li>10. Write a note on the 2008 amendment and on Section 66A and the decision in Shreya Singhal.</li>
-</ul>
-<p>Short-answer questions</p>
-<ul>
-<li>1. What is cyber law?</li>
-<li>2. Define phishing.</li>
-<li>3. What is identity theft under Section 66C?</li>
-<li>4. State the role of the CCA.</li>
-<li>5. What is CERT-In?</li>
-<li>6. What is the purpose of a hash function?</li>
-<li>7. What is an intermediary?</li>
-<li>8. Why is Section 66A not enforceable?</li>
-<li>9. What are the documents to which the Act does not apply?</li>
-<li>10. What is the time limit for appeal to the Appellate Tribunal and to the High Court?</li>
-<li>11. What is compounding of contraventions (Section 63)?</li>
-<li>12. How is an unpaid penalty recovered (Section 64)?</li>
-</ul>
-<p>Problem questions</p>
-<ul>
-<li>1. A person uses another person’s password to access an account. Identify the possible provision.</li>
-<li>2. A fake bank employee obtains an OTP. Explain the likely offence.</li>
-<li>3. An organisation suffers a ransomware attack. Discuss prevention and response measures.</li>
-<li>4. A digital document is altered after signing. Explain how verification can detect the change.</li>
-</ul>
-<div class="callout blue"><strong>EXAM TIP —</strong> How to score well Use headings; define the term first; cite the section number; explain the ingredients in plain language; give one relevant example; conclude with the penalty or legal significance. Avoid unsupported claims. Do not confuse a civil contravention with a criminal offence.</div>
-<h3>12.3 Model answers Q. Differentiate cyber law and cybercrime. Cyber law is the body of legal rules governing digital activity, electronic records, online transactions, data and computer networks. Cybercrime is unlawful conduct in which a computer or network is the target, tool or medium. Cyber law includes enabling rules as well as prohibitions and penalties; cybercrime is only the unlawful conduct that the law prohibits. Q. Explain the role of CERT-In. Under Section 70B, CERT-In is the national agency for specified cyber-security functions. It collects, analyses and disseminates information on cyber incidents and coordinates incident response. It issues directions and advisories within its statutory role; for example, the Directions of 28 April 2022 require specified entities to report listed incidents within six hours. Q. Explain digital signature verification. The sender hashes the electronic record and signs the hash using the private key. The recipient uses the corresponding public key to verify the signature and recomputes the record’s hash. A successful verification indicates that the record has not been altered after signing and that the signature corresponds to the key pair. It does not prove that the content is true.</h3>
-<h3>Q. Distinguish Sections 66C and 66D. Section 66C concerns fraudulent or dishonest use of another person’s electronic signature, password or unique identification feature. Section 66D concerns cheating by personation using a communication device or computer resource. The first focuses on misuse of an identity feature; the second on cheating by personation. Both carry imprisonment up to three years and fine up to ₹1 lakh. Q. Why was Section 66A removed from enforcement? The Supreme Court struck down Section 66A in Shreya Singhal v. Union of India on 24 March 2015, holding it unconstitutional as it violated the freedom of speech and expression under Article 19. Its terms were vague (for example “annoyance” and “inconvenience”). It cannot be used to register or prosecute a case, and the Jan Vishwas Act, 2023 formally omitted it. Q. Distinguish Section 43 and Section 66. Section 43 lists unauthorised acts on computer resources done without permission of the owner or person in charge, and makes the person liable to compensation, decided by an Adjudicating Officer. Section 66 applies when the same acts are done dishonestly or fraudulently and makes them a criminal offence punishable with imprisonment up to three years or fine up to ₹5 lakh, or both. Section 43 is a civil contravention; Section 66 is an offence requiring a dishonest or fraudulent mental element. Q. Explain Section 75 of the IT Act. Section 75 gives the Act extra-territorial application. A person who commits an offence or contravention outside India is liable under the Act, irrespective of nationality, if the act involves a computer, computer system or computer network located in India. The practical limit is the need for international cooperation to enforce it. Q. What is the appeal procedure under the Act? A person aggrieved by an order of the Controller or an Adjudicating Officer may appeal to the Appellate Tribunal (originally the Cyber Appellate Tribunal, now TDSAT) within 45 days of receiving the order, extendable for sufficient cause; no appeal lies against a consent order of the Adjudicating Officer. The Tribunal tries to dispose of the appeal within six months. A further appeal on fact or law lies to the High Court within 60 days, extendable by 60 days. Q. What documents are outside the IT Act? Under Section 1(4) and the First Schedule: negotiable instruments other than cheques; powers of attorney; trusts; wills and other testamentary dispositions; contracts for sale or conveyance of immovable property or any interest in it; and any other class of documents or transactions notified by the Central Government.</h3></div>
-  <div class="footer-note">Unabridged content from Module 5.pdf (34 pages, Parts 1–12). Nothing omitted.</div>
-</div>
-</body></html>
+</body>
+</html>
