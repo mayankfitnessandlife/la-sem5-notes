@@ -21,9 +21,9 @@
     body {
       margin: 0; padding: 28px 18px 64px; background: var(--bg); color: var(--text);
       font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
-      font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased;
+      font-size: 14.8px; line-height: 1.6; -webkit-font-smoothing: antialiased;
     }
-    .container { max-width: 1000px; margin: 0 auto; }
+    .container { max-width: 980px; margin: 0 auto; }
     .topbar {
       position: sticky; top: 10px; z-index: 20;
       background: rgba(255,255,255,0.94); backdrop-filter: blur(10px);
@@ -48,71 +48,71 @@
     .btn-primary:hover { background: #1e40af; color: #fff; }
     .hero {
       background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--accent);
-      border-radius: var(--radius); padding: 26px 30px; box-shadow: var(--shadow-md); margin-bottom: 18px;
+      border-radius: var(--radius); padding: 24px 28px; box-shadow: var(--shadow-md); margin-bottom: 16px;
     }
     .eyebrow {
-      display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase;
+      display: inline-block; font-size: 11.5px; font-weight: 700; text-transform: uppercase;
       letter-spacing: 0.04em; color: var(--accent); background: var(--accent-soft);
       border: 1px solid var(--accent-border); padding: 3px 10px; border-radius: 999px; margin-bottom: 8px;
     }
-    h1 { margin: 4px 0 8px; font-size: 27px; font-weight: 750; letter-spacing: -0.02em; }
-    .subtitle { margin: 0; color: var(--text-2); }
-    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+    h1 { margin: 4px 0 6px; font-size: 26px; font-weight: 750; letter-spacing: -0.02em; }
+    .subtitle { margin: 0; color: var(--text-2); font-size: 14.5px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 18px; }
     .stat-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 13px 16px; box-shadow: var(--shadow-sm);
+      padding: 12px 15px; box-shadow: var(--shadow-sm);
     }
-    .stat-num { font-size: 21px; font-weight: 750; color: var(--accent); line-height: 1.2; }
-    .stat-label { font-size: 12.5px; color: var(--text-3); margin-top: 2px; }
+    .stat-num { font-size: 20px; font-weight: 750; color: var(--accent); line-height: 1.2; }
+    .stat-label { font-size: 12px; color: var(--text-3); margin-top: 2px; }
     .section {
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 24px 28px; margin-bottom: 20px; box-shadow: var(--shadow-sm);
+      padding: 22px 26px; margin-bottom: 18px; box-shadow: var(--shadow-sm);
     }
     .section-header {
-      display: flex; align-items: baseline; gap: 12px;
-      border-bottom: 1px solid var(--border); padding-bottom: 11px; margin-bottom: 16px;
+      display: flex; align-items: baseline; gap: 11px;
+      border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 14px;
     }
     .sec-num {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 700;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; font-weight: 700;
       color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border);
       padding: 3px 8px; border-radius: 6px; flex-shrink: 0;
     }
-    h2 { margin: 0; font-size: 19.5px; font-weight: 700; }
-    h3 { margin: 18px 0 8px; font-size: 15.8px; font-weight: 700; color: var(--accent); }
-    h4 { margin: 14px 0 6px; font-size: 14.5px; font-weight: 700; color: var(--text); }
-    p { margin: 0 0 10px; color: var(--text-2); }
-    ul, ol { margin: 6px 0 12px; padding-left: 22px; color: var(--text-2); }
-    li { margin-bottom: 6px; }
+    h2 { margin: 0; font-size: 19px; font-weight: 700; }
+    h3 { margin: 16px 0 7px; font-size: 15.5px; font-weight: 700; color: var(--accent); }
+    h4 { margin: 12px 0 5px; font-size: 14.2px; font-weight: 700; color: var(--text); }
+    p { margin: 0 0 8px; color: var(--text-2); }
+    ul, ol { margin: 4px 0 10px; padding-left: 20px; color: var(--text-2); }
+    li { margin-bottom: 5px; }
     li strong, p strong { color: var(--text); }
     .callout {
-      border-radius: 10px; padding: 13px 16px; margin: 12px 0; font-size: 14.5px;
+      border-radius: 10px; padding: 12px 15px; margin: 10px 0; font-size: 14px;
       background: var(--accent-soft); border: 1px solid var(--accent-border); border-left: 4px solid var(--accent);
       color: var(--text-2);
     }
     .callout-mem { background: var(--amber-soft); border-color: var(--amber-border); border-left-color: #d97706; }
     .callout-tip { background: var(--teal-soft); border-color: var(--teal-border); border-left-color: var(--teal); }
-    .callout-title { font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 4px; color: var(--text); }
-    .table-wrap { overflow-x: auto; margin: 10px 0 14px; border: 1px solid var(--border); border-radius: 10px; }
-    table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
-    th { background: var(--surface-soft); color: var(--text); font-weight: 700; padding: 10px 14px; border-bottom: 1px solid var(--border-strong); }
-    td { padding: 10px 14px; border-bottom: 1px solid var(--border); color: var(--text-2); vertical-align: top; }
+    .callout-title { font-weight: 700; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 4px; color: var(--text); }
+    .table-wrap { overflow-x: auto; margin: 8px 0 12px; border: 1px solid var(--border); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.8px; text-align: left; }
+    th { background: var(--surface-soft); color: var(--text); font-weight: 700; padding: 9px 12px; border-bottom: 1px solid var(--border-strong); }
+    td { padding: 9px 12px; border-bottom: 1px solid var(--border); color: var(--text-2); vertical-align: top; }
     tr:last-child td { border-bottom: none; }
-    .card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 12px 0; }
+    .card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 10px 0; }
     .mini-card {
       background: var(--surface-soft); border: 1px solid var(--border);
-      border-radius: 10px; padding: 14px 16px;
+      border-radius: 10px; padding: 12px 15px;
     }
-    .mini-card h4 { margin: 0 0 6px; color: var(--accent); font-size: 15px; }
-    .step-flow { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .mini-card h4 { margin: 0 0 6px; color: var(--accent); font-size: 14.5px; }
+    .step-flow { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0; }
     .step-pill {
       background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent);
-      font-size: 12.5px; font-weight: 600; padding: 5px 11px; border-radius: 8px;
+      font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 8px;
     }
-    .footer { text-align: center; color: var(--text-3); font-size: 12.5px; margin-top: 26px; }
+    .footer { text-align: center; color: var(--text-3); font-size: 12.5px; margin-top: 24px; }
     @media (max-width: 760px) {
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
       .card-grid { grid-template-columns: 1fr; }
-      .section { padding: 18px 16px; }
+      .section { padding: 16px 14px; }
     }
     @media print {
       body { background: #fff; padding: 0; }
@@ -146,698 +146,403 @@
 
     <header class="hero">
       <span class="eyebrow">BBA Sem V · Legal Aspects of Business · Module 4</span>
-      <h1>Companies Act, 2013 — Complete Study Notes</h1>
-      <p class="subtitle">Full, unabridged coverage of all 42 pages: background, characteristics, classification, MNCs &amp; Government companies, formation &amp; incorporation, MOA &amp; AOA, management structure, meetings, resolutions, Secretary's role, and Secretarial Standard 2 (SS-2).</p>
+      <h1>Companies Act, 2013</h1>
+      <p class="subtitle">Crisp, complete exam notes covering all 12 topics: Meaning &amp; Applicability, 9 Characteristics, Classification, MNCs &amp; Govt Companies, Formation &amp; Incorporation, MOA &amp; AOA, Management, Meetings, Resolutions, Secretary's Role &amp; SS-2.</p>
     </header>
 
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-num">470 Sec</div><div class="stat-label">29 Chapters &amp; 7 Schedules</div></div>
+      <div class="stat-card"><div class="stat-num">470 Sec</div><div class="stat-label">29 Chapters · 7 Schedules</div></div>
       <div class="stat-card"><div class="stat-num">30 Aug 2013</div><div class="stat-label">Official Gazette Notification</div></div>
-      <div class="stat-card"><div class="stat-num">12 Sections</div><div class="stat-label">100% Unabridged Coverage</div></div>
-      <div class="stat-card"><div class="stat-num">Tables A–J</div><div class="stat-label">Schedule I MOA &amp; AOA Forms</div></div>
+      <div class="stat-card"><div class="stat-num">12 Topics</div><div class="stat-label">Zero Topics Omitted</div></div>
+      <div class="stat-card"><div class="stat-num">Tables A–J</div><div class="stat-label">Schedule I (MOA &amp; AOA)</div></div>
     </div>
 
-    <!-- SECTION 01 -->
+    <!-- 01 -->
     <section class="section" id="s01">
-      <div class="section-header"><span class="sec-num">01</span><h2>Background, Purpose, Meaning, Definition &amp; Applicability</h2></div>
-
-      <h3>Background and Purpose of the Act</h3>
+      <div class="section-header"><span class="sec-num">01</span><h2>Background, Purpose, Definition &amp; Applicability</h2></div>
       <ul>
-        <li><strong>Commencement:</strong> It came into existence at once from the date of notification in the Official Gazette, i.e., from <strong>30th August, 2013</strong>. However, the remaining provisions of the Act shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Act.</li>
-        <li><strong>Territorial Extent:</strong> It extends to the <strong>whole of India</strong>.</li>
-        <li><strong>Structure of the Act:</strong> The Companies Act, 2013 has <strong>470 Sections</strong> (covered in <strong>29 Chapters</strong>) and <strong>7 Schedules</strong>, as against 658 Sections (covered in 13 Parts) and 15 Schedules of the Companies Act, 1956.</li>
+        <li><strong>Notification &amp; Extent:</strong> Notified in Official Gazette on <strong>30 Aug 2013</strong> (other provisions effective on dates notified by Central Govt); extends to the <strong>whole of India</strong>.</li>
+        <li><strong>Structure:</strong> <strong>470 Sections</strong> (29 Chapters) &amp; <strong>7 Schedules</strong> — replacing the Companies Act, 1956 (658 Sections, 13 Parts, 15 Schedules).</li>
+        <li><strong>4 Core Aims:</strong> (a) Promote economy via entrepreneurship &amp; simple formation; (b) Encourage transparency, accountability &amp; corporate governance; (c) Facilitate ease of doing business while protecting stakeholders; (d) Enforce strict action against fraud &amp; non-compliance.</li>
+        <li><strong>2 Objectives:</strong> (1) Set up institutional bodies/panels &amp; recognise professional roles; (2) Provide effective, time-bound approvals &amp; compliance.</li>
       </ul>
-
-      <h4>Key Aims of the Companies Act, 2013</h4>
-      <ol type="a">
-        <li>To promote the development of the economy by encouraging entrepreneurship and enterprise efficiency and creating flexibility and simplicity in the formation and maintenance of companies.</li>
-        <li>To encourage transparency, accountability and high standards of corporate governance.</li>
-        <li>To recognize various new concepts and procedures facilitating convenience of doing business while protecting interests of all the stakeholders.</li>
-        <li>To enforce stricter action against fraud and gross non-compliance with company law provisions.</li>
-      </ol>
-
-      <h4>Purpose / Objective of the Act</h4>
-      <ol>
-        <li>To set up institutional structure in the form of various authorities, bodies and panels as well as by including recognition of various roles for professionals and other experts.</li>
-        <li>To cater to the need for more effective and time-bound approvals and compliance requirements relevant in the present context.</li>
-      </ol>
 
       <div class="card-grid">
         <div class="mini-card">
-          <h4>Meaning of Company</h4>
-          <p>The word <strong>'company'</strong> is derived from the Latin words <strong><em>com</em></strong> (= with or together) and <strong><em>panies</em></strong> (= bread or meal), and originally referred to an association of persons who took their meals together.</p>
+          <h4>Meaning of "Company"</h4>
+          <p>Derived from Latin <strong><em>com</em></strong> (with/together) + <strong><em>panies</em></strong> (bread/meal) — originally an association of persons who took meals together.</p>
         </div>
         <div class="mini-card">
           <h4>Definition — Section 2(20)</h4>
-          <p>Under <strong>Section 2(20)</strong> of the Companies Act, 2013, <strong>'company'</strong> means <em>a company incorporated under Companies Act, 2013 or under any of the previous laws relating to companies</em>. This meaning applies throughout the Act unless the context otherwise requires.</p>
+          <p>A company means a <strong>company incorporated under the Companies Act, 2013 or under any previous company law</strong>.</p>
         </div>
       </div>
 
-      <h3>Act Applicable To</h3>
-      <p>The provisions of the Companies Act, 2013 shall apply to:</p>
+      <h3>Act Applicable To (6 Categories)</h3>
       <ol>
-        <li><strong>Companies</strong> incorporated under this Act or under any previous company law.</li>
-        <li><strong>Insurance companies</strong>, except in so far as the said provisions are inconsistent with the provisions of the <em>Insurance Act, 1938</em> or the <em>Insurance Regulatory and Development Authority (IRDA) Act, 1999</em>.</li>
-        <li><strong>Banking companies</strong>, except in so far as the said provisions are inconsistent with the provisions of the <em>Banking Regulation Act, 1949</em>.</li>
-        <li><strong>Companies engaged in the generation or supply of electricity</strong>, except in so far as the said provisions are inconsistent with the provisions of the <em>Electricity Act, 2003</em>.</li>
-        <li><strong>Any other company governed by any special Act</strong> for the time being in force, except in so far as the said provisions are inconsistent with the provisions of such special Act.</li>
-        <li><strong>Such body corporate</strong>, incorporated by any Act for the time being in force, as the Central Government may, by notification, specify in this behalf, subject to such exceptions, modifications or adaptation as may be specified in the notification. <em>Examples: Food Corporation of India (FCI), National Highway Authority of India (NHAI), etc.</em></li>
+        <li>Companies incorporated under this Act or any previous company law.</li>
+        <li><strong>Insurance companies</strong> (unless inconsistent with Insurance Act, 1938 / IRDA Act, 1999).</li>
+        <li><strong>Banking companies</strong> (unless inconsistent with Banking Regulation Act, 1949).</li>
+        <li><strong>Electricity generation/supply companies</strong> (unless inconsistent with Electricity Act, 2003).</li>
+        <li>Any company governed by a <strong>Special Act</strong> (unless inconsistent with that Act).</li>
+        <li>Any <strong>body corporate notified by Central Govt</strong> — e.g., <strong>FCI</strong> (Food Corporation of India), <strong>NHAI</strong> (National Highway Authority of India).</li>
       </ol>
     </section>
 
-    <!-- SECTION 02 -->
+    <!-- 02 -->
     <section class="section" id="s02">
-      <div class="section-header"><span class="sec-num">02</span><h2>Characteristics of a Company (9 Features)</h2></div>
+      <div class="section-header"><span class="sec-num">02</span><h2>Characteristics of a Company (9 Points)</h2></div>
       <ol>
-        <li><strong>Separate Legal Entity:</strong> A company is an artificial person having a personality which is distinct from the members constituting it. Since this separate entity concept is conferred by law, a company has a separate legal entity from its members.</li>
-        <li><strong>Limited Liability:</strong> A company limited by shares is a registered company having the liability of its members limited to the amount, if any, unpaid on the shares respectively held by them. If shares are fully paid-up, the member has nothing more to pay.</li>
-        <li><strong>Perpetual Succession:</strong> An incorporated company never dies. Membership may keep changing from time to time, but this does not affect its continuity. Members may come and go, but the company continues forever.</li>
-        <li><strong>Separate Property:</strong> No member can claim to be the owner of the company's properties either during its existence or in its winding up. A member does not even have an insurable interest in the property of the company.</li>
-        <li><strong>Transferability of Shares:</strong> The capital of a company is divided into parts called shares. Shares are movable property and, subject to certain conditions, freely transferable so no shareholder is permanently wedded to a company. <em>Note: This right is restricted in the case of a private company.</em></li>
-        <li><strong>Common Seal:</strong> Since a company has no physical existence, it must act through its agents. All important documents of a company must be under the seal of the company. The common seal acts as the official signature of a company.</li>
-        <li><strong>Capacity to Sue and be Sued:</strong> A company, being a body corporate, can sue and be sued in its own name.</li>
-        <li><strong>Separate Management:</strong> Members may derive profits without being burdened with the management of the company. The company is administered and managed by its own managerial personnel.</li>
-        <li><strong>Voluntary Association for Profit:</strong> A company is a voluntary association for profit, formed for the accomplishment of some public goals, and whatever profit is gained is divided among its shareholders.</li>
+        <li><strong>Separate Legal Entity:</strong> Artificial person with a distinct legal personality separate from its members.</li>
+        <li><strong>Limited Liability:</strong> Liability of members is limited to the unpaid amount on shares held (nothing more if fully paid-up).</li>
+        <li><strong>Perpetual Succession:</strong> Members may come and go, but the company never dies and continues forever.</li>
+        <li><strong>Separate Property:</strong> Company owns its assets; no member can claim ownership or insurable interest in company property.</li>
+        <li><strong>Transferability of Shares:</strong> Shares are movable property and freely transferable (restricted in a private company).</li>
+        <li><strong>Common Seal:</strong> Official signature of the company used on important documents since it has no physical existence.</li>
+        <li><strong>Capacity to Sue &amp; Be Sued:</strong> Being a body corporate, it can sue and be sued in its own name.</li>
+        <li><strong>Separate Management:</strong> Members share profits without managing day-to-day affairs; managed by appointed managerial personnel.</li>
+        <li><strong>Voluntary Association for Profit:</strong> Formed voluntarily for lawful goals; profits are distributed among shareholders.</li>
       </ol>
     </section>
 
-    <!-- SECTION 03 -->
+    <!-- 03 -->
     <section class="section" id="s03">
       <div class="section-header"><span class="sec-num">03</span><h2>Classification of Companies</h2></div>
 
-      <h3>A. Types of Company Under Companies Act, 2013</h3>
-
-      <h4>1. One Person Company (OPC)</h4>
-      <ul>
-        <li><strong>Meaning &amp; Aim:</strong> OPC is a type of private company that has <strong>only one member</strong>. It was introduced with the main aim of promoting entrepreneurship and corporatization of business.</li>
-        <li><strong>OPC vs. Sole Proprietorship:</strong> An OPC is a separate legal entity and its member has <strong>limited liability</strong>, whereas in a sole proprietorship the owner's liability is unlimited. There is <strong>no minimum paid-up capital</strong> required for constituting an OPC.</li>
-        <li><strong>Eligibility:</strong> Only a <strong>natural person who is an Indian citizen</strong> and resident in India (or stayed in India for <strong>not less than 120 days</strong> during the immediately preceding financial year) is eligible to incorporate an OPC or be a nominee for the sole member. <strong>No minor</strong> can become a member or nominee in an OPC. An OPC <strong>cannot be converted into a Section 8 company</strong>.</li>
-        <li><strong>Naming Rule:</strong> The words <strong>"One Person Company"</strong> or <strong>"OPC"</strong> must be mentioned in brackets below the name of such company wherever its name is printed, affixed, or engraved.</li>
-        <li><strong>Why Introduced:</strong> Previously in India, setting up a private company required at least two shareholders, often forcing a second shareholder to be roped in who might later take advantage of their position. OPC solved this problem.</li>
-      </ul>
-
-      <h4>2. Private Limited Company — Section 2(68)</h4>
-      <ul>
-        <li><strong>Membership:</strong> Minimum <strong>2 members</strong> and maximum <strong>200 members</strong> (excluding employees and ex-employees who are also shareholders in the company).</li>
-        <li><strong>Restrictions:</strong> Cannot invite the general public to subscribe to its shares/debentures. Shares are <strong>not freely transferable</strong>.</li>
-        <li><strong>Directors &amp; Name:</strong> Minimum <strong>2 directors</strong> required. The name must end with the words <strong>"Private Limited"</strong>.</li>
-      </ul>
-
-      <h4>3. Public Limited Company — Section 2(71)</h4>
-      <ul>
-        <li><strong>Membership &amp; Directors:</strong> Minimum <strong>7 members</strong> required and <strong>no ceiling limit</strong> on maximum members. Minimum <strong>3 directors</strong> required.</li>
-        <li><strong>Transfer &amp; Subsidiary Rule:</strong> No restrictions on buying and selling of shares; shares can be freely transferred. Any <strong>subsidiary of a public company</strong> is deemed to be a Public company.</li>
-        <li><strong>Name &amp; Conversion:</strong> A limited-liability public company must add <strong>"Limited"</strong> as a suffix at the end of its name. If a private company fails to comply with the specified provisions, it loses private status. To transform a Public company into a Private company, a <strong>special resolution (75% majority)</strong> must be adopted at the general meeting.</li>
-      </ul>
-
-      <h4>4. Section 8 Company (Charitable Objects)</h4>
-      <ul>
-        <li><strong>Purpose:</strong> Formed to promote charitable objects of <strong>commerce, art, science, sports, education, research, social welfare, religion, charity, environment conservation, etc.</strong></li>
-        <li><strong>Profit &amp; Control:</strong> Required to apply profits back to promote their objectives; <strong>cannot pay dividends</strong> to members. The Central Government exercises strict control and may revoke the license or issue orders if statutory requirements are not fulfilled.</li>
-      </ul>
-
-      <div class="callout">
-        <div class="callout-title">Difference Between Private and Public Companies (Ownership)</div>
-        <strong>Private companies</strong> are owned by founders, executive management, and private investors. <strong>Public companies</strong> are owned by members of the public who purchase company stock as well as personnel within companies (founders, managers, employees) who possess shares as a result of the IPO and purchases.
-      </div>
-
-      <h3>B. Types of Company Based on Size</h3>
+      <h3>A. By Structure / Type</h3>
       <div class="table-wrap">
         <table>
-          <thead>
-            <tr><th>Category</th><th>Plant &amp; Machinery Investment (MSME Act)</th><th>Annual Turnover</th><th>Additional Companies Act, 2013 Criteria</th></tr>
-          </thead>
+          <thead><tr><th>Type</th><th>Members</th><th>Min Directors</th><th>Key Rules &amp; Features</th></tr></thead>
           <tbody>
-            <tr><td><strong>1. Micro Company</strong></td><td>Not more than <strong>₹1 crore</strong></td><td>Does not exceed <strong>₹5 crore</strong></td><td>Classified under MSME Act for government benefits.</td></tr>
-            <tr><td><strong>2. Small Company</strong></td><td>Does not exceed <strong>₹10 crore</strong></td><td>Does not exceed <strong>₹50 crore</strong> (MSME)</td><td>Under Companies Act: paid-up share capital below <strong>₹4 crore</strong> and annual turnover below <strong>₹40 crore</strong>. Receives several statutory benefits.</td></tr>
-            <tr><td><strong>3. Medium Company</strong></td><td>Does not exceed <strong>₹50 crore</strong></td><td>Does not exceed <strong>₹250 crore</strong></td><td>Classified under MSME Act.</td></tr>
+            <tr>
+              <td><strong>1. One Person Company (OPC)</strong></td>
+              <td><strong>1</strong> member</td>
+              <td><strong>1</strong></td>
+              <td>Private co. with 1 member; limited liability (unlike sole proprietorship); no min paid-up capital. Only Indian citizen resident (stayed <strong>≥ 120 days</strong> in India in preceding FY) can incorporate/be nominee. <strong>No minor</strong> allowed; cannot convert to Sec 8. Must print <strong>"(OPC)" / "(One Person Company)"</strong> below name.</td>
+            </tr>
+            <tr>
+              <td><strong>2. Private Limited — s.2(68)</strong></td>
+              <td><strong>2 – 200</strong> (excl. employees &amp; ex-employees)</td>
+              <td><strong>2</strong></td>
+              <td>Cannot invite public to subscribe to shares/debentures; shares <strong>not freely transferable</strong>; ends with <strong>"Private Limited"</strong>. Owned by founders, management &amp; private investors.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Public Limited — s.2(71)</strong></td>
+              <td><strong>7 – No limit</strong></td>
+              <td><strong>3</strong></td>
+              <td>Shares freely transferable; subsidiary of public co. deemed public; suffix <strong>"Limited"</strong>. Owned by public (IPO) + insiders. Conversion to Private needs <strong>Special Resolution (75% majority)</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>4. Section 8 Company</strong></td>
+              <td>Charitable</td>
+              <td>As applicable</td>
+              <td>Promotes commerce, art, science, sports, education, research, social welfare, religion, charity, environment. Profits applied back to objects; <strong>no dividends</strong>. Central Govt can revoke licence on non-compliance.</td>
+            </tr>
           </tbody>
         </table>
       </div>
 
-      <h3>C. Types of Company Based on Liability</h3>
-      <ol>
-        <li><strong>Company Limited by Shares — Section 2(22):</strong> Liability of members is limited by its MOA to the amount of <strong>unpaid shares</strong> (if any) held by them. A shareholder can only be called upon to pay the amount due on their shareholding; separate personal property cannot be touched. Ownership of assets remains with the company — a shareholder is a co-owner of the company, not of its assets.</li>
-        <li><strong>Company Limited by Guarantee — Section 2(21):</strong> Member's liability is limited to the <strong>agreed sum guaranteed</strong> in the memorandum to contribute towards the company's assets. Members are required to contribute this agreed amount <strong>only in the case of winding up</strong>. <em>Examples: Clubs, trade associations, and societies.</em></li>
-        <li><strong>Unlimited Company — Section 2(92):</strong> No limit on the liability of its members. Liability ceases only when the person ceases to be a member. Each member's liability extends to the company's debts and liabilities, though they can claim contributions from other members. If it has a share capital, the AOA must state the share capital and each share amount. Creditors may initiate winding-up proceedings and the official liquidator can call upon members to contribute.</li>
-      </ol>
+      <h3>B. By Size (MSME &amp; Companies Act)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Category</th><th>Plant &amp; Machinery Investment</th><th>Annual Turnover</th><th>Companies Act Note</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Micro Company</strong></td><td>≤ ₹1 crore</td><td>≤ ₹5 crore</td><td>MSME Act classification.</td></tr>
+            <tr><td><strong>Small Company</strong></td><td>≤ ₹10 crore (MSME)</td><td>≤ ₹50 crore (MSME)</td><td>Under Companies Act: paid-up capital <strong>&lt; ₹4 crore</strong> &amp; turnover <strong>&lt; ₹40 crore</strong>.</td></tr>
+            <tr><td><strong>Medium Company</strong></td><td>≤ ₹50 crore</td><td>≤ ₹250 crore</td><td>MSME Act classification.</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-      <h3>D. Types of Company Based on Control</h3>
-      <ul>
-        <li><strong>1. Holding Company:</strong> A parent company holding sufficient voting shares in another company so that it can control the policies and affairs of its subsidiary and oversee management decisions (through ownership or management). <em>Example: Alphabet Inc. is the holding company of Google.</em></li>
-        <li><strong>2. Subsidiary Company — Section 2(87):</strong> A company where the Holding company controls and manages the composition of the Board of Directors (right to appoint or remove the majority of board members) OR exercises control over <strong>more than half of the subsidiary's voting power</strong>.</li>
-      </ul>
-
-      <h3>E. Types of Company Based on Listing</h3>
-      <ul>
-        <li><strong>1. Listed Company — Section 2(52):</strong> A company that has any of its securities listed on any recognised stock exchange within India or outside India (excluding prescribed classes of securities as notified in consultation with SEBI). Shares are freely traded and strictly regulated by <strong>SEBI</strong>. Can issue a prospectus, list via <strong>IPO (Initial Public Offer)</strong>, or raise further funds via <strong>FPO (Further Public Offer)</strong>. <strong>Only public companies can be listed.</strong> <em>Examples: TATA Technologies, Adani Ports, Titan, MRF.</em></li>
-        <li><strong>2. Unlisted Company:</strong> Not listed on any recognised stock exchange in India or abroad; securities are not freely traded and are illiquid. Cannot raise funds from the general public — must obtain funds from friends, family, relatives, financial institutions, or private placement. To convert into a listed public company, it must issue a prospectus. Both public and private companies can be unlisted.</li>
-      </ul>
+      <h3>C. By Liability · D. By Control · E. By Listing</h3>
+      <div class="card-grid">
+        <div class="mini-card">
+          <h4>C. Based on Liability</h4>
+          <ul>
+            <li><strong>Limited by Shares — s.2(22):</strong> Liability limited to unpaid amount on shares; personal property safe.</li>
+            <li><strong>Limited by Guarantee — s.2(21):</strong> Liability limited to guaranteed sum in MOA, payable <strong>only on winding up</strong> (e.g., clubs, trade associations, societies).</li>
+            <li><strong>Unlimited Company — s.2(92):</strong> No limit on liability; ceases only when membership ceases.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h4>D. Control &amp; E. Listing</h4>
+          <ul>
+            <li><strong>Holding vs. Subsidiary — s.2(87):</strong> Holding co. controls Subsidiary's Board composition or <strong>&gt; 50% voting power</strong> (e.g., Alphabet Inc. &amp; Google).</li>
+            <li><strong>Listed — s.2(52):</strong> Securities listed on recognised stock exchange; regulated by <strong>SEBI</strong>; <strong>only public companies</strong> can list via IPO/FPO (e.g., TATA Tech, Adani Ports, Titan, MRF).</li>
+            <li><strong>Unlisted:</strong> Not listed; illiquid shares; raises funds via friends, family, FIs, or private placement.</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <!-- SECTION 04 -->
+    <!-- 04 -->
     <section class="section" id="s04">
       <div class="section-header"><span class="sec-num">04</span><h2>Multi-National Companies (MNCs) &amp; Government Companies</h2></div>
 
       <h3>Multi-National Companies (MNCs)</h3>
-      <p>A Multi-National Company (MNC) is a huge industrial organisation which:</p>
-      <ol type="i">
-        <li>Operates in <strong>more than one country</strong>;</li>
-        <li>Carries out production, marketing, and research activities on an <strong>international scale</strong> in those countries; and</li>
-        <li>Seeks to <strong>maximise profits world over</strong>.</li>
-      </ol>
-      <p>Either a domestic company or a foreign company can be an MNC. <strong>Examples:</strong> Microsoft Corporation, Nokia Corporation, Nestle, Coca-Cola, International Business Machines (IBM), PepsiCo, Sony Corporation.</p>
-
-      <h4>Types of MNCs</h4>
-      <ol type="a">
-        <li><strong>Decentralised MNC:</strong> Maintains a prominent presence in its home country.</li>
-        <li><strong>Centralized Global Corporation:</strong> Has a chief administrative/management head office which outsources production to developing economies in order to lower costs.</li>
-        <li><strong>International Company:</strong> Builds on the research and development of its parent company to increase the success rate in its endeavours.</li>
-        <li><strong>Transnational Enterprises:</strong> Do business in several countries without one single location as a corporate home.</li>
-      </ol>
+      <ul>
+        <li><strong>3 Criteria:</strong> (i) Operates in more than one country; (ii) Conducts production, marketing &amp; R&amp;D internationally; (iii) Seeks to maximise profits worldwide. Can be domestic or foreign. <em>Examples: Microsoft, Nokia, Nestle, Coca-Cola, IBM, PepsiCo, Sony.</em></li>
+        <li><strong>4 Types:</strong>
+          <ol type="a">
+            <li><strong>Decentralised MNC:</strong> Prominent presence in home country.</li>
+            <li><strong>Centralized Global Corporation:</strong> Head office outsources production to developing economies to cut costs.</li>
+            <li><strong>International Company:</strong> Builds on parent company's R&amp;D.</li>
+            <li><strong>Transnational Enterprises:</strong> Operates in several countries with no single corporate home.</li>
+          </ol>
+        </li>
+      </ul>
 
       <h3>Government Companies</h3>
       <div class="callout">
-        <div class="callout-title">Statutory Definition</div>
-        <strong>"Government company"</strong> means any company in which <strong>not less than 51%</strong> of the paid-up share capital is held by the Central Government, or by any State Government(s), or partly by the Central Government and partly by one or more State Governments, and includes a company which is a <strong>subsidiary company of such a Government company</strong>.<br />
-        <em>Explanation:</em> "Paid-up share capital" is construed as <strong>"total voting power"</strong> where shares with differential voting rights have been issued.
+        <div class="callout-title">Definition</div>
+        Company in which <strong>≥ 51% of paid-up share capital</strong> (or total voting power if differential voting rights exist) is held by Central Govt, State Govt(s), or partly both — <strong>includes its subsidiary</strong>.
       </div>
-
       <div class="card-grid">
         <div class="mini-card">
-          <h4>Purpose</h4>
+          <h4>Purpose &amp; 6 Features</h4>
           <ul>
-            <li>To achieve more significant equity within the distribution of the wealth of the country's citizens.</li>
-            <li>To build encouragement in the nation's growth.</li>
+            <li><strong>Purpose:</strong> Equitable wealth distribution &amp; national growth.</li>
+            <li>Distinct legal body; formed under 1956/2013 Act.</li>
+            <li>Managed under Companies Act; workforce under MOA/AOA.</li>
+            <li>Govt + private/stock exchange funding; audited by <strong>C&amp;AG</strong>.</li>
           </ul>
         </div>
         <div class="mini-card">
-          <h4>Features of a Government Company</h4>
+          <h4>5 Roles &amp; Importance</h4>
           <ul>
-            <li>It is a <strong>distinct legal body</strong>.</li>
-            <li>Formed in compliance with the Companies Acts 1956 and 2013.</li>
-            <li>Provisions of the Companies Act control and restrict management.</li>
-            <li>MOA and AOA control the appointment of the workforce.</li>
-            <li>Supported by government shareholdings as well as private stock holdings; can also raise funds on the stock exchange.</li>
-            <li>Evaluated by a Central Government-nominated authority — largely the <strong>Comptroller and Auditor General of India (C&amp;AG)</strong>.</li>
+            <li><strong>Scale Economies:</strong> Capital-heavy sectors (power, oil &amp; gas).</li>
+            <li><strong>Regional Equilibrium:</strong> Develops backward/underserved areas.</li>
+            <li><strong>Infrastructure:</strong> Steel, iron, heavy machinery, petroleum.</li>
+            <li><strong>Monopoly Control:</strong> Checks private-sector monopolies.</li>
+            <li><strong>Import Substitution:</strong> Produces machinery locally (e.g., <strong>MMTC</strong>).</li>
           </ul>
         </div>
       </div>
-
-      <h4>Role and Importance of Government / Public Sector Companies</h4>
-      <ul>
-        <li><strong>Scale Economies:</strong> Sectors needing massive capital where private companies usually do not enter (e.g., power generation plants, oil and gas, petroleum) are handled by public sector companies.</li>
-        <li><strong>Regional Equilibrium:</strong> To ensure balanced national growth, public sector organisations take the lead in developing economically backward/underserved regions.</li>
-        <li><strong>Infrastructure Development:</strong> At independence, major industries were few with limited efficiency; public sector companies built construction, iron &amp; steel, petroleum &amp; gas refining/marketing, and heavy machinery.</li>
-        <li><strong>Monopoly and Restrictive Trade Practices Control:</strong> Public sector companies check private-sector monopolies and adhere to Monopolistic and Restrictive Trade Practices guidelines.</li>
-        <li><strong>Substitution of Imports:</strong> Public enterprises fabricate and produce machinery and equipment previously imported. Organisations like <em>Metals and Minerals Trading Corporation of India (MMTC)</em> played a pivotal role in broadening Indian export and trade markets.</li>
-      </ul>
     </section>
 
-    <!-- SECTION 05 -->
+    <!-- 05 -->
     <section class="section" id="s05">
       <div class="section-header"><span class="sec-num">05</span><h2>Formation of a Company (4 Stages)</h2></div>
-
-      <p>Establishing a company in India requires registering the <strong>MOA</strong> and <strong>AOA</strong> with the State Registrar of Companies (ROC) where the primary office is situated. Under <strong>Section 3</strong> of the Companies Act, 2013:</p>
-      <ul>
-        <li><strong>7 or more people</strong> can form a Public company.</li>
-        <li><strong>2 or more people</strong> can form a Private company.</li>
-        <li><strong>1 person</strong> can form a One-Person Company (OPC).</li>
-      </ul>
-      <p>Those who take the steps and associated risks from the origination of the business idea until the firm is legally ready to commence business are called <strong>promoters</strong>.</p>
-
+      <p><strong>Section 3 Minimums:</strong> <strong>7+</strong> (Public) · <strong>2+</strong> (Private) · <strong>1</strong> (OPC). Register MOA &amp; AOA with State ROC.</p>
       <div class="step-flow">
         <span class="step-pill">1. Promotion</span>
         <span class="step-pill">2. Incorporation</span>
-        <span class="step-pill">3. Subscription of Capital (Public Co.)</span>
-        <span class="step-pill">4. Commencement of Business (Public Co.)</span>
+        <span class="step-pill">3. Capital Subscription (Public)</span>
+        <span class="step-pill">4. Commencement (Public)</span>
       </div>
-      <p><em>Note:</em> All 4 stages apply to a <strong>Public Ltd. Company</strong>. For a <strong>Private Ltd. Company</strong>, only the first two stages apply — it can start business immediately after obtaining the Certificate of Incorporation since it is prohibited from raising funds from the public.</p>
+      <p><em>Private companies need only Stages 1 &amp; 2 — they can start immediately after Incorporation.</em></p>
 
-      <h3>Stage 1: Promotion of a Company</h3>
-      <p>Promotion involves conceiving a business opportunity, analysing its prospects, and bringing together men, materials, machinery, managerial abilities, and financial resources to set the organization going.</p>
-
-      <h4>A. Functions of a Promoter</h4>
-      <ol>
-        <li><strong>Identification of Business Opportunity</strong></li>
-        <li><strong>Feasibility Studies:</strong> (a) Technical Feasibility, (b) Financial Feasibility, (c) Economic Feasibility</li>
-        <li><strong>Name Approval</strong></li>
-        <li><strong>Fixing up Signatories to the Memorandum of Association</strong></li>
-        <li><strong>Appointment of Professionals</strong> (mercantile bankers, auditors, etc.)</li>
-        <li><strong>Preparation of Necessary Documents</strong></li>
-      </ol>
-
-      <h4>B. Documents Required to be Submitted</h4>
-      <ol>
-        <li><strong>Memorandum of Association (MOA):</strong> Defines the company's objectives; no company can legally undertake activities outside its MOA. Contains 6 clauses: <em>Name Clause, Registered Office Clause, Objects Clause, Liability Clause, Capital Clause, Association Clause</em>.</li>
-        <li><strong>Articles of Association (AOA):</strong> Contains rules for internal management. A Public Ltd. Co. may adopt <strong>Table A</strong> (model set of articles in the Act) instead of preparing separate AOA.</li>
-        <li><strong>Consent of Proposed Directors:</strong> Written consent of each proposed director agreeing to act and undertaking to buy and pay for qualification shares.</li>
-        <li><strong>Agreement:</strong> Any agreement the company proposes to enter with any individual (e.g., Managing Director, Manager).</li>
-        <li><strong>Statutory Declaration:</strong> Declaration that all legal requirements regarding registration have been complied with, submitted to the Registrar.</li>
-        <li><strong>Payment of Fees:</strong> Necessary registration fees must be paid along with the documents.</li>
-      </ol>
-
-      <div class="callout callout-mem">
-        <div class="callout-title">C. Legal Position of a Promoter</div>
-        Promoters are <strong>neither agents nor trustees</strong> of the company because the company is yet to be incorporated. Therefore, they are <strong>personally liable</strong> for all contracts entered into by them for the company before its incorporation, unless the same is ratified by the company later on.
-      </div>
-
-      <h3>Stage 2: Incorporation of a Company</h3>
-      <p>Promoters file an application for incorporation with the Registrar of Companies (ROC) of the state where the registered office will be established, accompanied by <strong>8 documents</strong>:</p>
-      <ol>
-        <li>Memorandum of Association duly stamped, signed, and witnessed.</li>
-        <li>Articles of Association duly stamped, signed, and witnessed.</li>
-        <li>Written Consent of the Proposed Directors.</li>
-        <li>Agreement, if any, with the proposed Managing Director, Manager, etc.</li>
-        <li>A copy of the Registrar's Letter approving the Name of the Company.</li>
-        <li>A Statutory Declaration affirming all legal requirements of registration have been complied with.</li>
-        <li>Notice of the exact Address of the Registered Office.</li>
-        <li>Documentary evidence of Payment of Fees.</li>
-      </ol>
-      <p><strong>Effect of Certificate of Incorporation:</strong> A company is legally born on the date printed on the Certificate of Incorporation. It becomes a legal entity with perpetual succession, entitled to enter into valid contracts. A <strong>private company can immediately commence business</strong> on this date; a public company must complete two more stages.</p>
-
-      <h3>Stage 3: Subscription of the Capital (Public Company)</h3>
-      <p>A Public Company raises funds from the public via shares and debentures by issuing a prospectus:</p>
-      <ol>
-        <li><strong>SEBI Approval:</strong> Must follow SEBI guidelines for disclosure of adequate information and investor protection.</li>
-        <li><strong>Filing of Prospectus:</strong> A document (notice, circular, advertisement, etc.) inviting public offers for subscription; must be filed with the ROC.</li>
-        <li><strong>Appointment of Bankers, Brokers, and Underwriters.</strong></li>
-        <li><strong>Minimum Subscription:</strong> If applications received are for less than <strong>90% of the issue size</strong>, allotment cannot be made.</li>
-        <li><strong>Application to Stock Exchange:</strong> Application to at least one stock exchange for permission to deal in its shares or debentures.</li>
-        <li><strong>Allotment of Shares.</strong></li>
-      </ol>
-
-      <h3>Stage 4: Commencement of Business</h3>
-      <p>Once minimum subscription is raised, a public company applies to the ROC for a Certificate of Commencement of Business with <strong>4 declarations</strong>:</p>
-      <ol>
-        <li>A declaration that shares payable in cash have been subscribed for and allotted.</li>
-        <li>A declaration that every director has paid in cash the application and allotment money on their shares.</li>
-        <li>A declaration that no money is payable or liable to become payable to the applicants.</li>
-        <li>A statutory declaration that the above requirements have been complied with.</li>
-      </ol>
-    </section>
-
-    <!-- SECTION 06 -->
-    <section class="section" id="s06">
-      <div class="section-header"><span class="sec-num">06</span><h2>Mode of Registration / Incorporation (8-Step Procedure)</h2></div>
-
-      <div class="step-flow">
-        <span class="step-pill">I. Type Selection</span>
-        <span class="step-pill">II. DIN &amp; DSC</span>
-        <span class="step-pill">III. Name Reservation</span>
-        <span class="step-pill">IV. Draft MOA &amp; AOA</span>
-        <span class="step-pill">V. File INC.2 / INC.7</span>
-        <span class="step-pill">VI. Certificate INC.11 &amp; CIN</span>
-        <span class="step-pill">VII. Effect (Sec 9)</span>
-        <span class="step-pill">VIII. Commencement</span>
-      </div>
-
-      <ol type="I">
-        <li><strong>Selection of the Type of Company:</strong> Promoters select the form — One Person Company, Private Company, Public Company, Non-Profit (Section 8) Company, etc.</li>
-        <li><strong>Preliminary Requirements:</strong> All proposed directors must have a <strong>Director's Identification Number (DIN)</strong>, and at least one director must have a <strong>Digital Signature Certificate (DSC)</strong> to digitally sign incorporation documents.</li>
-        <li><strong>Reservation of Name:</strong> Any promoter applies to the Registrar of Companies (ROC) for reservation of the company name.</li>
-        <li><strong>Preparation of MOA and AOA:</strong> Drafted after name reservation in the respective forms specified in <strong>Schedule I</strong>. The main objects must match the objects shown in <strong>e-Form INC.1</strong>. Must be drafted carefully with expert advice, with a broad ancillary clause.</li>
-        <li><strong>Filing of Documents with the ROC:</strong> Application filed with the jurisdictional ROC in <strong>Form No. INC.2</strong> (for OPC) or <strong>Form No. INC.7</strong> (other than OPC), with fees under the <em>Companies (Registration Offices and Fees) Rules, 2014</em>, within <strong>20 days</strong> from the date of intimation of name reservation, along with:
-          <ul>
-            <li><strong>(a)</strong> Signed MOA and AOA by all subscribers as per the Companies (Incorporation) Rules, 2014.</li>
-            <li><strong>(b)</strong> Declaration in <strong>Form INC.8</strong> by an advocate, CA, cost accountant, or CS in practice engaged in formation, and by a person named in the articles as director, manager, or secretary, confirming compliance with all registration requirements.</li>
-            <li><strong>(c)</strong> Declaration in <strong>Form INC.9</strong> by each subscriber to the memorandum and all first directors named in the articles stating they have not been convicted of any offence in connection with promotion/formation/management, nor found guilty of fraud/misfeasance/breach of duty during the preceding <strong>5 years</strong>, and that all filed documents are true, correct, and complete.</li>
-            <li><strong>(d)</strong> Address for correspondence until the registered office is established.</li>
-            <li><strong>(e)</strong> Prescribed particulars of every subscriber to the memorandum with proof of identity.</li>
-            <li><strong>(f)</strong> Particulars of the interests of persons mentioned in the articles as first directors in other firms.</li>
-            <li><strong>(g)</strong> Verification of the location of the registered office.</li>
-          </ul>
-        </li>
-        <li><strong>Certificate of Incorporation &amp; CIN:</strong> If satisfied, the ROC issues the Certificate of Incorporation in <strong>Form No. INC.11</strong>, normally within <strong>7 days</strong> of receipt of documents, signed and dated under his hand, allotting a Corporate Identity Number (CIN). <em>The date of registration is the date mentioned in the certificate, not the date of the Registrar's signature.</em></li>
-        <li><strong>Effect of Registration — Section 9:</strong> From the date of incorporation, subscribers become members; the company becomes a body corporate with a name, capable of exercising all functions of an incorporated company, with perpetual succession and power to acquire, hold, and dispose of property, contract, sue, and be sued in its name.</li>
-        <li><strong>Commencement of Business:</strong> A company (both public and private) having a share capital shall not commence any business or exercise borrowing powers unless two documents are filed with the ROC:
-          <ul>
-            <li><strong>(i)</strong> A declaration by a director that every subscriber has paid the value of shares taken (minimum <strong>₹5 lakh</strong> for a public company and minimum <strong>₹1 lakh</strong> for a private company); and</li>
-            <li><strong>(ii)</strong> Verification of its registered office.</li>
-          </ul>
-          <p><em>Strike-off risk:</em> If no declaration is filed within <strong>180 days</strong> of incorporation and the ROC has reasonable cause to believe the company is not carrying on business, the ROC may remove its name from the register of companies.</p>
-        </li>
-      </ol>
-    </section>
-
-    <!-- SECTION 07 -->
-    <section class="section" id="s07">
-      <div class="section-header"><span class="sec-num">07</span><h2>Memorandum of Association (MOA) — Section 2(56) &amp; Section 4</h2></div>
-
-      <p>The Memorandum of Association is the fundamental condition upon which alone a company is allowed to incorporate. Under <strong>Section 2(56)</strong>, <em>"memorandum" means memorandum of association of a company as originally framed or as altered from time to time in pursuance of any previous companies law or of this Act.</em></p>
-      <p>It contains the fundamental provisions of the company's constitution, defines and confines the powers of the company, shows the objects of formation, and determines the utmost possible scope of its operations beyond which its action cannot go.</p>
-
-      <h3>Formalities &amp; Execution Rules</h3>
-      <ul>
-        <li>Must be <strong>printed</strong>, divided into paragraphs, <strong>numbered consecutively</strong>, and signed by at least <strong>7 persons</strong> (public), <strong>2</strong> (private), or <strong>1</strong> (OPC) in the presence of at least <strong>1 witness</strong> who attests the signatures.</li>
-        <li>Particulars of signatories and witness (address, description, occupation, etc.) must be entered.</li>
-        <li>A company (being a legal person) can subscribe through its agent, but a <strong>minor cannot be a signatory</strong> as they are not competent to contract (a guardian subscribing on a minor's behalf is deemed to have subscribed in their personal capacity).</li>
-        <li>The MOA <strong>cannot contain anything contrary to the Companies Act</strong> — any such clause is devoid of legal effect. All other company documents must comply with the MOA.</li>
-      </ul>
-
-      <div class="callout">
-        <div class="callout-title">Two-Fold Purpose of the Memorandum</div>
-        <ol>
-          <li><strong>For Prospective Shareholders:</strong> They know the field or purpose for which their savings will be used and the risk they are taking.</li>
-          <li><strong>For Outsiders / Creditors:</strong> They know without reasonable doubt whether the contractual relation they contemplate entering with the company falls within its corporate objects.</li>
-        </ol>
-      </div>
-
-      <h3>Contents of Memorandum — Section 4 (6 Mandatory Clauses)</h3>
-      <ol>
-        <li><strong>Name Clause</strong></li>
-        <li><strong>Registered Office Clause</strong></li>
-        <li><strong>Object Clause</strong></li>
-        <li><strong>Liability Clause</strong></li>
-        <li><strong>Capital Clause</strong></li>
-        <li><strong>Nominee Clause</strong> (for OPC)</li>
-      </ol>
-
-      <h3>Format of MOA — Section 4(6) (Schedule I, Tables A to E)</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Table</th><th>Type of Company</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Table A</strong></td><td>Company limited by shares (company with a share capital).</td></tr>
-            <tr><td><strong>Table B</strong></td><td>Company limited by guarantee, not having a share capital.</td></tr>
-            <tr><td><strong>Table C</strong></td><td>Company limited by guarantee, having a share capital.</td></tr>
-            <tr><td><strong>Table D</strong></td><td>Unlimited company, not having a share capital.</td></tr>
-            <tr><td><strong>Table E</strong></td><td>Unlimited company, having a share capital.</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>Alteration of Memorandum of Association</h3>
-      <p><strong>Triggers requiring alteration:</strong> (1) Change in company name, (2) Change in location of registered office, (3) Change in company objectives, (4) Change in liability of company members, (5) Change in maximum limit or division of authorized capital.</p>
-      <h4>4-Step Process of Altering the MOA</h4>
-      <ol>
-        <li><strong>Hold a Board Meeting:</strong> Approve the proposed alterations to the MOA.</li>
-        <li><strong>Hold a General Meeting:</strong> Conduct a general meeting by giving <strong>21-day notice</strong> to members with the agenda to obtain shareholder approval.</li>
-        <li><strong>Filing of Special Resolution:</strong> File all details of the special resolution altering the MOA with the ROC within <strong>30 days</strong> of passing.</li>
-        <li><strong>Approval of ROC:</strong> The ROC examines the special resolution and approves the alteration, after which the MOA is considered altered.</li>
-      </ol>
-    </section>
-
-    <!-- SECTION 08 -->
-    <section class="section" id="s08">
-      <div class="section-header"><span class="sec-num">08</span><h2>Articles of Association (AOA) — Section 2(5) &amp; Section 5</h2></div>
-
-      <p>Under <strong>Section 2(5)</strong>, <em>"Articles" means the articles of association of a company as originally framed or as altered or applied in pursuance of any previous company law or of this Act.</em></p>
-      <p>The AOA states the rules and regulations of a company's <strong>internal affairs and dealings with its management</strong>. It acts like a <strong>user manual</strong> for the organisation, containing its purpose, strategies, legal name, address, financial provisions, shareholders' meeting rules, and equity capital, connecting members with the company.</p>
-
-      <h3>6 Objectives of the Articles of Association</h3>
-      <ol>
-        <li><strong>Governing Document:</strong> Establishes the framework of rules and regulations for internal management, operations, and rights/responsibilities of directors, shareholders, and officers.</li>
-        <li><strong>Legal Requirement:</strong> Mandatory for every company to possess an AOA and file it with the ROC during incorporation.</li>
-        <li><strong>Clarity:</strong> Clarifies established procedures, rules, and regulations for stakeholders when dealing with the company.</li>
-        <li><strong>Protection:</strong> Safeguards shareholders' interests by explaining their rights and providing dispute/conflict resolution procedures.</li>
-        <li><strong>Flexibility:</strong> Can be amended from time to time to accommodate changing circumstances, subject to the Companies Act, 2013.</li>
-        <li><strong>Additional Matters:</strong> Covers other matters considered necessary for general administration and governance.</li>
-      </ol>
-
-      <h3>Contents of the Articles of Association — Section 5(2)</h3>
-      <p>Being the legally binding rulebook of the company, the AOA covers:</p>
       <div class="card-grid">
         <div class="mini-card">
+          <h4>Stage 1: Promotion</h4>
           <ul>
-            <li>Extent to which <strong>Table A</strong> is applicable</li>
-            <li>Decisions which can be taken by the management</li>
-            <li>Adoption of preliminary contracts and related clauses</li>
-            <li>Different classes of shareholders</li>
-            <li>Rights and duties of shareholders as per their classes</li>
-            <li>Appointment of Directors</li>
-            <li>Rights and powers of Directors</li>
-            <li>Borrowing powers of Directors</li>
-            <li>Procedure of issuing share certificates and share warrants</li>
-            <li>Voting of the Directors and Chairman</li>
-            <li>Dividend policy of the company</li>
-            <li>Process of creation of reserves</li>
+            <li><strong>6 Promoter Functions:</strong> (1) Identify opportunity, (2) Feasibility studies (Technical, Financial, Economic), (3) Name approval, (4) Fix MOA signatories, (5) Appoint professionals, (6) Prepare documents.</li>
+            <li><strong>6 Documents:</strong> MOA (6 clauses), AOA (or Table A), Written consent of directors + qualification shares, Agreements (MD/Manager), Statutory declaration, Fees.</li>
+            <li><strong>Legal Position:</strong> Promoters are <strong>neither agents nor trustees</strong>; personally liable for pre-incorporation contracts unless ratified.</li>
           </ul>
         </div>
         <div class="mini-card">
+          <h4>Stage 2: Incorporation</h4>
           <ul>
-            <li>Confidentiality of trade secrets and trade know-how</li>
-            <li>Penalty for unauthorized disclosure of trade secrets/know-how</li>
-            <li>Valuations of intellectual property of the company</li>
-            <li>Process of alteration of share capital</li>
-            <li>Issue and transfer of shares</li>
-            <li>Transmission clause</li>
-            <li>Surrender and forfeiture of shares</li>
-            <li>Procedure for special resolutions and board meetings</li>
-            <li>Arbitration clause in case of disputes</li>
-            <li>Entrenchment clause</li>
-            <li>Audit and accounts of a company</li>
-            <li>Clause of the common seal of the company</li>
-            <li>Winding-up procedure of a company</li>
+            <li><strong>8 Documents to ROC:</strong> Stamped/signed MOA, Stamped/signed AOA, Directors' consent, MD/Manager agreement, ROC name approval letter, Statutory declaration, Exact registered office address, Fee receipt.</li>
+            <li><strong>Effect:</strong> Company is legally born on date on Certificate of Incorporation with perpetual succession; Private Co. starts immediately.</li>
           </ul>
         </div>
+        <div class="mini-card">
+          <h4>Stage 3: Capital Subscription (Public)</h4>
+          <ol>
+            <li>SEBI approval &amp; disclosures</li>
+            <li>File Prospectus with ROC</li>
+            <li>Appoint bankers, brokers, underwriters</li>
+            <li><strong>Minimum subscription: 90%</strong> of issue size</li>
+            <li>Apply to ≥ 1 stock exchange</li>
+            <li>Allotment of shares</li>
+          </ol>
+        </div>
+        <div class="mini-card">
+          <h4>Stage 4: Commencement of Business</h4>
+          <p>4 declarations required for Certificate of Commencement:</p>
+          <ol>
+            <li>Cash shares subscribed &amp; allotted</li>
+            <li>Every director paid cash for application/allotment</li>
+            <li>No money payable/liable to applicants</li>
+            <li>Statutory declaration of compliance</li>
+          </ol>
+        </div>
       </div>
+    </section>
 
-      <h3>Forms of Articles of Association (Schedule I, Tables F to J)</h3>
+    <!-- 06 -->
+    <section class="section" id="s06">
+      <div class="section-header"><span class="sec-num">06</span><h2>Mode of Registration / Incorporation (8 Steps)</h2></div>
+      <ol type="I">
+        <li><strong>Select Company Type:</strong> OPC, Private, Public, Section 8, etc.</li>
+        <li><strong>Preliminary Requirements:</strong> All directors must have <strong>DIN</strong>; ≥ 1 director must have <strong>DSC</strong>.</li>
+        <li><strong>Reservation of Name:</strong> Apply to ROC.</li>
+        <li><strong>Prepare MOA &amp; AOA:</strong> Per Schedule I; main objects must match <strong>e-Form INC.1</strong>.</li>
+        <li><strong>File with ROC (within 20 days of name reservation):</strong> Use <strong>Form INC.2</strong> (OPC) or <strong>Form INC.7</strong> (others) + fees + (a) signed MOA/AOA, (b) <strong>Form INC.8</strong> (declaration by Advocate/CA/CMA/CS + Director/Manager/Secretary), (c) <strong>Form INC.9</strong> (subscribers &amp; first directors clean-record declaration for past 5 yrs), (d) correspondence address, (e) subscriber particulars &amp; ID proof, (f) first directors' interests, (g) registered office verification.</li>
+        <li><strong>Certificate of Incorporation &amp; CIN:</strong> Issued in <strong>Form INC.11</strong> normally within <strong>7 days</strong>. Registration date = date on certificate.</li>
+        <li><strong>Effect of Registration — s.9:</strong> Subscribers become members; body corporate with perpetual succession, property, contract, sue/be sued powers.</li>
+        <li><strong>Commencement of Business:</strong> File director declaration that subscribers paid share value (min <strong>₹5 lakh</strong> Public / <strong>₹1 lakh</strong> Private) + registered office verification. <strong>180-day limit</strong> — else ROC may strike off name.</li>
+      </ol>
+    </section>
+
+    <!-- 07 -->
+    <section class="section" id="s07">
+      <div class="section-header"><span class="sec-num">07</span><h2>Memorandum of Association (MOA) — s.2(56) &amp; s.4</h2></div>
+      <ul>
+        <li><strong>Definition — s.2(56):</strong> Fundamental constitution defining &amp; confining the company's powers and utmost scope of operations.</li>
+        <li><strong>Two-fold Purpose:</strong> (1) <em>Shareholders</em> know where savings are used &amp; risk; (2) <em>Outsiders/Creditors</em> know if contract is within corporate objects.</li>
+        <li><strong>Execution:</strong> Printed, numbered paragraphs, signed by <strong>7 / 2 / 1</strong> persons before ≥ 1 witness. A company can subscribe via agent; a <strong>minor cannot</strong> (guardian personally liable). Cannot contradict the Act.</li>
+        <li><strong>6 Mandatory Clauses (s.4):</strong> (1) Name Clause, (2) Registered Office Clause, (3) Object Clause, (4) Liability Clause, (5) Capital Clause, (6) Nominee Clause.</li>
+      </ul>
+      <div class="card-grid">
+        <div class="mini-card">
+          <h4>Schedule I Formats — s.4(6)</h4>
+          <ul>
+            <li><strong>Table A:</strong> Co. with share capital</li>
+            <li><strong>Table B:</strong> Guarantee co. without share capital</li>
+            <li><strong>Table C:</strong> Guarantee co. with share capital</li>
+            <li><strong>Table D:</strong> Unlimited co. without share capital</li>
+            <li><strong>Table E:</strong> Unlimited co. with share capital</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h4>Alteration Process (4 Steps)</h4>
+          <p><em>Triggers:</em> Name, regd office, objects, liability, or authorised capital.</p>
+          <ol>
+            <li>Board Meeting approval</li>
+            <li>General Meeting (<strong>21-day notice</strong>)</li>
+            <li>File Special Resolution with ROC within <strong>30 days</strong></li>
+            <li>ROC examines &amp; approves</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 -->
+    <section class="section" id="s08">
+      <div class="section-header"><span class="sec-num">08</span><h2>Articles of Association (AOA) — s.2(5) &amp; s.5</h2></div>
+      <ul>
+        <li><strong>Definition — s.2(5):</strong> Internal rulebook ("user manual") governing internal affairs, management, and relationship between company and members.</li>
+        <li><strong>6 Objectives:</strong> Governing Document · Legal Requirement (mandatory ROC filing) · Clarity for stakeholders · Protection of shareholder rights · Flexibility (amendable) · Additional administrative matters.</li>
+        <li><strong>Key Contents — s.5(2):</strong> Applicability of Table A, management decisions, preliminary contracts, share classes &amp; rights, director appointment/powers/borrowing, share certificates/warrants, voting, dividend policy, reserves, trade secrets &amp; confidentiality penalty, IP valuation, share capital alteration, issue/transfer/transmission/forfeiture of shares, special resolutions &amp; board meetings, arbitration, entrenchment, audit &amp; accounts, common seal, winding-up.</li>
+        <li><strong>Schedule I Tables (F–J):</strong> <strong>F</strong> (Ltd by shares) · <strong>G</strong> (Guarantee + shares) · <strong>H</strong> (Guarantee, no shares) · <strong>I</strong> (Unlimited + shares) · <strong>J</strong> (Unlimited, no shares).</li>
+      </ul>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Table</th><th>Description of the Company</th></tr></thead>
+          <thead><tr><th>Basis</th><th>MOA</th><th>AOA</th></tr></thead>
           <tbody>
-            <tr><td><strong>Table F</strong></td><td>Articles of Association for a company limited by shares.</td></tr>
-            <tr><td><strong>Table G</strong></td><td>Articles of Association for a company limited by guarantee having a share capital.</td></tr>
-            <tr><td><strong>Table H</strong></td><td>Articles of Association for a company limited by guarantee not having a share capital.</td></tr>
-            <tr><td><strong>Table I</strong></td><td>Articles of Association for an unlimited company having a share capital.</td></tr>
-            <tr><td><strong>Table J</strong></td><td>Articles of Association for an unlimited company not having a share capital.</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>Key Differences: MOA vs. AOA</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Basis</th><th>Memorandum of Association (MOA)</th><th>Articles of Association (AOA)</th></tr></thead>
-          <tbody>
-            <tr><td><strong>1. Objectives</strong></td><td>Defines and delimits the objectives of the company.</td><td>Lays down rules and regulations for internal management and how objectives are to be achieved.</td></tr>
-            <tr><td><strong>2. Relationship</strong></td><td>Defines the relationship of the company with the <strong>outside world</strong>.</td><td>Defines the relationship between the <strong>company and its members</strong>.</td></tr>
-            <tr><td><strong>3. Alteration</strong></td><td>Can be altered only under certain circumstances as provided in the Act; in most cases requires permission of the Regional Director or Tribunal.</td><td>Can be altered simply by passing a <strong>special resolution</strong>.</td></tr>
-            <tr><td><strong>4. Ultra Vires</strong></td><td>Acts beyond the MOA are <em>ultra vires</em> and <strong>void</strong> — cannot be ratified even by unanimous consent of all shareholders.</td><td>Acts <em>ultra vires</em> the AOA (but within the MOA) can be <strong>ratified by a special resolution</strong> of the shareholders.</td></tr>
+            <tr><td><strong>Objectives</strong></td><td>Defines &amp; delimits company objectives.</td><td>Rules for internal management &amp; achieving objectives.</td></tr>
+            <tr><td><strong>Relationship</strong></td><td>Company ↔ <strong>Outside world</strong>.</td><td>Company ↔ <strong>Members</strong>.</td></tr>
+            <tr><td><strong>Alteration</strong></td><td>Strict; often needs Regional Director / Tribunal approval.</td><td>Simply by passing a <strong>Special Resolution</strong>.</td></tr>
+            <tr><td><strong>Ultra Vires</strong></td><td>Acts beyond MOA are <strong>void</strong> (cannot be ratified even unanimously).</td><td>Acts beyond AOA (within MOA) <strong>can be ratified</strong> by Special Resolution.</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- SECTION 09 -->
+    <!-- 09 -->
     <section class="section" id="s09">
       <div class="section-header"><span class="sec-num">09</span><h2>Company Management Structure</h2></div>
-
-      <div class="card-grid">
-        <div class="mini-card">
-          <h4>Role of Shareholders</h4>
-          <p>Shareholders hold shares entitling them to a share in profits and the right to be represented by directors at board meetings. Directors are the elected representatives of shareholders.</p>
-        </div>
-        <div class="mini-card">
-          <h4>Role of Directors</h4>
-          <p>Shareholders select a Board of Directors to represent the company's interests. Minimum directors required:</p>
-          <ul>
-            <li><strong>Limited (Public) Company:</strong> Minimum 3 directors</li>
-            <li><strong>Private Limited Company:</strong> Minimum 2 directors</li>
-            <li><strong>One Person Company (OPC):</strong> Minimum 1 director</li>
-          </ul>
-        </div>
-      </div>
-
-      <h3>Role of Officers (Appointed by Board of Directors)</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Officer Title</th><th>Role &amp; Key Responsibilities</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Chief Executive Officer (CEO)</strong></td><td>Highest-ranking person in a company, ultimately responsible for managerial decisions for day-to-day operations.</td></tr>
-            <tr><td><strong>Chief Operating Officer (COO)</strong></td><td>Senior executive overseeing ongoing business operations; reports to the CEO and is usually second-in-command.</td></tr>
-            <tr><td><strong>Chief Financial Officer (CFO)</strong></td><td>Responsible for financial affairs: planning, budgeting, bookkeeping, accounting, internal controls, and fund raising.</td></tr>
-            <tr><td><strong>Chief Technology Officer (CTO)</strong></td><td>Oversees technology development and maintenance, aligns tech decisions with company goals, manages tech assets, and creates tech policies.</td></tr>
-            <tr><td><strong>Chief Marketing Officer (CMO)</strong></td><td>Handles revenue growth, brand image, and marketing campaigns; integrates marketing strategies across sales, marketing, and development.</td></tr>
-            <tr><td><strong>Chief Legal Officer (CLO)</strong></td><td>Reduces legal risks by advising the company, employees, and stakeholders on major legal/regulatory issues and managing litigation risks.</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>Role of Managers</h3>
-      <p>Managers report to Officers or Presidents/VPs/Senior Managers and handle specific operational targets:</p>
       <ul>
-        <li><strong>Accounts Manager:</strong> Maintenance of books of the company.</li>
-        <li><strong>Recruitment Manager:</strong> Recruiting employees and setting up interviews.</li>
-        <li><strong>Technology Manager:</strong> Development of a product or service.</li>
-        <li><strong>Store Manager:</strong> Maintenance of stocks of the company.</li>
-        <li><strong>Regional Managers:</strong> In companies operating on a regional basis.</li>
-        <li><strong>Functional Managers:</strong> In companies divided by functions (HR, finance, sales, etc.).</li>
-        <li><strong>Departmental Managers:</strong> In companies divided into departments (retail, B2B, online, etc.).</li>
-        <li><strong>General Managers:</strong> Hired in an office or factory to whom functional managers report.</li>
+        <li><strong>Shareholders &amp; Directors:</strong> Shareholders elect Directors (min <strong>3</strong> Public, <strong>2</strong> Private, <strong>1</strong> OPC) to represent them.</li>
+        <li><strong>6 Key Officers (appointed by Board):</strong> <strong>CEO</strong> (top day-to-day decision-maker) · <strong>COO</strong> (operations, second-in-command) · <strong>CFO</strong> (finance, budgeting, controls) · <strong>CTO</strong> (tech development &amp; policy) · <strong>CMO</strong> (revenue, brand, marketing) · <strong>CLO</strong> (legal/regulatory risks &amp; litigation).</li>
+        <li><strong>8 Manager Types:</strong> Accounts, Recruitment, Technology, Store, Regional, Functional (HR/finance/sales), Departmental (retail/B2B/online), General Managers.</li>
       </ul>
     </section>
 
-    <!-- SECTION 10 -->
+    <!-- 10 -->
     <section class="section" id="s10">
       <div class="section-header"><span class="sec-num">10</span><h2>Company Meetings — Procedure &amp; Types</h2></div>
+      <p><strong>Meeting Procedure (6 Steps):</strong> (1) <strong>Notice</strong> (min <strong>21 days</strong> for general meetings; shorter AGM notice valid with all voting members' consent); (2) <strong>Quorum</strong> (min members; business without quorum is invalid); (3) <strong>Chairman</strong>; (4) <strong>Proxies</strong>; (5) <strong>Voting</strong> (show of hands → poll within <strong>48 hrs</strong>, 2 scrutineers); (6) <strong>Result (s.185)</strong> declared by Chairman.</p>
 
-      <p>A <strong>meeting</strong> is defined as <em>"a gathering, assembling or coming together of two or more persons for the objective of discussing lawful business."</em></p>
+      <div class="card-grid">
+        <div class="mini-card">
+          <h4>1. Board Meetings</h4>
+          <ul>
+            <li>At least <strong>once in 3 months</strong> &amp; <strong>4 per year</strong>.</li>
+            <li>Written notice by CE at least <strong>7 days prior</strong> (₹5,000 penalty on default; shorter notice needs written reasons).</li>
+            <li><strong>Quorum:</strong> <strong>1/3rd</strong> of total directors or <strong>min 3</strong>.</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h4>2. AGM &amp; Producer Co. Clauses</h4>
+          <ul>
+            <li>Mandatory yearly meeting (accounts, directors, dividend).</li>
+            <li><strong>Producer Co.:</strong> First AGM within <strong>90 days</strong>; max <strong>15-month</strong> gap (+3m ROC ext.); <strong>14 days</strong> notice; <strong>1/4th</strong> quorum; business hours, non-holiday; EGM on <strong>1/3rd</strong> requisition; file with ROC within <strong>60 days</strong>; notice attaches agenda, prev minutes, candidate list, audited accounts + 7-point Board report, auditor &amp; MOA/AOA resolutions.</li>
+          </ul>
+        </div>
+      </div>
 
-      <h3>Procedure / Process for a Valid Company Meeting (Sections 170–186 of 1956 Act Framework)</h3>
-      <ol>
-        <li><strong>Notice:</strong> Must be issued by the proper authority to all members entitled to attend and vote, specifying place, date, hour, and business to be transacted. General meetings require at least <strong>21 days' notice</strong> (shorter notice for an AGM is valid if all members entitled to vote consent).</li>
-        <li><strong>Quorum:</strong> The minimum number of members required to be present. Any business conducted without a quorum is <strong>invalid</strong>. Typically outlined in the AOA.</li>
-        <li><strong>Chairman:</strong> The person designated or elected to preside over and conduct the meeting's proceedings, holding chief authority in controlling and directing the meeting.</li>
-        <li><strong>Proxies:</strong> A person nominated by a shareholder to represent them at a general meeting (also denotes the written instrument authorising them).</li>
-        <li><strong>Voting Procedure:</strong> Any member or proxy (in companies with share capital) or 1–2 members/proxies (without share capital) can request a vote. Initially by <strong>show of hands</strong>, declared by the Chairman and recorded in minutes. Defaulting members face restrictions. A poll on adjournment is immediate; other polls are taken within <strong>48 hours</strong>, with <strong>two scrutineers</strong> appointed by the Chairman.</li>
-        <li><strong>Result (Section 185):</strong> The Chairman decides the manner of polling, declares the result, and the polling result is deemed to be the decision on the proposed resolution.</li>
-      </ol>
-
-      <h3>1. Meetings of Board and Quorum</h3>
-      <p>A formal gathering of board members for strategic issues, policy-making, decision-making, and oversight (e.g., monthly Board Meeting of OPQ Corporation to review financial performance).</p>
-      <ul>
-        <li><strong>(1) Frequency:</strong> Held not less than <strong>once in every 3 months</strong>, and at least <strong>4 such meetings</strong> in every year.</li>
-        <li><strong>(2) Recipients:</strong> Written notice given to every director for the time being in India, and at their usual address in India for every other director.</li>
-        <li><strong>(3) Notice Period:</strong> Chief Executive must give notice not less than <strong>7 days</strong> prior to the meeting (failure attracts a penalty of <strong>₹5,000</strong>). Shorter notice may be called if reasons are recorded in writing by the Board.</li>
-        <li><strong>(4) Quorum:</strong> <strong>One-third (1/3rd)</strong> of total strength of directors, subject to a <strong>minimum of 3</strong>.</li>
-        <li><strong>(5) Sitting Fees:</strong> Save as provided in the articles, directors (including co-opted directors) may be paid attendance fees and allowances decided by members in general meeting.</li>
-      </ul>
-
-      <h3>2. Annual General Meetings (AGM)</h3>
-      <p>A mandatory yearly event for both private and public corporations at the end of each financial year to disclose financial performance, elect directors, declare dividends, and address shareholder concerns (e.g., ABC Corporation AGM).</p>
-      <h4>Special Statutory Provisions for Producer Company AGM (11 Clauses)</h4>
-      <ol>
-        <li>Held each year in addition to other meetings, specified as AGM in the notice; <strong>not more than 15 months</strong> shall elapse between two AGMs (Registrar may extend by up to <strong>3 months</strong> for special reasons, except the first AGM).</li>
-        <li>First AGM must be held within <strong>90 days</strong> from the date of incorporation.</li>
-        <li>Members adopt the articles and appoint directors of its Board at the AGM.</li>
-        <li>Notice calling the AGM must be accompanied by:
-          <ol type="a">
-            <li>Agenda of the AGM;</li>
-            <li>Minutes of the previous AGM or EGM;</li>
-            <li>Names of candidates for election as director with statement of qualifications;</li>
-            <li>Audited balance-sheet and P&amp;L accounts (plus subsidiary, if any) with a Board Report covering: <em>(i) state of affairs, (ii) amount carried to reserve, (iii) limited return on share capital, (iv) patronage bonus, (v) material changes/commitments between balance-sheet date and report date, (vi) energy conservation, environmental protection, foreign exchange earnings/expenditure, (vii) any other Board-specified matter</em>;</li>
-            <li>Text of draft resolution for appointment of auditors;</li>
-            <li>Text of draft resolution proposing amendment to MOA/AOA with Board recommendations.</li>
-          </ol>
-        </li>
-        <li>Board shall call an EGM on written requisition signed by <strong>one-third (1/3rd)</strong> of members entitled to vote.</li>
-        <li>Called during <strong>business hours</strong> on a day that is <strong>not a public holiday</strong>, held at the registered office or within the same city/town/village.</li>
-        <li>Called by giving not less than <strong>14 days' prior notice</strong> in writing.</li>
-        <li>Notice indicating date, time, and place sent to every Member and auditor.</li>
-        <li>Quorum: <strong>One-fourth (1/4th)</strong> of total number of members (unless articles provide a larger number).</li>
-        <li>Proceedings, Board Report, audited balance-sheet, and P&amp;L account must be filed with the Registrar within <strong>60 days</strong> of the AGM, along with annual return and filing fees.</li>
-        <li>Where formed by Producer Institutions, represented through the Chairman or Chief Executive competent to act on its behalf.</li>
-      </ol>
-
-      <h3>3. Other Types of Company Meetings</h3>
+      <h3>7 Other Meeting Types</h3>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Meeting Type</th><th>Purpose &amp; Example</th></tr></thead>
+          <thead><tr><th>Type</th><th>Purpose &amp; Example</th></tr></thead>
           <tbody>
-            <tr><td><strong>Statutory Meeting</strong></td><td>Mandated for public companies within a specific timeframe post-incorporation so shareholders gain insights into financial status, share capital, and business objectives (e.g., XYZ Inc.).</td></tr>
-            <tr><td><strong>Extraordinary General Meeting (EGM)</strong></td><td>Convened to address urgent or exceptional issues that cannot wait until the next AGM, such as mergers, acquisitions, or major rule changes (e.g., PQR Corporation seeking approval for a major investment).</td></tr>
-            <tr><td><strong>Class Meeting</strong></td><td>Convened by holders of a specific class of shares (e.g., preference shareholders) to discuss changes to that class's rights; decisions bind only that class (e.g., LMN Inc. Preferred Shareholders).</td></tr>
-            <tr><td><strong>Committee of Directors Meeting</strong></td><td>Specialized gatherings within the board framework focusing on financial reporting, risk assessment, or executive compensation — e.g., Audit Committee or Compensation Committee (e.g., UVW Corporation Audit Committee).</td></tr>
-            <tr><td><strong>Debenture Holders Meeting</strong></td><td>Platform for debenture holders (creditors) to discuss bond agreements, repayments, defaults, or debt restructuring (e.g., RST Corporation).</td></tr>
-            <tr><td><strong>Creditors Meeting</strong></td><td>Held in insolvency or liquidation proceedings (often in liquidation courts) to discuss debt payments, asset allocation, and restructuring plans (e.g., XYZ Corporation bankruptcy).</td></tr>
-            <tr><td><strong>Creditors &amp; Contributors Meeting</strong></td><td>Convened during voluntary dissolution or insolvency involving both creditors and company members (contributors) to finalize asset division, debt repayment, and surplus allocation (e.g., ABC Corporation).</td></tr>
+            <tr><td><strong>Statutory Meeting</strong></td><td>Public co. post-incorporation briefing on share capital &amp; finances (e.g., XYZ Inc.).</td></tr>
+            <tr><td><strong>Extraordinary General Meeting (EGM)</strong></td><td>Urgent matters between AGMs — mergers, acquisitions, investments (e.g., PQR Corp.).</td></tr>
+            <tr><td><strong>Class Meeting</strong></td><td>Specific share class (e.g., preference shareholders) on class rights (e.g., LMN Inc.).</td></tr>
+            <tr><td><strong>Committee of Directors</strong></td><td>Audit / Compensation committee meetings on specific focus areas (e.g., UVW Corp.).</td></tr>
+            <tr><td><strong>Debenture Holders</strong></td><td>Creditors discussing bond terms, defaults, or debt restructuring (e.g., RST Corp.).</td></tr>
+            <tr><td><strong>Creditors Meeting</strong></td><td>Insolvency/liquidation discussions on debt repayment &amp; restructuring (e.g., XYZ Corp.).</td></tr>
+            <tr><td><strong>Creditors &amp; Contributors</strong></td><td>Voluntary dissolution/insolvency involving creditors &amp; members on surplus/assets (e.g., ABC Corp.).</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- SECTION 11 -->
+    <!-- 11 -->
     <section class="section" id="s11">
-      <div class="section-header"><span class="sec-num">11</span><h2>Resolutions — Ordinary, Special &amp; Passing Procedure</h2></div>
-
-      <p>A proposed plan sent to a meeting for discussion and approval is called a <strong>motion</strong> until it receives approval; once passed as per the Companies Act, 2013, it becomes a <strong>resolution</strong>.</p>
-
+      <div class="section-header"><span class="sec-num">11</span><h2>Resolutions — Ordinary, Special &amp; Passing</h2></div>
+      <p>A proposed plan is a <strong>motion</strong> until approved; once passed, it becomes a <strong>resolution</strong>.</p>
       <div class="card-grid">
         <div class="mini-card">
-          <h4>Ordinary Resolution — Section 114(1)</h4>
-          <p><strong>Majority Required:</strong> Simple majority — votes cast in favour (including Chairman's casting vote, if any) exceed votes cast against (at least <strong>51% consent</strong>).</p>
-          <p><strong>Used for Ordinary Business at AGM:</strong></p>
+          <h4>Ordinary Resolution — s.114(1)</h4>
           <ul>
-            <li>Adoption of financial statements</li>
-            <li>Declaration of dividend</li>
-            <li>Appointment of directors</li>
-            <li>Appointment of auditors and their remuneration</li>
+            <li><strong>Majority:</strong> Simple majority (<strong>≥ 51%</strong> / votes in favour &gt; against, incl. Chairman's casting vote).</li>
+            <li><strong>Matters:</strong> Financial statements, dividend, appointing directors, appointing auditors &amp; remuneration.</li>
           </ul>
-          <p>Notice must be served in advance; only votes of eligible members count; in certain cases must be filed with the ROC.</p>
         </div>
         <div class="mini-card">
-          <h4>Special Resolution — Section 114(2)</h4>
-          <p><strong>Majority Required:</strong> Supermajority — votes cast in favour are <strong>not less than 3 times</strong> the votes cast against (at least <strong>75% majority</strong>).</p>
-          <p><strong>Notice Requirement:</strong> Intention to propose as a special resolution must be specifically stated in the meeting notice/agenda.</p>
-          <p><strong>Matters Requiring Special Resolution:</strong></p>
+          <h4>Special Resolution — s.114(2)</h4>
           <ul>
-            <li>Amendment of Articles of Association</li>
-            <li>Issue of sweat equity shares</li>
-            <li>Change in registered office of the company</li>
-            <li>Reduction of share capital</li>
-            <li>Removal of an auditor before expiry of term</li>
-            <li>Buyback of shares</li>
-            <li>Appointment of more than 15 directors</li>
-            <li>Loans and investments by the company</li>
+            <li><strong>Majority:</strong> Supermajority — votes in favour <strong>≥ 3×</strong> votes against (<strong>≥ 75%</strong>); must be stated in notice agenda.</li>
+            <li><strong>Matters (8):</strong> Amend AOA, sweat equity shares, change regd office, reduce share capital, remove auditor early, buyback shares, &gt; 15 directors, loans/investments.</li>
           </ul>
         </div>
       </div>
-
-      <h3>Passing of a Resolution &amp; Form MGT-14</h3>
       <ul>
-        <li><strong>Secretarial Standard Procedure:</strong> Each resolution is introduced by one member (proposer) and seconded by another. A motion under consideration may be amended during debate; there can be any number of amendments to the main motion, but <strong>an amendment can be amended only once</strong>. If a motion carries many amendments, a new motion incorporating all amendments may be passed by common consent and the old motion withdrawn.</li>
-        <li><strong>Mandatory Filing — Form MGT-14:</strong> Must be filed with the ROC within <strong>30 days</strong> of passing (especially for special resolutions), with <strong>4 attachments</strong>:
-          <ol>
-            <li>Copy of the resolution passed.</li>
-            <li>Explanatory statement under <strong>Section 102</strong> of the Companies Act, 2013.</li>
-            <li>Copy of the Articles of Association (where any change is made).</li>
-            <li>Copy of the Memorandum of Association (where any change is made).</li>
-          </ol>
-        </li>
+        <li><strong>Debate &amp; Amendments:</strong> Proposed by one member, seconded by another. Main motion can have any number of amendments, but <strong>an amendment can be amended only once</strong>.</li>
+        <li><strong>Form MGT-14:</strong> File with ROC within <strong>30 days</strong> (mandatory for special resolutions) with 4 attachments: (1) Resolution copy, (2) Explanatory statement u/s 102, (3) Altered AOA, (4) Altered MOA.</li>
       </ul>
     </section>
 
-    <!-- SECTION 12 -->
+    <!-- 12 -->
     <section class="section" id="s12">
-      <div class="section-header"><span class="sec-num">12</span><h2>The Secretary's Role &amp; Secretarial Standard 2 (SS-2)</h2></div>
-
-      <h3>The Secretary's Role at Management Committee Meetings</h3>
+      <div class="section-header"><span class="sec-num">12</span><h2>Secretary's Role &amp; Secretarial Standard 2 (SS-2)</h2></div>
       <div class="card-grid">
         <div class="mini-card">
-          <h4>Before the Meeting</h4>
+          <h4>Secretary's Role</h4>
           <ul>
-            <li>Consult with the Chairperson on the order of business and agenda (what needs discussion vs. decision).</li>
-            <li>Ensure notice of meeting is given, suitable accommodation is arranged/confirmed, and copies of agenda are prepared.</li>
-            <li>Circulate to all members: (a) papers to be discussed, and (b) copy of agenda and minutes of previous meeting.</li>
-            <li>Ensure any reports/information requested at the last meeting are available (or a good reason why not).</li>
+            <li><strong>Before:</strong> Consult Chairperson on agenda, send notice &amp; book venue, circulate papers &amp; previous minutes, ensure requested reports are ready.</li>
+            <li><strong>At:</strong> Arrive early, record attendance/apologies, get previous minutes signed, report actions arising, record decisions/action owners, prompt Chairperson on missed items.</li>
+            <li><strong>After:</strong> Draft minutes for approval, send action reminders, dispatch correspondence promptly.</li>
           </ul>
         </div>
         <div class="mini-card">
-          <h4>At the Meeting</h4>
+          <h4>Secretarial Standard 2 (SS-2)</h4>
           <ul>
-            <li>Arrive in good time with minutes, correspondence, and business matters in order; record attendees and apologies from absentees.</li>
-            <li>Read minutes of the previous meeting and obtain the Chairperson's signature upon approval.</li>
-            <li>Report on actions/matters arising from previous minutes and read important correspondence.</li>
-            <li>Take notes (unless there is a Minutes Secretary), recording key points, decisions, proposals, and responsible persons/groups with clear action points.</li>
-            <li>Supply the Chairperson with all necessary information and remind them if any agenda item is overlooked.</li>
+            <li>Issued by <strong>ICSI</strong> u/s <strong>118(10)</strong>, approved by Central Govt.</li>
+            <li><strong>Applicability:</strong> Mandatory for general meetings of all companies <strong>except OPC</strong>.</li>
+            <li><strong>Convening &amp; Notice:</strong> Convened by Board; written notice to members, directors, auditors, secretarial auditor, debenture trustees with day, date, time, venue &amp; business.</li>
+            <li><strong>Minutes:</strong> Fair summary signed &amp; dated by Chairman; preserved <strong>permanently</strong> (physical or timestamped electronic) in custody of CS (or Director if no CS).</li>
           </ul>
         </div>
       </div>
-      <div class="callout callout-tip">
-        <div class="callout-title">After the Meeting</div>
-        <ul>
-          <li>Prepare a draft of the minutes (unless there is a Minutes Secretary) and consult the Chairperson and most senior staff member for approval.</li>
-          <li>Send a reminder notice of each decision requiring action to the relevant person (by telephone or an 'action list').</li>
-          <li>Promptly send all correspondence as decided by the Management Committee.</li>
-        </ul>
-      </div>
-
-      <h3>Secretarial Standard 2 (SS-2) — General Meetings</h3>
-      <p>Issued by the <strong>Institute of Company Secretaries of India (ICSI)</strong> under <strong>Section 118(10)</strong> of the Companies Act, 2013 and approved by the Central Government to help implement Act provisions for board, general, and annual general meetings.</p>
-      <ul>
-        <li><strong>Applicability:</strong> Mandatory for general meetings of all types of companies incorporated under the Companies Act, <strong>except One Person Company (OPC)</strong>. All private limited and limited companies must follow SS-2.</li>
-        <li><strong>Convening a Meeting:</strong> Usually convened by or on the authority of the Board. If the Board fails, members may approach the relevant authority to convene the meeting.</li>
-        <li><strong>Notice of Meeting:</strong> Must be given in writing to every member, directors, auditors, secretarial auditor, debenture trustees (if any), and other specified persons. Must clearly specify day, date, time, full venue address, nature of meeting, and business to be transacted.</li>
-        <li><strong>Minutes:</strong> Recorded in books for all member meetings, containing a fair and correct summary of proceedings, <strong>signed and dated by the Chairman</strong>. Must be preserved <strong>permanently</strong> (physically or electronically with timestamp) in the custody of the Company Secretary, or any Director if there is no Company Secretary.</li>
-      </ul>
     </section>
 
-    <div class="footer">
-      LA · Module 4 · Companies Act, 2013 — Complete Unabridged Notes (BBA Sem V)
-    </div>
+    <div class="footer">LA · Module 4 · Companies Act, 2013 — BBA Sem V</div>
   </div>
 </body>
 </html>
